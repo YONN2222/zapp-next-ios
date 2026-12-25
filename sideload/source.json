@@ -4,5 +4,34 @@
   "subtitle": "Alle Mediatheken. Eine App.",
   "website": "https://github.com/YONN2222/zapp-next-ios",
   "iconURL": "https://raw.githubusercontent.com/YONN2222/zapp-next-ios/main/sideload/icon.png",
-  "apps": []
+  "apps": [
+    {
+      "name": "Zapp Next",
+      "bundleIdentifier": "com.yonn2222.Zapp",
+      "developerName": "YONN2222",
+      "localizedDescription": "ARD, ZDF, ARTE und mehr in einer App. Kostenlos, ohne Werbung, ohne Konto.\n\nARD, ZDF, ARTE and more in one app. Free, no ads, no account.",
+      "iconURL": "https://raw.githubusercontent.com/YONN2222/zapp-next-ios/main/sideload/icon.png",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Zapp Next saves the picture of your year to your photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-25T09:35:31Z",
+          "localizedDescription": "Die erste Version von Zapp Next. Lesezeichen, Fortschritt, Downloads, Suchverlauf und Senderliste aus Version 1.0.0 bleiben erhalten.\n\n- Neues dunkles Aussehen mit Glasflächen\n- Startseite mit den Reihen von ARD, ZDF, ARTE, SRF, ORF, phoenix und DW\n- Serienseiten mit Staffeln, Folgen und Wahl des Anbieters\n- Suche über alle Mediatheken und ein klassischer Modus ohne Startseite, mit der ganzen Mediathek als Liste\n- Downloads zum Anschauen ohne Internet\n- Live-Sender mit Programm und Erinnerungen\n- Sprachen, Untertitel, Schlummerfunktion und nächste Folge im Player\n- Profile, auch für Kinder, Sammlungen, Verlauf, Statistik und Jahresrückblick\n- Widgets zum Weiterschauen und für Live-Sender\n- Serien folgen, Sicherung als Datei, anpassbare Startseite\n- Abgleich mehrerer Geräte über die eigene Nextcloud oder einen anderen WebDAV-Server\n\nEnglish: the first version of Zapp Next. Bookmarks, progress, downloads, search history and the list of channels of version 1.0.0 are kept.\n\n- New dark look with glass surfaces\n- Home with the rows of ARD, ZDF, ARTE, SRF, ORF, phoenix and DW\n- Series pages with seasons, episodes and the choice of the broadcaster\n- Search across all broadcasters and a classic mode without the home page, with the whole library as one list\n- Downloads to watch without internet\n- Live channels with programme and reminders\n- Languages, subtitles, sleep timer and next episode in the player\n- Profiles, also for children, collections, history, statistics and year in review\n- Widgets to continue watching and for live channels\n- Follow series, backup as a file, a home page you can arrange\n- Sync of several devices with your own Nextcloud or another WebDAV server",
+          "downloadURL": "https://github.com/YONN2222/zapp-next-ios/releases/download/v2.0.0/Zapp-2.0.0.ipa",
+          "size": 8240137,
+          "sha256": "bd59ef100da3761d12316ca88018c685aa0d19e460779201948492071f0e146e",
+          "minOSVersion": "18.6"
+        }
+      ]
+    }
+  ]
 }
