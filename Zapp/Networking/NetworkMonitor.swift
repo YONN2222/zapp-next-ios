@@ -13,6 +13,9 @@ final class NetworkMonitor: ObservableObject {
     }
 
     @Published private(set) var connectionType: ConnectionType = .none
+    private var isLowDataMode = false
+    /// Changes between Wi-Fi, mobile network and VPN, for example "en,utun". Empty until the system has told it.
+    private(set) var network = ""
 
     private let monitor = NWPathMonitor()
     private let queue = DispatchQueue(label: "NetworkMonitorQueue")
@@ -33,8 +36,9 @@ final class NetworkMonitor: ObservableObject {
         }
     }
 
-    var isOnCellular: Bool {
-        connectionType == .cellular
+    /// Then only what the user really asks for is loaded.
+    var savesData: Bool {
+        isLowDataMode || connectionType == .cellular
     }
 
     var hasConnection: Bool {
@@ -51,7 +55,11 @@ final class NetworkMonitor: ObservableObject {
 
     private func updateConnectionType(with path: NWPath) {
         let type = connectionType(from: path)
+        let isLowDataMode = path.isConstrained
+        let network = path.availableInterfaces.map { String($0.name.prefix { !$0.isNumber }) }.joined(separator: ",")
         DispatchQueue.main.async {
+            self.isLowDataMode = isLowDataMode
+            self.network = network
             self.connectionType = type
         }
     }

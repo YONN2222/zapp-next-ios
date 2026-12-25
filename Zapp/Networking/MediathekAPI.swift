@@ -1,6 +1,6 @@
 import Foundation
 
-enum MediathekChannel: String, CaseIterable, Codable {
+nonisolated enum MediathekChannel: String, CaseIterable, Codable {
     case ard = "ARD"
     case zdf = "ZDF"
     case arte = "ARTE.DE"
@@ -20,11 +20,25 @@ enum MediathekChannel: String, CaseIterable, Codable {
     case sr = "SR"
     case swr = "SWR"
     case wdr = "WDR"
+
+    /// How the app writes it, the server uses another spelling.
+    var title: String {
+        switch self {
+        case .arte: "ARTE"
+        case .dreiSat: "3sat"
+        default: rawValue
+        }
+    }
+
+    /// Unknown names stay as they are.
+    static func title(of name: String) -> String {
+        allCases.first { $0.rawValue == name }?.title ?? name
+    }
 }
 
-struct MediathekQueryRequest: Codable {
+nonisolated struct MediathekQueryRequest: Codable {
     var queries: [Query]
-    var sortBy: String = "timestamp"
+    var sortBy: String? = "timestamp"
     var sortOrder: String = "desc"
     var future: Bool = false
     var offset: Int = 0
@@ -68,14 +82,23 @@ struct MediathekQueryRequest: Codable {
     }
 }
 
-struct MediathekAnswer: Codable {
+struct MediathekAnswer: Decodable {
     let result: MediathekResult
     
-    struct MediathekResult: Codable {
-        let results: [MediathekShow]
+    struct MediathekResult: Decodable {
+        /// The channels as the app writes them.
+        var withOurNames: MediathekResult {
+            var result = self
+            for index in result.results.indices {
+                result.results[index].channel = MediathekChannel.title(of: result.results[index].channel)
+            }
+            return result
+        }
+
+        var results: [MediathekShow]
         let queryInfo: QueryInfo
         
-        struct QueryInfo: Codable {
+        struct QueryInfo: Decodable {
             let resultCount: Int
             let totalResults: Int
             let filmlisteTimestamp: TimeInterval
@@ -120,62 +143,18 @@ struct MediathekAnswer: Codable {
                     }
                 }
             }
-
-            func encode(to encoder: Encoder) throws {
-                var container = encoder.container(keyedBy: CodingKeys.self)
-                try container.encode(resultCount, forKey: .resultCount)
-                try container.encode(totalResults, forKey: .totalResults)
-                try container.encode(filmlisteTimestamp, forKey: .filmlisteTimestamp)
-            }
         }
     }
 }
 
 final class MediathekAPI {
     static let shared = MediathekAPI()
-
-    private enum MediathekAPIError: Error {
-        case requestFailed(statusCode: Int?)
-    }
-
-    /// Short-lived cache so a brief network drop can still be served from the last successful response.
-    private actor ResponseCache {
-        private struct Entry {
-            let answer: MediathekAnswer
-            let fetchedAt: Date
-        }
-
-        private let ttl: TimeInterval
-        private var storage: [String: Entry] = [:]
-
-        init(ttl: TimeInterval) {
-            self.ttl = ttl
-        }
-
-        func answer(for key: String) -> MediathekAnswer? {
-            guard let entry = storage[key], Date().timeIntervalSince(entry.fetchedAt) <= ttl else {
-                return nil
-            }
-            return entry.answer
-        }
-
-        func store(_ answer: MediathekAnswer, for key: String) {
-            storage[key] = Entry(answer: answer, fetchedAt: Date())
-        }
-    }
-
+    
     private let baseURL = URL(string: "https://mediathekviewweb.de/api/")!
-    private let session: URLSession
-    private let cache = ResponseCache(ttl: 10)
+    private let client: HTTPClient
 
-    private init() {
-        let config = URLSessionConfiguration.default
-        config.urlCache = nil
-        config.requestCachePolicy = .reloadIgnoringLocalCacheData
-        config.timeoutIntervalForRequest = 30
-        config.timeoutIntervalForResource = 60
-        config.waitsForConnectivity = true
-        self.session = URLSession(configuration: config)
+    init(client: HTTPClient = .classicList) {
+        self.client = client
     }
     
     func search(request: MediathekQueryRequest) async throws -> MediathekAnswer {
@@ -183,59 +162,10 @@ final class MediathekAPI {
         var urlRequest = URLRequest(url: url)
         urlRequest.httpMethod = "POST"
         urlRequest.setValue("text/plain", forHTTPHeaderField: "Content-Type")
-        urlRequest.cachePolicy = .reloadIgnoringLocalCacheData
-
+        
         let encoder = JSONEncoder()
-        encoder.outputFormatting = .sortedKeys
         urlRequest.httpBody = try encoder.encode(request)
-        let cacheKey = String(data: urlRequest.httpBody ?? Data(), encoding: .utf8) ?? UUID().uuidString
-
-        #if DEBUG
-        print("🔍 MediathekAPI: Searching with query: \(request.queries.first?.query ?? "none")")
-        print("🔍 MediathekAPI: Cache policy: \(urlRequest.cachePolicy.rawValue)")
-        #endif
-
-        do {
-            let (data, response) = try await session.data(for: urlRequest)
-
-            #if DEBUG
-            print("📡 MediathekAPI: Response received, status: \((response as? HTTPURLResponse)?.statusCode ?? 0)")
-            #endif
-
-            guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-                let status = (response as? HTTPURLResponse)?.statusCode
-                #if DEBUG
-                print("❌ MediathekAPI: HTTP error - status code: \(status ?? -1)")
-                #endif
-                throw MediathekAPIError.requestFailed(statusCode: status)
-            }
-
-            let decoder = JSONDecoder()
-            let answer = try decoder.decode(MediathekAnswer.self, from: data)
-
-            #if DEBUG
-            print("✅ MediathekAPI: Received \(answer.result.results.count) results (total: \(answer.result.queryInfo.totalResults))")
-            #endif
-
-            await cache.store(answer, for: cacheKey)
-            return answer
-        } catch let decodingError as DecodingError {
-            #if DEBUG
-            print("❌ MediathekAPI: Decoding error: \(decodingError)")
-            #endif
-            throw decodingError
-        } catch {
-            if let cached = await cache.answer(for: cacheKey) {
-                #if DEBUG
-                print("♻️ MediathekAPI: Network error, serving cached response: \(error.localizedDescription)")
-                #endif
-                return cached
-            }
-            #if DEBUG
-            print("❌ MediathekAPI: Network error: \(error.localizedDescription)")
-            print("❌ MediathekAPI: Error details: \(error)")
-            #endif
-            throw error
-        }
+        
+        return try JSONDecoder().decode(MediathekAnswer.self, from: try await client.load(urlRequest))
     }
 }
