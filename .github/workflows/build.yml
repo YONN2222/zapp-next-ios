@@ -3,8 +3,15 @@ name: Build and test
 on:
   push:
     branches: ['**']
+    paths-ignore: ['**.md', 'docs/**']
   pull_request:
+    paths-ignore: ['**.md', 'docs/**']
   workflow_call:
+
+# A new push ends the older run of its branch. A tag is built by release.yml and always runs to its end
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
 
 permissions:
   contents: read
