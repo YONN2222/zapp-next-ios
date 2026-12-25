@@ -9,17 +9,117 @@
 /* Begin PBXBuildFile section */
 		AA7A00E02EF7906E00CF1E53 /* SVGView in Frameworks */ = {isa = PBXBuildFile; productRef = AA7A00E12EF7906E00CF1E53 /* SVGView */; };
 		AAB7E8DB2EDF2F1700B07485 /* Zapp.icon in Resources */ = {isa = PBXBuildFile; fileRef = AAB7E8DA2EDF2F1600B07485 /* Zapp.icon */; };
+		AA7D00022F0C000000CF1E53 /* ZappWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA7D00012F0C000000CF1E53 /* ZappWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA7B00042F0A000000CF1E53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA781F8A2EDCC9F600CF1E53 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA781F912EDCC9F600CF1E53;
+			remoteInfo = Zapp;
+		};
+		AA7C00042F0B000000CF1E53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA781F8A2EDCC9F600CF1E53 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA781F912EDCC9F600CF1E53;
+			remoteInfo = Zapp;
+		};
+		AA7D00042F0C000000CF1E53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA781F8A2EDCC9F600CF1E53 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA7D00032F0C000000CF1E53;
+			remoteInfo = ZappWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA7D00062F0C000000CF1E53 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA7D00022F0C000000CF1E53 /* ZappWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		AA781F922EDCC9F600CF1E53 /* Zapp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Zapp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AAB7E8DA2EDF2F1600B07485 /* Zapp.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = Zapp.icon; sourceTree = "<group>"; };
+		AA7B00012F0A000000CF1E53 /* ZappTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZappTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA7C00012F0B000000CF1E53 /* ZappUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ZappUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA7D00012F0C000000CF1E53 /* ZappWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ZappWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AA7D00072F0C000000CF1E53 /* Exceptions for "Zapp" folder in "ZappWidgets" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"/Localized: Resources/Localizable.strings",
+				App/AppTarget.swift,
+				Data/Catalog/Broadcaster.swift,
+				Data/Catalog/CatalogError.swift,
+				Data/Catalog/CatalogItem.swift,
+				Data/Catalog/CountryLimit.swift,
+				"Data/Catalog/HTTPClient+Catalog.swift",
+				Data/Live/Program/Broadcast.swift,
+				Data/Live/Program/ProgramChannel.swift,
+				Data/Live/Program/ProgramStore.swift,
+				Data/Widgets/WidgetData.swift,
+				"DesignSystem/Color+Zapp.swift",
+				DesignSystem/Barlow.swift,
+				DesignSystem/WatchProgressBar.swift,
+				Features/Widgets/ContinueWidgetView.swift,
+				Features/Widgets/LiveWidgetView.swift,
+				Networking/HTTPClient.swift,
+				"Resources/Fonts/Barlow-Medium.ttf",
+				"Resources/Fonts/Barlow-Regular.ttf",
+				"Resources/Fonts/Barlow-SemiBold.ttf",
+				"Resources/Fonts/BarlowCondensed-SemiBold.ttf",
+			);
+			target = AA7D00032F0C000000CF1E53 /* ZappWidgets */;
+		};
+		AA7D00082F0C000000CF1E53 /* Exceptions for "ZappWidgets" folder in "ZappWidgets" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AA7D00032F0C000000CF1E53 /* ZappWidgets */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AA781F942EDCC9F600CF1E53 /* Zapp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AA7D00072F0C000000CF1E53 /* Exceptions for "Zapp" folder in "ZappWidgets" target */,
+			);
 			path = Zapp;
+			sourceTree = "<group>";
+		};
+		AA7B00022F0A000000CF1E53 /* ZappTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ZappTests;
+			sourceTree = "<group>";
+		};
+		AA7C00022F0B000000CF1E53 /* ZappUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ZappUITests;
+			sourceTree = "<group>";
+		};
+		AA7D00052F0C000000CF1E53 /* ZappWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AA7D00082F0C000000CF1E53 /* Exceptions for "ZappWidgets" folder in "ZappWidgets" target */,
+			);
+			path = ZappWidgets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -41,6 +141,9 @@
 			children = (
 				AAB7E8DA2EDF2F1600B07485 /* Zapp.icon */,
 				AA781F942EDCC9F600CF1E53 /* Zapp */,
+				AA7D00052F0C000000CF1E53 /* ZappWidgets */,
+				AA7B00022F0A000000CF1E53 /* ZappTests */,
+				AA7C00022F0B000000CF1E53 /* ZappUITests */,
 				AA781F932EDCC9F600CF1E53 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -49,6 +152,9 @@
 			isa = PBXGroup;
 			children = (
 				AA781F922EDCC9F600CF1E53 /* Zapp.app */,
+				AA7D00012F0C000000CF1E53 /* ZappWidgets.appex */,
+				AA7B00012F0A000000CF1E53 /* ZappTests.xctest */,
+				AA7C00012F0B000000CF1E53 /* ZappUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -63,10 +169,12 @@
 				AA781F8E2EDCC9F600CF1E53 /* Sources */,
 				AA781F8F2EDCC9F600CF1E53 /* Frameworks */,
 				AA781F902EDCC9F600CF1E53 /* Resources */,
+				AA7D00062F0C000000CF1E53 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AA7D00102F0C000000CF1E53 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				AA781F942EDCC9F600CF1E53 /* Zapp */,
@@ -78,6 +186,64 @@
 			productName = Zapp;
 			productReference = AA781F922EDCC9F600CF1E53 /* Zapp.app */;
 			productType = "com.apple.product-type.application";
+		};
+		AA7B00032F0A000000CF1E53 /* ZappTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7B00062F0A000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappTests" */;
+			buildPhases = (
+				AA7B00092F0A000000CF1E53 /* Sources */,
+				AA7B000A2F0A000000CF1E53 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA7B00052F0A000000CF1E53 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA7B00022F0A000000CF1E53 /* ZappTests */,
+			);
+			name = ZappTests;
+			productName = ZappTests;
+			productReference = AA7B00012F0A000000CF1E53 /* ZappTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AA7C00032F0B000000CF1E53 /* ZappUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7C00062F0B000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappUITests" */;
+			buildPhases = (
+				AA7C00092F0B000000CF1E53 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA7C00052F0B000000CF1E53 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA7C00022F0B000000CF1E53 /* ZappUITests */,
+			);
+			name = ZappUITests;
+			productName = ZappUITests;
+			productReference = AA7C00012F0B000000CF1E53 /* ZappUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AA7D00032F0C000000CF1E53 /* ZappWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7D00112F0C000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappWidgets" */;
+			buildPhases = (
+				AA7D00142F0C000000CF1E53 /* Sources */,
+				AA7D00152F0C000000CF1E53 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AA7D00052F0C000000CF1E53 /* ZappWidgets */,
+			);
+			name = ZappWidgets;
+			productName = ZappWidgets;
+			productReference = AA7D00012F0C000000CF1E53 /* ZappWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -91,6 +257,17 @@
 				TargetAttributes = {
 					AA781F912EDCC9F600CF1E53 = {
 						CreatedOnToolsVersion = 26.1.1;
+					};
+					AA7D00032F0C000000CF1E53 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					AA7B00032F0A000000CF1E53 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AA781F912EDCC9F600CF1E53;
+					};
+					AA7C00032F0B000000CF1E53 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AA781F912EDCC9F600CF1E53;
 					};
 				};
 			};
@@ -113,6 +290,9 @@
 			projectRoot = "";
 			targets = (
 				AA781F912EDCC9F600CF1E53 /* Zapp */,
+				AA7D00032F0C000000CF1E53 /* ZappWidgets */,
+				AA7B00032F0A000000CF1E53 /* ZappTests */,
+				AA7C00032F0B000000CF1E53 /* ZappUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -126,6 +306,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AA7B000A2F0A000000CF1E53 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA7D00152F0C000000CF1E53 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -136,7 +330,46 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AA7B00092F0A000000CF1E53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA7C00092F0B000000CF1E53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA7D00142F0C000000CF1E53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA7B00052F0A000000CF1E53 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA781F912EDCC9F600CF1E53 /* Zapp */;
+			targetProxy = AA7B00042F0A000000CF1E53 /* PBXContainerItemProxy */;
+		};
+		AA7C00052F0B000000CF1E53 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA781F912EDCC9F600CF1E53 /* Zapp */;
+			targetProxy = AA7C00042F0B000000CF1E53 /* PBXContainerItemProxy */;
+		};
+		AA7D00102F0C000000CF1E53 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA7D00032F0C000000CF1E53 /* ZappWidgets */;
+			targetProxy = AA7D00042F0C000000CF1E53 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		AA781F9B2EDCC9F700CF1E53 /* Debug */ = {
@@ -270,8 +503,9 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = Zapp;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = Zapp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
@@ -287,10 +521,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 2.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.Zapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ZAPP_DOWNLOADS_$(ZAPP_DOWNLOADS:default=true)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -306,8 +541,9 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = Zapp;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = Zapp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
@@ -323,10 +559,129 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 2.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.Zapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ZAPP_DOWNLOADS_$(ZAPP_DOWNLOADS:default=true)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA7B00072F0A000000CF1E53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.ZappTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zapp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Zapp";
+			};
+			name = Debug;
+		};
+		AA7B00082F0A000000CF1E53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.ZappTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Zapp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Zapp";
+			};
+			name = Release;
+		};
+		AA7C00072F0B000000CF1E53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.ZappUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Zapp;
+			};
+			name = Debug;
+		};
+		AA7C00082F0B000000CF1E53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.ZappUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Zapp;
+			};
+			name = Release;
+		};
+		AA7D00122F0C000000CF1E53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Zapp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZappWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zapp;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.Zapp.Widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA7D00132F0C000000CF1E53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Zapp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 24;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZappWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Zapp;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yonn2222.Zapp.Widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -353,6 +708,33 @@
 			buildConfigurations = (
 				AA781F9E2EDCC9F700CF1E53 /* Debug */,
 				AA781F9F2EDCC9F700CF1E53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7B00062F0A000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7B00072F0A000000CF1E53 /* Debug */,
+				AA7B00082F0A000000CF1E53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7C00062F0B000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7C00072F0B000000CF1E53 /* Debug */,
+				AA7C00082F0B000000CF1E53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7D00112F0C000000CF1E53 /* Build configuration list for PBXNativeTarget "ZappWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7D00122F0C000000CF1E53 /* Debug */,
+				AA7D00132F0C000000CF1E53 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
