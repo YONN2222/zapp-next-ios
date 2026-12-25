@@ -18,9 +18,11 @@ nonisolated struct StoredRows: Codable, Sendable {
 /// An actor, so the files are read and written one after another and never on the main thread.
 actor HomeRowsStore {
     nonisolated let directory: URL
+    private let appVersion: String
 
-    init(directory: URL) {
+    init(directory: URL, appVersion: String = Bundle.main.versionAndBuild) {
         self.directory = directory
+        self.appVersion = appVersion
     }
 
     static let standard = HomeRowsStore(directory: .cachesDirectory.appending(path: "Catalog"))
@@ -50,9 +52,8 @@ actor HomeRowsStore {
         try FileManager.default.removeItem(at: directory)
     }
 
-    /// The build is part of the name because the format can change with every release.
+    /// Version and build are part of the name because the format can change with every release.
     nonisolated func fileURL(_ page: CatalogPage, _ source: Broadcaster) -> URL {
-        let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? ""
-        return directory.appending(path: "\(page.rawValue)-\(source.rawValue)-\(build).json")
+        directory.appending(path: "\(page.rawValue)-\(source.rawValue)-\(appVersion).json")
     }
 }
