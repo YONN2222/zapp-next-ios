@@ -132,25 +132,6 @@ extension CatalogRepositoryTests {
         #expect(zdf.pageRequests == 1)
     }
 
-    @Test func homeRowsSurviveARestart() async throws {
-        let ard = FakeCatalogSource(.ard, rows: [row("a", .ard)])
-        _ = try await repository([ard]).loadPage(.home)
-
-        let restarted = repository([FakeCatalogSource(.ard, error: failure)])
-
-        #expect(await restarted.savedHomeRows().map(\.id) == ["current_topics:ard a"])
-        #expect(try await restarted.loadPage(.home).map(\.id) == ["current_topics:ard a"])
-    }
-
-    @Test func otherPagesAreNotSavedAsHome() async throws {
-        let ard = FakeCatalogSource(.ard, rows: [row("a", .ard)])
-        let repository = repository([ard])
-
-        _ = try await repository.loadPage(.series)
-
-        #expect(await repository.savedHomeRows().isEmpty)
-    }
-
     @Test func unreadableHomeFileIsIgnored() async throws {
         try FileManager.default.createDirectory(at: store.directory, withIntermediateDirectories: true)
         try Data("broken".utf8).write(to: store.fileURL(.home, .ard))
@@ -158,30 +139,21 @@ extension CatalogRepositoryTests {
         #expect(await repository([FakeCatalogSource(.ard)]).savedHomeRows().isEmpty)
     }
 
-    @Test func seriesIsAskedOnceFromItsOwnSource() async throws {
+    @Test func seriesIsOnlyAskedAtItsOwnSourceAndAgainAfterFifteenMinutes() async throws {
+        let clock = Clock()
         let ard = FakeCatalogSource(.ard)
         let zdf = FakeCatalogSource(.zdf)
-        let repository = repository([ard, zdf])
+        let repository = repository([ard, zdf], clock: clock)
         let series = item("1", .zdf, kind: .series)
 
         _ = try await repository.loadSeries(series)
         _ = try await repository.loadSeries(series)
-
         #expect(zdf.seriesRequests == 1)
-        #expect(ard.seriesRequests == 0)
-    }
 
-    @Test func seriesIsLoadedAgainAfterFifteenMinutes() async throws {
-        let clock = Clock()
-        let ard = FakeCatalogSource(.ard)
-        let repository = repository([ard], clock: clock)
-        let series = item("1", .ard, kind: .series)
-
-        _ = try await repository.loadSeries(series)
         clock.date += 15 * 60
         _ = try await repository.loadSeries(series)
-
-        #expect(ard.seriesRequests == 2)
+        #expect(zdf.seriesRequests == 2)
+        #expect(ard.seriesRequests == 0)
     }
 
     @Test func episodesKnowTheirSeriesAlsoOnLaterPages() async throws {

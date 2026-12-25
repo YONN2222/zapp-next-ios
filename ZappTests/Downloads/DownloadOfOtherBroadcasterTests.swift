@@ -25,13 +25,12 @@ struct DownloadOfOtherBroadcasterTests {
         )
     }
 
-    private func openPage(of item: CatalogItem, in window: UIWindow) async throws {
+    private func openPage(of item: CatalogItem, in window: UIWindow) {
         let catalog = catalog()
         window.rootViewController = UIHostingController(rootView: DetailsView(item: item, catalog: catalog, onOpen: { _ in })
             .environmentObject(PlaybackStarter(catalog: catalog))
             .session(ProfileStore.shared.session))
         window.makeKeyAndVisible()
-        try await Task.sleep(for: .seconds(1))
     }
 
     @Test(.enabled(if: BuildConfiguration.downloadsEnabled))
@@ -57,7 +56,8 @@ struct DownloadOfOtherBroadcasterTests {
         let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
         let window = UIWindow(windowScene: scene)
         defer { window.isHidden = true }
-        try await openPage(of: atZdf, in: window)
+        openPage(of: atZdf, in: window)
+        try await wait { ProfileStore.shared.session.library.download(of: [atZdf.libraryId]) != nil }
 
         clock.date.addTimeInterval(24 * 3600 + 1)
         ard.error = URLError(.notConnectedToInternet)

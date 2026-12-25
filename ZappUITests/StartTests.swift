@@ -7,7 +7,7 @@ final class StartTests: XCTestCase {
         app.launchArguments = ["-hasCompletedOnboarding", "YES"]
         app.launch()
 
-        XCTAssertTrue(app.buttons["Live"].waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["Live"].waitForExistence(timeout: 60))
 
         let screenshot = XCTAttachment(screenshot: app.screenshot())
         screenshot.name = "start"

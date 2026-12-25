@@ -8,7 +8,7 @@ final class NextcloudLoginTests {
     private var requests: [URLRequest] = []
     /// By path. The last one is given again and again, nil is no connection.
     private var answers: [String: [(status: Int, text: String)?]] = [:]
-    private let login = NextcloudLogin(client: FakeServer.client, timeBetweenQuestions: .milliseconds(1), longestWait: .seconds(1))
+    private let login = NextcloudLogin(client: FakeServer.client, timeBetweenQuestions: .milliseconds(1), longestWait: .seconds(60))
 
     init() {
         FakeServer.answer(host) { [unowned self] in try await answer($0) }

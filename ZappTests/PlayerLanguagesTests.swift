@@ -22,18 +22,18 @@ struct PlayerLanguagesTests {
     }
 
     /// As the player does it.
-    private func open(_ show: MediathekShow, in languages: PlayerLanguages) async throws {
+    private func open(_ show: MediathekShow, in languages: PlayerLanguages) {
         languages.forgetChoice(unlessFor: show.id)
         languages.reset(for: show)
         languages.prepare(AVPlayerItem(url: URL.temporaryDirectory.appending(path: "missing.mp4")))
-        try await Task.sleep(for: .milliseconds(500))
     }
 
     @Test func theChoiceBelongsToTheVideo() async throws {
         let languages = PlayerLanguages(settings: settings)
         let film = try show("film")
-        try await open(film, in: languages)
-        #expect(languages.pickedVersion == nil && languages.selectedSubtitle?.label == "Deutsch")
+        open(film, in: languages)
+        try await wait { languages.selectedSubtitle?.label == "Deutsch" }
+        #expect(languages.pickedVersion == nil)
 
         languages.select(.version(film.versions[1]))
         languages.select(nil)
@@ -44,12 +44,14 @@ struct PlayerLanguagesTests {
 
         // Closed and opened again
         languages.reset(for: nil)
-        try await open(film, in: languages)
+        open(film, in: languages)
+        try await Task.sleep(for: .milliseconds(500))
         #expect(languages.pickedVersion?.label == "Französisch" && languages.selectedSubtitle == nil)
 
-        try await open(try show("other"), in: languages)
-        #expect(languages.pickedVersion == nil && languages.selectedSubtitle?.label == "Deutsch")
-        try await open(film, in: languages)
-        #expect(languages.pickedVersion == nil && languages.selectedSubtitle?.label == "Deutsch")
+        for another in [try show("other"), film] {
+            open(another, in: languages)
+            try await wait { languages.selectedSubtitle?.label == "Deutsch" }
+            #expect(languages.pickedVersion == nil)
+        }
     }
 }

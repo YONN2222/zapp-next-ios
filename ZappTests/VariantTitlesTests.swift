@@ -3,15 +3,12 @@ import Testing
 
 struct VariantTitlesTests {
     @Test(arguments: [
-        "Tatort (mit Audiodeskription)", "Folge 1 (Mit Gebärdensprache)",
-        "Sherlock (Originalversion mit Untertiteln)", "Sherlock (OV)", "Sherlock (OmU)"
+        ("Tatort (mit Audiodeskription)", true), ("Folge 1 (Mit Gebärdensprache)", true),
+        ("Sherlock (Originalversion mit Untertiteln)", true), ("Sherlock (OV)", true), ("Sherlock (OmU)", true),
+        ("Titel (Klare Sprache)", true), ("Titel (Hörfassung)", true),
+        ("Gebärdensprache lernen", false), ("Das Boot (2018)", false), ("Rom (Ovid und die Liebe)", false)
     ])
-    func variantsAreRecognised(title: String) {
-        #expect(isVariantTitle(title))
-    }
-
-    @Test(arguments: ["Gebärdensprache lernen", "Das Boot (2018)", "Rom (Ovid und die Liebe)"])
-    func otherTitlesAreKept(title: String) {
-        #expect(!isVariantTitle(title))
+    func variantsAreRecognised(title: String, isVariant: Bool) {
+        #expect(isVariantTitle(title) == isVariant)
     }
 }

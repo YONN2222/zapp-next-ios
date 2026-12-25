@@ -99,8 +99,9 @@ struct GeoRestrictionServiceTests {
         try await run(check.check)
         #expect(!check.showsWarning)
         country = "FR"
-        try await run(check.check)
-        #expect(check.showsWarning && !check.regionName.isEmpty)
+        check.check()
+        try await wait { check.showsWarning }
+        #expect(!check.regionName.isEmpty)
         check.acknowledgeWarning()
         try await run(check.check)
         // Opened again within five minutes

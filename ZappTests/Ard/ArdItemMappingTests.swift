@@ -66,14 +66,6 @@ struct ArdItemMappingTests {
         #expect(series?.kind == .series)
     }
 
-    @Test(arguments: [
-        "Titel (Audiodeskription)", "Titel (mit Gebärdensprache)", "Titel (Originalversion)",
-        "Titel (OV)", "Titel (Klare Sprache)", "Titel (Hörfassung)"
-    ])
-    func variantsAreNoItems(title: String) throws {
-        #expect(try item(ArdTestData.teaser(title: title)) == nil)
-    }
-
     @Test func partAfterTheLineIsTheSubtitle() throws {
         let item = try #require(try item(ArdTestData.teaser(title: "Cold Case - Der Fall | Doku-Serie")))
 

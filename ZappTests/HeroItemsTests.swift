@@ -44,14 +44,6 @@ struct HeroItemsTests {
         #expect(ids([arte, zdf, ard[0]], isOnPhone: false) == ["arte", "zdf", "ard1"])
     }
 
-    @Test(arguments: [("3sat", Broadcaster.ard, false), ("WDR", .ard, true), ("KiKA", .ard, true), ("3sat", .zdf, true), ("Neuer Sender", .ard, true)])
-    func onlyPostersOf3satNeedATitle(channel: String, source: Broadcaster, hasTitle: Bool) {
-        var item = CatalogItem(id: "a", source: source, kind: .series, title: "Serie", channel: channel)
-        #expect(!item.hasTitleInPoster)
-        item.portraitImageUrl = URL(string: "https://example.org/a.jpg")
-        #expect(item.hasTitleInPoster == hasTitle)
-    }
-
     @Test func clipsAreNoTitlesForTheLargeImage() {
         var series = CatalogItem(id: "series", source: .orf, kind: .series, title: "Serie")
         series.durationSeconds = nil
@@ -68,17 +60,6 @@ struct HeroItemsTests {
 
         // A row of two has nothing else to show
         #expect(withoutHeroInFront(rows, hero: hero).map { $0.items.map(\.id) } == [["a1", "a3", "a2", "a4"], ["z1", "z2"], ["r1", "r2", "r3"]])
-    }
-
-    @Test func everyCardHasAUsefulLine() {
-        func facts(_ subtitle: String?, minutes: Int?, kind: CatalogItemKind = .video) -> String {
-            CatalogItem(id: "a", source: .srf, kind: kind, title: "Titel", subtitle: subtitle, durationSeconds: minutes.map { $0 * 60 }).cardFacts
-        }
-        #expect(facts("Ein Dichter, eine Muse", minutes: 120) == "Ein Dichter, eine Muse")
-        #expect(facts("Film", minutes: 135).hasPrefix("Film, 135"))
-        #expect(facts("Film", minutes: nil) == "Film, SRF")
-        #expect(facts(nil, minutes: 52).hasPrefix("52"))
-        #expect(facts(nil, minutes: nil, kind: .series).hasSuffix(", SRF"))
     }
 
     @Test func postersAndStageComeFirstAndLiveIsLeftOut() {

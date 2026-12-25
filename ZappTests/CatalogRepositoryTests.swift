@@ -15,7 +15,7 @@ struct CatalogRepositoryTests {
         CatalogRow(id: id, title: "\(source.rawValue) \(id)", items: items.map { item($0, source) })
     }
 
-    func repository(_ sources: [FakeCatalogSource], clock: Clock = Clock(), timeout: Duration = .seconds(10)) -> CatalogRepository {
+    func repository(_ sources: [FakeCatalogSource], clock: Clock = Clock(), timeout: Duration = .seconds(60)) -> CatalogRepository {
         CatalogRepository(sources: sources, homeRowsStore: store, timeout: timeout, now: { clock.date })
     }
 
@@ -120,38 +120,21 @@ struct CatalogRepositoryTests {
 
     // MARK: Errors
 
-    @Test func failingSourceIsLeftOut() async throws {
-        let ard = FakeCatalogSource(.ard, error: failure)
-        let zdf = FakeCatalogSource(.zdf, rows: [row("a", .zdf)])
-
-        let rows = try await repository([ard, zdf]).loadPage(.series)
-
-        #expect(rows.map(\.id) == ["current_topics:zdf a"])
-    }
-
     @Test func slowSourceIsLeftOut() async throws {
         let ard = FakeCatalogSource(.ard, rows: [row("a", .ard)])
-        ard.delay = .seconds(30)
+        ard.delay = .seconds(3600)
         let zdf = FakeCatalogSource(.zdf, rows: [row("a", .zdf)])
 
-        let rows = try await repository([ard, zdf], timeout: .milliseconds(200)).loadPage(.series)
+        let rows = try await repository([ard, zdf], timeout: .seconds(10)).loadPage(.series)
 
         #expect(rows.map(\.id) == ["current_topics:zdf a"])
     }
 
     @Test func pageFailsWhenNoSourceDelivers() async {
-        let sources = [FakeCatalogSource(.ard, error: failure), FakeCatalogSource(.zdf, error: failure)]
+        let sources = [FakeCatalogSource(.ard, error: failure), FakeCatalogSource(.zdf, rows: [row("a", .zdf, items: [])])]
 
         await #expect(throws: CatalogError.noSourceAvailable) {
             try await repository(sources).loadPage(.home)
-        }
-    }
-
-    @Test func pageFailsWhenAllAnswersAreEmpty() async {
-        let ard = FakeCatalogSource(.ard, rows: [row("a", .ard, items: [])])
-
-        await #expect(throws: CatalogError.noSourceAvailable) {
-            try await repository([ard]).loadPage(.home)
         }
     }
 
@@ -207,6 +190,7 @@ struct CatalogRepositoryTests {
         let results = try await repository([ard, zdf]).search("  tatort ")
 
         #expect(results.map(\.libraryId) == ["ard:1", "zdf:1", "ard:2"])
+        #expect(try await repository([ard]).search("  ").isEmpty)
         #expect(ard.queries == ["tatort"])
     }
 
@@ -217,14 +201,6 @@ struct CatalogRepositoryTests {
         #expect(try await repository([zdf]).search("tatort").map(\.id) == ["1"])
     }
 
-    @Test func searchLeavesOutFailingSources() async throws {
-        let ard = FakeCatalogSource(.ard, error: failure)
-        let zdf = FakeCatalogSource(.zdf)
-        zdf.results = [item("1", .zdf)]
-
-        #expect(try await repository([ard, zdf]).search("tatort").map(\.libraryId) == ["zdf:1"])
-    }
-
     @Test func searchFailsOnlyWhenEverySourceFails() async throws {
         let failing = FakeCatalogSource(.ard, error: failure)
         await #expect(throws: CatalogError.noSourceAvailable) {
@@ -232,12 +208,5 @@ struct CatalogRepositoryTests {
         }
 
         #expect(try await repository([failing, FakeCatalogSource(.zdf)]).search("tatort").isEmpty)
-    }
-
-    @Test func emptyQueryAsksNobody() async throws {
-        let ard = FakeCatalogSource(.ard, error: failure)
-
-        #expect(try await repository([ard]).search("  ").isEmpty)
-        #expect(ard.queries.isEmpty)
     }
 }

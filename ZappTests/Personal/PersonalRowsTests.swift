@@ -106,7 +106,7 @@ struct PersonalRowsTests {
         arte.recommendations = (1...6).map { series("Tipp \($0)") }
         arte.delay = .milliseconds(300)
         let older = Task { await personal.update(from: rows, catalog: catalog, now: now) }
-        try await Task.sleep(for: .milliseconds(100))
+        try await wait { arte.recommendationRequests == 1 }
 
         settings.remembersHistory = false
         await personal.update(from: rows, catalog: catalog, now: now)

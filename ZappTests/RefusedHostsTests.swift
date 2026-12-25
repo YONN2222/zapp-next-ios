@@ -26,16 +26,17 @@ struct RefusedHostsTests {
 
     /// The server names a shorter time, and an answer from before the refusal comes late.
     @Test func theRestIsNeverShorter() async throws {
-        let hosts = RefusedHosts()
+        let hosts = RefusedHosts(), server = Server()
         let start = Date()
         let request = URLRequest(url: URL(string: "https://zdf.test/page")!)
         let late = Task {
             try await hosts.load(request, now: { start }) { _ in
+                let answer = try server.answer()
                 try await Task.sleep(for: .milliseconds(300))
-                return Data()
+                return answer
             }
         }
-        try await Task.sleep(for: .milliseconds(100))
+        try await wait { server.requests == 1 }
         _ = try? await hosts.load(request, now: { start }) { _ in throw HTTPClient.StatusError(statusCode: 429, retryAfter: 1) }
         _ = try await late.value
 
@@ -52,6 +53,7 @@ struct RefusedHostsTests {
             }
         }
         #expect(try await load(URLError(.cannotParseResponse)) == [1, 3])
+        await #expect(throws: URLError.self) { try await loadEach([1, 2]) { _ -> Int in throw URLError(.cannotParseResponse) } }
         await #expect(throws: HTTPClient.StatusError(statusCode: 429)) { try await load(HTTPClient.StatusError(statusCode: 429)) }
     }
 

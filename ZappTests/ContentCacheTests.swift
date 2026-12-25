@@ -26,6 +26,18 @@ struct ContentCacheTests {
         #expect(await cache.totalBytes() == 500)
     }
 
+    /// Every version starts with build 1 again.
+    @Test func rowsOfAnotherVersionAreNotReadAndClearedToo() async throws {
+        let old = HomeRowsStore(directory: folder, appVersion: "2.0.0 1")
+        let new = HomeRowsStore(directory: folder, appVersion: "2.1.0 1")
+        await old.save(StoredRows(rows: [CatalogRow(id: "a", title: "a", items: [])], loadedAt: .now), of: .home, from: .ard)
+        #expect(await old.load(.home, from: .ard) != nil)
+        #expect(await new.load(.home, from: .ard) == nil)
+
+        try await new.removeAll()
+        #expect(await old.load(.home, from: .ard) == nil)
+    }
+
     /// The real cache of the app next to real data of the user.
     @Test func clearingKeepsDownloadsProgressListAndSettings() async throws {
         let key = UUID().uuidString

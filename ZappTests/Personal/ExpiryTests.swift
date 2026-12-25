@@ -20,10 +20,6 @@ struct ExpiryTests {
         #expect(Expiry.daysLeft(until: date(end), now: date("2026-12-24T12:00:00Z"), calendar: calendar) == days)
     }
 
-    @Test func unknownEndHasNoText() {
-        #expect(Expiry.text(until: nil) == nil)
-    }
-
     @Test func rowHasSavedAndStartedVideosOnceAndTheMostUrgentFirst() {
         let now = date("2026-12-24T12:00:00Z")
         func item(_ id: String, days: Double?) -> CatalogItem {

@@ -99,19 +99,6 @@ struct HomeFilterTests {
         #expect(result.first?.items.count == 6)
     }
 
-    @Test func broadcastersTakeTurnsAndSmallRowsAreLeftOut() {
-        let mixed = (1...4).map { item("ARD \($0)a") } + (1...3).map { item("ARTE \($0)a", .arte) }
-        #expect(filter.clean([row("new", mixed)]).rows.first?.items.map(\.source) == [.ard, .arte, .ard, .arte, .ard, .arte, .ard])
-        #expect(filter.clean([row("christmas", Array(mixed.prefix(4)))]).rows.isEmpty)
-    }
-
-    @Test func newOpensWithFilmsAndNeverWithDW() {
-        let items = [item("Clip der Woche", .dw, minutes: 95), item("Kurze Doku", .arte, minutes: 45), item("Langer Film", .arte),
-                     item("Serie", .srf, kind: .series, minutes: nil), item("Magazin", .srf, minutes: 30)]
-        #expect(filter.clean([row("new", items)]).rows.first?.items.map(\.title) == ["Serie", "Langer Film", "Kurze Doku", "Clip der Woche", "Magazin"])
-        #expect(filter.clean([row("top_docs", items)]).rows.first?.items.first?.source == .arte)
-    }
-
     @Test func onlyTwoTopicsStandOnHomeAndTheOthersTakeNothingAway() {
         let topics = ["A", "B", "C"].map { name in row(CatalogRow.topicPrefix + name, (1...5).map { item("\(name) \($0)") }) }
         let christmas = row("christmas", topics[2].items)

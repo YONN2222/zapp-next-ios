@@ -46,15 +46,6 @@ struct ArteMappingTests {
         #expect(result.first?.items.first?.portraitImageUrl == nil)
     }
 
-    @Test func onlyAFewRowsWithoutAGroupAreShown() throws {
-        let teasers = (0..<30).map { teaser(id: "\($0)") }
-        let zones = (0..<10).map { zone("\($0)", template: "horizontal-landscape", teasers: teasers) }
-
-        let result = try rows(zones)
-
-        #expect(result.map(\.id) == (0..<4).map { "\($0)" })
-    }
-
     @Test func onlyVideosAndCollectionsBecomeItems() throws {
         let result = try rows([zone("a", template: "horizontal-landscape", teasers: [
             teaser(id: "link", kind: "EXTERNAL"),

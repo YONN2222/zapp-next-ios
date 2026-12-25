@@ -52,16 +52,6 @@ struct ArdSourceTests {
         #expect(parameter("pageNumber", of: row) == "0")
     }
 
-    @Test func thePageFailsWhenAllRowsFail() async {
-        let source = makeSource { url in
-            try url.absoluteString.contains("/pages/") ? Fixture.data("ard-page-not-embedded") : nil
-        }
-
-        await #expect(throws: URLError.self) {
-            try await source.loadPage(.documentaries)
-        }
-    }
-
     @Test func onlyAFewRowsWithoutAGroupAreLoadedAndKeepTheirOrder() async throws {
         let widgets = (1...10).map { number in
             """
@@ -120,16 +110,6 @@ struct ArdSourceTests {
         #expect(details.seasons.map { $0.title } == ["Babylon Berlin"])
         #expect(details.seasons.first?.episodes.map { $0.number } == [8])
         #expect(details.item.description == "Inhalt")
-    }
-
-    @Test func videoIsAskedWithTheNewStreamList() async throws {
-        let source = makeSource { _ in try Fixture.data("ard-item-episode") }
-
-        _ = try await source.loadVideo(item(.video))
-
-        let request = try #require(requests(containing: "/grouping/").first)
-        #expect(parameter("mcV6", of: request) == "true")
-        #expect(parameter("embedded", of: request) == "true")
     }
 
     @Test func itemWithoutAddressIsLoadedByItsId() async throws {

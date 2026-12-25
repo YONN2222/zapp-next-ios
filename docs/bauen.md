@@ -18,8 +18,6 @@ In Xcode mit Cmd+U oder im Terminal, mit einem Simulator, den es bei dir gibt:
 xcodebuild -project Zapp.xcodeproj -scheme Zapp -destination "platform=iOS Simulator,name=iPhone 17" test
 ```
 
-Einige Tests spielen echte Videos der Sender ab. Sie laufen nur mit `TEST_RUNNER_ZAPP_LIVE_TESTS=1` vor `xcodebuild`.
-
 ## Downloads ein- oder ausschalten
 
 Die Umgebungsvariable `ZAPP_DOWNLOADS` legt beim Bauen fest, ob Sendungen heruntergeladen werden können.

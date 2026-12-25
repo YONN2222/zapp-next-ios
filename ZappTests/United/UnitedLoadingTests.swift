@@ -94,8 +94,8 @@ struct UnitedLoadingTests {
     }
 
     @Test func nobodyWaitsForeverForOneOfSeveralBroadcasters() async throws {
-        ard.delay = .seconds(30)
-        let catalog = CatalogRepository(sources: [ard, arte], homeRowsStore: HomeRowsStore(directory: folder), timeout: .milliseconds(200))
+        ard.delay = .seconds(3600)
+        let catalog = CatalogRepository(sources: [ard, arte], homeRowsStore: HomeRowsStore(directory: folder), timeout: .seconds(10))
 
         let shows = try await catalog.loadShows([item("Folge", .ard, kind: .video), item("Folge", .arte, kind: .video)], choice: SourceChoice())
 

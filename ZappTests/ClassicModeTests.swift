@@ -36,11 +36,10 @@ struct ClassicModeTests {
             window.rootViewController = nil
         }
 
-        try await Task.sleep(for: .seconds(1))
-        #expect(session.navigator.selection == .live)
+        try await wait { session.navigator.selection == .live }
         for destination in [MainDestination.search, .myList, .live] {
             session.navigator.select(destination)
-            try await Task.sleep(for: .milliseconds(700))
+            try await Task.sleep(for: .milliseconds(400))
         }
         #expect(source.pageRequests == 0 && source.queries.isEmpty && source.seriesRequests == 0)
 
@@ -48,8 +47,7 @@ struct ClassicModeTests {
         session.settings.classicMode = false
         #expect(session.settings.startPage == .search)
         session.navigator.select(.home)
-        try await Task.sleep(for: .seconds(1))
-        #expect(source.pageRequests > 0)
+        try await wait { source.pageRequests > 0 }
     }
 
     @Test func kidsProfilesHaveNoClassicMode() {

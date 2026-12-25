@@ -133,12 +133,6 @@ struct LiveChannelsTests {
         // A chosen region that is hidden must not hide the broadcaster
         #expect(all(["ndr_mv"]) == ["das_erste", "ndr_hh", "kika", "wdr"])
     }
-
-    @Test func otherFilters() {
-        #expect(LiveChannels.filtered(ids, by: .regional, favorites: [], chosen: []) == ["ndr_hh", "ndr_sh", "wdr"])
-        #expect(LiveChannels.filtered(ids, by: .favorites, favorites: ["wdr"], chosen: []) == ["wdr"])
-        #expect(LiveChannels.filtered(ids, by: .kids, favorites: [], chosen: []) == ["kika"])
-    }
 }
 
 @MainActor

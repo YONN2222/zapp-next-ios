@@ -13,6 +13,9 @@ struct TakeOverProgressTests {
     }
 
     @Test func positionMovesToTheBroadcasterThatPlaysNow() {
+        library.takeOverProgress(of: ids, for: TestShow.make(id: "arte:1"))
+        #expect(library.startedShows.isEmpty)
+
         library.savePlaybackPosition(show: TestShow.make(id: "ard:other"), position: 5, duration: 100)
         library.savePlaybackPosition(show: TestShow.make(id: "ard:1"), position: 40, duration: 100)
 
@@ -30,10 +33,5 @@ struct TakeOverProgressTests {
 
         #expect(library.playbackPosition(for: "arte:1") == 20)
         #expect(library.startedShows.map(\.apiId) == ["arte:1"])
-    }
-
-    @Test func nothingChangesForAVideoNobodyHasStarted() {
-        library.takeOverProgress(of: ids, for: TestShow.make(id: "arte:1"))
-        #expect(library.startedShows.isEmpty)
     }
 }

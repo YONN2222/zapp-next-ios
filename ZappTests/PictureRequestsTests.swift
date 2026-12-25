@@ -25,10 +25,20 @@ private actor CountingServer {
     }
 
     var total: Int { requests.values.reduce(0) { $0 + $1.count } }
+
+    /// Nothing is running, and nobody has asked for anything new for a while.
+    func waitUntilQuiet() async throws {
+        var before = -1
+        while total != before || running.values.contains(where: { $0 > 0 }) {
+            before = total
+            try await Task.sleep(for: .milliseconds(700))
+        }
+    }
 }
 
 /// People in one household share an address, so a broadcaster must not get more requests than needed.
 @MainActor
+@Suite(.serialized)
 struct PictureRequestsTests {
     private let folder = URL.temporaryDirectory.appending(path: UUID().uuidString)
 
@@ -49,12 +59,18 @@ struct PictureRequestsTests {
         view.subviews.flatMap { [$0 as? UIScrollView].compactMap { $0 } + pages(in: $0) }
     }
 
-    private func scroll(_ window: UIWindow, by distance: CGFloat) async throws {
+    private func isShown(_ row: CatalogRow, _ loader: PictureLoader) -> Bool {
+        row.items.compactMap(\.landscapeImageUrl).contains { url in
+            (1...40).contains { loader.inMemory(.image(url), pixelWidth: $0 * 100) != nil }
+        }
+    }
+
+    private func scroll(_ window: UIWindow, by distance: CGFloat, _ server: CountingServer) async throws {
         let page = pages(in: window)
             .filter { $0.bounds.height > 400 && $0.convert($0.bounds, to: window).intersects(window.bounds) }
             .max { $0.contentSize.height < $1.contentSize.height }
         if let page { page.setContentOffset(CGPoint(x: 0, y: page.contentOffset.y + distance), animated: false) }
-        try await Task.sleep(for: .seconds(1))
+        try await server.waitUntilQuiet()
     }
 
     private func openApp(_ catalog: CatalogRepository, _ loader: PictureLoader) throws -> UIWindow {
@@ -86,7 +102,8 @@ struct PictureRequestsTests {
                 files: PictureFiles(directory: folder.appending(path: "pictures"), maximumBytes: 10_000_000)
             )
             let window = try openApp(CatalogRepository(sources: [source], homeRowsStore: store), loader)
-            try await Task.sleep(for: .seconds(3))
+            try await wait { await store.load(.home, from: .zdf) != nil && isShown(source.rows[0], loader) }
+            try await server.waitUntilQuiet()
             pictures.append(await server.requests["zdf.test"]?.count ?? 0)
             window.isHidden = true
             window.rootViewController = nil
@@ -117,18 +134,20 @@ struct PictureRequestsTests {
             window.rootViewController = nil
         }
 
-        try await Task.sleep(for: .seconds(4))
+        try await wait { sources.allSatisfy { source in source.rows.contains { isShown($0, loader) } } }
+        try await server.waitUntilQuiet()
         let atStart = await server.total
-        for _ in 0..<3 { try await scroll(window, by: 700) }
+        for _ in 0..<3 { try await scroll(window, by: 700, server) }
         let afterScrolling = await server.total
-        navigator.open(.allItems(row(9, of: .zdf, count: 60)))
-        try await Task.sleep(for: .seconds(2))
-        for _ in 0..<2 { try await scroll(window, by: 700) }
+        let grid = row(9, of: .zdf, count: 60)
+        navigator.open(.allItems(grid))
+        try await wait { isShown(grid, loader) }
+        for _ in 0..<2 { try await scroll(window, by: 700, server) }
         let afterGrid = await server.total
         navigator.paths = [:]
-        try await Task.sleep(for: .seconds(1))
+        try await server.waitUntilQuiet()
         loader.removeFromMemory()
-        for _ in 0..<2 { try await scroll(window, by: -700) }
+        for _ in 0..<2 { try await scroll(window, by: -700, server) }
 
         let requests = await server.requests
         let twice = requests.values.reduce(0) { $0 + $1.count - Set($1).count }

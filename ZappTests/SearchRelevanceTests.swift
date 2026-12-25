@@ -37,20 +37,19 @@ struct SearchRelevanceTests {
         let ard = FakeCatalogSource(.ard), zdf = FakeCatalogSource(.zdf), srf = FakeCatalogSource(.srf)
         ard.results = [item("Twist"), item("Die Maus")]
         srf.results = [item("Das Haus der Wissenschaft", nil, .srf), item("Maus", nil, .srf)]
-        srf.delay = .seconds(1)
+        srf.isHeld = true
         zdf.delay = .seconds(3600)
-        let catalog = CatalogRepository(sources: [zdf, srf, ard], timeout: .seconds(2), searchPatience: .milliseconds(300))
+        let catalog = CatalogRepository(sources: [zdf, srf, ard], timeout: .seconds(60), searchPatience: .milliseconds(300))
         let model = SearchModel(catalog: catalog)
         model.query = "Maus"
 
         let search = Task { await model.search() }
-        // The model waits 0.4 s for more letters
-        try await Task.sleep(for: .milliseconds(1000))
-        #expect(model.results.map(\.title) == ["Die Maus", "Twist"] && !model.isLoading)
+        try await wait { model.results.map(\.title) == ["Die Maus", "Twist"] && !model.isLoading }
 
         // A result is opened, which ends the task of the page
         search.cancel()
-        try await Task.sleep(for: .seconds(1))
+        srf.isHeld = false
+        try await wait { model.results.count == 4 }
         await model.search()
         #expect(model.results.map(\.title) == ["Die Maus", "Twist", "Maus", "Das Haus der Wissenschaft"])
         #expect(!model.hasFailed)
@@ -63,7 +62,7 @@ struct SearchRelevanceTests {
         zdf.delay = .seconds(3600)
         var updates: [[String]] = []
 
-        let found = try await CatalogRepository(sources: [ard, zdf], timeout: .seconds(1), searchPatience: .milliseconds(100))
+        let found = try await CatalogRepository(sources: [ard, zdf], timeout: .seconds(10), searchPatience: .milliseconds(100))
             .search("Maus") { updates.append($0.map(\.title)) }
 
         #expect(updates.first == ["Die Maus"] && found.map(\.title) == ["Die Maus"])

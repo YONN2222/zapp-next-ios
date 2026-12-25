@@ -18,8 +18,7 @@ struct UsagePagesTests {
         let root = UIHostingController(rootView: Text(verbatim: "a").usageNumbers(mayAsk: false, reporter: reporter).session(session))
         window.rootViewController = root
         window.makeKeyAndVisible()
-        try await Task.sleep(for: .milliseconds(300))
-        #expect(reporter.queue.count == 1)
+        try await wait { reporter.queue.count == 1 }
 
         // What the player does to the pages below it
         let player = UIViewController()
@@ -30,10 +29,11 @@ struct UsagePagesTests {
         try await Task.sleep(for: .milliseconds(300))
         #expect(reporter.queue.count == 1)
 
-        for selection in [MainDestination.live, .home] {
-            session.navigator.selection = selection
-            try await Task.sleep(for: .milliseconds(200))
-        }
+        session.navigator.selection = .live
+        try await wait { reporter.queue.count == 2 }
+        session.navigator.selection = .home
+        try await wait { reporter.queue.count == 3 }
+        try await Task.sleep(for: .milliseconds(200))
         #expect(reporter.queue.count == 3)
     }
 }

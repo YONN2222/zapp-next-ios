@@ -26,6 +26,10 @@ struct ZdfVideoTests {
         #expect(show.url_hls?.hasSuffix("master.m3u8?audiotrack=0:deu:TV%20Ton,1:deu:Audiodeskription") == true)
         #expect(show.url_hls?.contains("_a1a2_6628k_p61") == true)
         #expect(show.playbackUrl(for: .high)?.absoluteString == show.url_hls)
+        // Downloads take the files with normal sound. The smallest one is the normal one, so there is nothing lower
+        #expect(show.url_video.hasSuffix("_a1a2_1628k_p13v17.mp4"))
+        #expect(show.url_video_hd?.hasSuffix("_a1a2_6628k_p61v17.mp4") == true)
+        #expect(show.url_video_low == nil)
         #expect(show.duration == 5302)
         #expect(show.topic == "Das Traumschiff")
         #expect(show.channel == "ZDF")
@@ -54,17 +58,6 @@ struct ZdfVideoTests {
         let model = DetailsModel(item: item, catalog: CatalogRepository(sources: [server.source]))
         await model.load(startedShows: [], choice: SourceChoice())
         #expect(!model.hasNoDownload && !model.isDownloadOpen && model.video == nil && model.videoError != nil)
-    }
-
-    @Test func downloadsUseTheFilesWithNormalSound() async throws {
-        let server = fakeServer()
-
-        let show = try await server.source.loadVideo(item)
-
-        #expect(show.url_video.hasSuffix("_a1a2_1628k_p13v17.mp4"))
-        #expect(show.url_video_hd?.hasSuffix("_a1a2_6628k_p61v17.mp4") == true)
-        // The smallest file is the normal one, so there is nothing lower
-        #expect(show.url_video_low == nil)
     }
 
     @Test func filesAreChosenByHeightAndUnusableOnesAreLeftOut() async throws {

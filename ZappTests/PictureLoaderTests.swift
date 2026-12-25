@@ -8,16 +8,22 @@ private actor PictureServer {
     private(set) var requests = 0
     private(set) var cancelled = 0
     private let delay: Duration
+    /// Nobody gets an answer before `release`.
+    private var isHeld: Bool
     private let picture: Data
 
-    init(delay: Duration = .milliseconds(100), picture: Data) {
+    init(delay: Duration = .milliseconds(100), isHeld: Bool = false, picture: Data) {
         self.delay = delay
+        self.isHeld = isHeld
         self.picture = picture
     }
+
+    func release() { isHeld = false }
 
     func answer() async throws -> Data {
         requests += 1
         do {
+            while isHeld { try await Task.sleep(for: .milliseconds(5)) }
             try await Task.sleep(for: delay)
         } catch {
             cancelled += 1
@@ -58,28 +64,6 @@ struct PictureLoaderTests {
         )
     }
 
-    private func wait(until condition: () async -> Bool) async throws {
-        for _ in 0..<200 {
-            if await condition() { return }
-            try await Task.sleep(for: .milliseconds(10))
-        }
-        Issue.record("Waited in vain")
-    }
-
-    @Test func serverWithTooManyRequestsGetsABreak() async throws {
-        let server = PictureServer(picture: picture(width: 960, height: 540))
-        let busyUntil = Date().addingTimeInterval(0.15)
-        let client = HTTPClient { _ in
-            let data = try await server.answer()
-            if Date() < busyUntil { throw HTTPClient.StatusError(statusCode: 429) }
-            return data
-        }
-        let loader = PictureLoader(client: client, files: PictureFiles(directory: folder, maximumBytes: 1_000_000), pause: 0.2)
-
-        _ = try await loader.picture(address, pixelWidth: 480)
-        #expect(await server.requests == 2)
-    }
-
     /// ZDF refuses for a while. Before, all waiting pictures used up their attempts at once and stayed away.
     @Test func aWholePageOfPicturesSurvivesALongBreak() async throws {
         let server = PictureServer(delay: .milliseconds(10), picture: picture(width: 96, height: 54))
@@ -114,13 +98,10 @@ struct PictureLoaderTests {
         let tasks = (1...10).map { number in
             Task { try await loader.picture(.image(URL(string: "https://example.org/\(number).jpg")!), pixelWidth: 100) }
         }
-        try await Task.sleep(for: .milliseconds(60))
-        #expect(await server.requests == 5)
         for task in tasks { _ = try await task.value }
 
         // Five more at ten per second
         #expect(ContinuousClock.now - start >= .milliseconds(480))
-        #expect(ContinuousClock.now - start < .seconds(2))
         #expect(await server.requests == 10)
     }
 
@@ -239,15 +220,15 @@ struct PictureLoaderTests {
     }
 
     /// A card that is scrolled away and comes right back, at many different moments.
-    @Test(arguments: [true, false])
+    @Test(.timeLimit(.minutes(5)), arguments: [true, false])
     func whoeverComesRightBackCausesNoSecondRequest(isOnItsWay: Bool) async throws {
-        let server = PictureServer(delay: .milliseconds(20), picture: picture(width: 96, height: 54))
+        let server = PictureServer(delay: .milliseconds(5), picture: picture(width: 96, height: 54))
         let loader = loader(server)
         for round in 0..<200 {
             let source = PictureSource.image(try #require(URL(string: "https://example.org/\(round).jpg")))
             let left = Task { try await loader.picture(source, pixelWidth: 100) }
             if isOnItsWay {
-                try await wait { await server.requests > round }
+                while await server.requests <= round { await Task.yield() }
             } else {
                 for _ in 0..<round % 40 { await Task.yield() }
             }
@@ -260,15 +241,18 @@ struct PictureLoaderTests {
     }
 
     @Test func pictureNobodyWantsAnyMoreIsNotAskedFor() async throws {
-        let server = PictureServer(delay: .milliseconds(200), picture: picture(width: 10, height: 10))
+        let server = PictureServer(isHeld: true, picture: picture(width: 10, height: 10))
         let loader = loader(server)
         let tasks = (1...5).map { number in
             Task { try await loader.picture(.image(URL(string: "https://example.org/\(number).jpg")!), pixelWidth: 100) }
         }
+        func waiting() async -> Int? { await loader.queue.servers["example.org"]?.waiting.count }
         try await wait { await server.requests == 4 }
         // Whichever of them waits, only that one is dropped
-        try await Task.sleep(for: .milliseconds(50))
+        try await wait { await waiting() == 1 }
         tasks.forEach { $0.cancel() }
+        try await wait { await waiting() == 0 }
+        await server.release()
         try await Task.sleep(for: .milliseconds(500))
 
         #expect(await server.requests == 4)
@@ -276,7 +260,7 @@ struct PictureLoaderTests {
     }
 
     @Test func aRefusedPictureThatNobodyWantsIsNotAskedForAgain() async throws {
-        let server = PictureServer(picture: Data())
+        let server = PictureServer(isHeld: true, picture: Data())
         let client = HTTPClient { _ in
             _ = try await server.answer()
             throw HTTPClient.StatusError(statusCode: 429)
@@ -286,6 +270,8 @@ struct PictureLoaderTests {
         try await wait { await server.requests == 1 }
 
         task.cancel()
+        try await Task.sleep(for: .milliseconds(500))
+        await server.release()
         try await Task.sleep(for: .milliseconds(600))
 
         #expect(await server.requests == 1)

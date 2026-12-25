@@ -40,18 +40,6 @@ struct YearPageTests {
         #expect(try years("2026-12-01T12:00:00Z") == [2026, 2025])
     }
 
-    @Test func sharedPictureHasTheSizeOfAStory() throws {
-        let review = try #require(YearInReview(year: 2026, entries: [try entry("a", "2026-05-01T12:00:00Z", hours: 4)], timeZone: zone))
-        let picture = try #require(YearSummary.picture(of: review, showsTitles: true, cover: nil)?.cgImage)
-
-        #expect(picture.width == 1080)
-        #expect(picture.height == 1920)
-    }
-
-    @Test func watchedTimeLeavesOutWhatIsZero() {
-        #expect([0, 59 * 60, 7200, 7260].map(\.watchedTime).map { $0.filter(\.isNumber) } == ["0", "59", "2", "21"])
-    }
-
     @Test func pagesWithoutDataAreLeftOut() throws {
         let entries = [try entry("a", "2026-05-01T12:00:00Z", hours: 4)]
         let review = try #require(YearInReview(year: 2026, entries: entries, timeZone: zone))

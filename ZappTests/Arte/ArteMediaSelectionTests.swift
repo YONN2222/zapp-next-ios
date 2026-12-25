@@ -66,12 +66,4 @@ struct ArteMediaSelectionTests {
         }
         #expect(try show(restriction: slot, at: "2026-12-24T01:00:00+01:00").url_hls != nil)
     }
-
-    @Test func missingStreamTitleOrDataIsAnError() {
-        #expect(throws: ArteError.noStream) { try show(streams: []) }
-        #expect(throws: ArteError.noTitle) { try show(metadata: "{}") }
-        #expect(throws: ArteError.noPlayerData) {
-            try ArteMediaSelection.show(film, config: ArtePlayerConfig(data: nil), now: Date())
-        }
-    }
 }

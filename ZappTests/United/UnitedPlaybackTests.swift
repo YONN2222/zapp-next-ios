@@ -99,9 +99,7 @@ extension PlayerTests {
 
             player.retry()
             #expect(player.phase == .loading && player.isPlaying)
-            for _ in 0..<100 where player.source?.show?.url_video.contains("expired") == true {
-                try await Task.sleep(for: .milliseconds(20))
-            }
+            try await wait { player.source?.show?.url_video.contains("expired") == false }
 
             #expect(player.source?.show?.url_video == "https://example.org/video.mp4")
             #expect(player.currentTime == 300)

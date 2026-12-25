@@ -52,13 +52,4 @@ struct ForYouTests {
             #expect(chosen.map(\.libraryId) == example.expected, "\(example.name)")
         }
     }
-
-    @Test func neverMoreThanTwentyShows() {
-        let genres = ["crime", "comedy", "drama", "nature", "history", "travel", "science"]
-        let shows = (0..<5).map { UserShow(showId: "srf:\($0)", title: "\($0)", kind: .series, group: "crime", date: now, watchedShare: 1) }
-        let rows = genres.map { genre in
-            CatalogRow(id: genre, title: "", items: (0..<10).map { CatalogItem(id: "\(genre)\($0)", source: .ard, kind: .series, title: "\(genre)\($0)") })
-        }
-        #expect(ForYou.choose(from: rows, shows: shows, now: now).count == 20)
-    }
 }

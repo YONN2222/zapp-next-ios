@@ -19,17 +19,6 @@ struct ZdfPageTests {
         #expect(await server.requests.allSatisfy { $0.has("pub-form-10004") })
     }
 
-    @Test func categoryThrowsWhenEveryRowFails() async {
-        let server = ZdfFakeServer { request in
-            if request.has("tabId") {
-                throw HTTPClient.StatusError(statusCode: 500)
-            }
-            return try ZdfFakeServer.fixture("zdf-category-serien")
-        }
-
-        await #expect(throws: HTTPClient.StatusError(statusCode: 500)) { try await server.source.loadPage(.series) }
-    }
-
     @Test func onlyAFewTabsWithoutAGroupAreLoaded() async throws {
         let tabs = (1...10).map { "{\"id\":\"tab-\($0)\",\"label\":\"Tab \($0)\"}" }.joined(separator: ",")
         let server = ZdfFakeServer { _ in

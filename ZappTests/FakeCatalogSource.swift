@@ -20,6 +20,8 @@ final class FakeCatalogSource: CatalogSource {
     /// Its videos have nothing that can be stored.
     var hasNoFile = false
     var delay = Duration.zero
+    /// Its search does not answer before this is false again.
+    var isHeld = false
     /// Asked before every page, for tests with a server that refuses.
     var client: HTTPClient?
     private(set) var pageRequests = 0
@@ -94,6 +96,7 @@ final class FakeCatalogSource: CatalogSource {
 
     @MainActor func search(_ query: String) async throws -> [CatalogItem] {
         queries.append(query)
+        while isHeld { try await Task.sleep(for: .milliseconds(5)) }
         try await Task.sleep(for: delay)
         if let error { throw error }
         return results

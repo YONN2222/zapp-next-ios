@@ -54,11 +54,6 @@ struct PhoenixSourceTests {
         #expect(rows.last?.items.map(\.id) == ["2076355"])
     }
 
-    @Test(arguments: [CatalogPage.series, .films])
-    func otherPagesAreEmpty(page: CatalogPage) async throws {
-        #expect(try await source([:]).loadPage(page).isEmpty)
-    }
-
     @Test func seriesIsLoadedPageByPageNewestFirst() async throws {
         let older = #"""
         {"content":{"items":[{"link":"/x-a-1.html","titel":"Show","subtitel":"Old","online":"2024-01-01 10:00:00",

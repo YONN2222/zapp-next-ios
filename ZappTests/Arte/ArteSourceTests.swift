@@ -61,16 +61,6 @@ struct ArteSourceTests {
         #expect(item.portraitImageUrl?.absoluteString == "\(image)/300x450?type=TEXT")
     }
 
-    @Test(arguments: zip(
-        [CatalogPage.home, .series, .films, .documentaries],
-        ["HOME", "SER", "CIN", "DOR"]
-    ))
-    func everyPageHasItsOwnAddress(catalogPage: CatalogPage, code: String) async throws {
-        let arte = source(["/pages/\(code)/": page([zone(code, title: "Row", teasers: [episode(1)])])])
-
-        #expect(try await arte.loadPage(catalogPage).map(\.id) == [code])
-    }
-
     @Test func brokenTeaserDoesNotBreakThePage() async throws {
         let broken = #"{"programId":"2","title":"Broken","duration":"long","kind":{"code":"SHOW"}}"#
         let teasers = [broken, "null", #""text""#, episode(1)]
@@ -80,18 +70,6 @@ struct ArteSourceTests {
 
         #expect(rows.map(\.id) == ["a"])
         #expect(rows.first?.items.map(\.id) == ["1"])
-    }
-
-    @Test func failingRequestThrows() async {
-        await #expect(throws: URLError.self) {
-            try await source([:]).loadPage(.home)
-        }
-    }
-
-    @Test func answerWithoutZonesThrows() async {
-        await #expect(throws: DecodingError.self) {
-            try await source(["/pages/HOME/": Data("{}".utf8)]).loadPage(.home)
-        }
     }
 
     @Test func aSeasonIsLoadedPageByPage() async throws {

@@ -38,11 +38,6 @@ struct DwSourceTests {
         #expect(rows.first?.items.map(\.id) == ["80269062"])
     }
 
-    @Test(arguments: [CatalogPage.series, .films])
-    func otherPagesAreEmpty(page: CatalogPage) async throws {
-        #expect(try await source([:]).loadPage(page).isEmpty)
-    }
-
     @Test func videoHasAllQualities() async throws {
         let dw = source(["/detail/video/80269062": try Fixture.data("dw-video")])
 

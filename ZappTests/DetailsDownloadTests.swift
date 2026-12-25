@@ -41,15 +41,16 @@ struct DetailsDownloadTests {
 
     @Test func nothingIsSaidBeforeAllHaveAnswered() async throws {
         ard.results = [film(.ard, seconds: 5214)]
-        ard.delay = .milliseconds(400)
+        ard.isHeld = true
         zdf.hasNoFile = true
         let model = model(film(.zdf, seconds: 5209))
 
         let loading = Task { await model.load(startedShows: [], choice: SourceChoice()) }
-        for _ in 0..<100 where model.video == nil { try await Task.sleep(for: .milliseconds(5)) }
-        #expect(model.video != nil && model.downloadableVideo == nil)
+        try await wait { model.video != nil }
+        #expect(model.downloadableVideo == nil)
         #expect(!model.hasNoDownload && model.isDownloadOpen)
 
+        ard.isHeld = false
         await loading.value
         #expect(model.downloadableVideo != nil && !model.hasNoDownload && !model.isDownloadOpen)
     }

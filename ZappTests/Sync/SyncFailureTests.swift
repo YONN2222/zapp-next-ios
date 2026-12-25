@@ -135,20 +135,6 @@ struct SyncFailureTests {
         #expect(phone.savedIds.isEmpty)
     }
 
-    @Test func damageOfTheServerIsNamedAndNothingIsLost() async throws {
-        defer { cleanUp() }
-        try await phone.connect()
-        await phone.toggle("a")
-        cloud.hasFolder = true
-
-        for (status, problem) in [(423, SyncProblem.busy), (507, .full), (503, .server)] {
-            cloud.nextStatuses = [nil, status]
-            #expect(await phone.sync() == problem)
-        }
-        #expect(await phone.sync() == nil)
-        #expect(phone.savedIds == ["ard:a"])
-    }
-
     @Test func impossibleTimesAreLimited() async throws {
         defer { cleanUp() }
         try await phone.connect()

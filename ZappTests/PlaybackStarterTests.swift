@@ -12,15 +12,12 @@ struct PlaybackStarterTests {
         return PlaybackStarter(catalog: CatalogRepository(sources: [source]))
     }
 
-    @Test func seriesPlaysItsNextEpisode() async throws {
+    @Test func seriesPlaysItsNextEpisodeIfItHasOne() async throws {
         let episode = CatalogItem(id: UUID().uuidString, source: .ard, kind: .video, title: "Folge 1")
         let starter = starter([Season(title: "Staffel 1", page: EpisodePage(episodes: [Episode(item: episode, number: 1)]))])
 
         #expect(try await starter.video(for: series).id == episode.id)
-    }
-
-    @Test func seriesWithoutEpisodesHasNothingToPlay() async {
-        await #expect(throws: CatalogError.noEpisodes) { try await starter([]).video(for: series) }
+        await #expect(throws: CatalogError.noEpisodes) { try await self.starter([]).video(for: series) }
     }
 
     @Test(arguments: [CatalogItemKind.video, .series])
@@ -29,7 +26,7 @@ struct PlaybackStarterTests {
         let starter = PlaybackStarter(catalog: CatalogRepository(sources: [source]))
 
         starter.play(CatalogItem(id: UUID().uuidString, source: .zdf, kind: kind, title: "Titel"))
-        for _ in 0..<50 where starter.isLoading { try await Task.sleep(for: .milliseconds(50)) }
+        try await wait { !starter.isLoading }
 
         #expect(starter.error as? CatalogError == .resting(.zdf))
         #expect(playbackErrorText(CatalogError.resting(.zdf)).hasPrefix("ZDF "))

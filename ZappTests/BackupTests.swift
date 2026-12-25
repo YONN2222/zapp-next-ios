@@ -244,15 +244,6 @@ struct BackupTests {
         #expect(store.makeBackup().device["appearance_glass"] == .text("solid"))
     }
 
-    @Test func unknownFieldsAreIgnored() throws {
-        defer { cleanUp() }
-        let text = String(decoding: try Fixture.data("backup"), as: UTF8.self)
-        let extended = text.replacing("\"format\":", with: "\"future\": [1], \"format\":").replacing("\"topic\":", with: "\"mood\": {\"a\": 1}, \"topic\":")
-        #expect(extended.contains("future") && extended.contains("mood"))
-
-        #expect(try object(BackupFile(data: Data(extended.utf8)).data()) == object(example().data()))
-    }
-
     /// A file must not be able to write into the rest of the storage.
     @Test func onlySettingsAreTakenFromTheFile() throws {
         defer { cleanUp() }

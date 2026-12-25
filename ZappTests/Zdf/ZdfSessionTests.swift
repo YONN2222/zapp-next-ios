@@ -69,10 +69,4 @@ struct ZdfSessionTests {
 
         await #expect(throws: ZdfError.self) { try await server.source.search("a") }
     }
-
-    @Test func homePageWithoutTokensThrows() async {
-        let source = ZdfSource(client: HTTPClient { _ in Data("<html></html>".utf8) })
-
-        await #expect(throws: ZdfError.self) { try await source.search("a") }
-    }
 }

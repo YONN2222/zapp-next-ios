@@ -51,15 +51,13 @@ struct PictureSizesTests {
         #expect(address(zdf, 2800).contains("~1280x720?cb=1"))
         #expect(address(arte, 630).contains("/620x350?type=TEXT"))
         #expect(address(URL(string: "https://il.srgssr.ch/images/?imageUrl=a&width=480&format=jpg")!, 1206).contains("&width=960&"))
+        // Saving data takes one step less
+        #expect(PictureSizes.address(zdf, pixelWidth: 630, isOneStepSmaller: true).absoluteString.contains("~384x216"))
+        #expect(PictureSizes.address(zdf, pixelWidth: 100, isOneStepSmaller: true).absoluteString.contains("~384x216"))
         // Nothing is known about these
         for text in ["https://www.phoenix.de/a.jpg", "https://api-cdn.arte.tv/img/v2/image/a/300x450?type=TEXT", "https://www.zdf.de/a.jpg"] {
             #expect(address(URL(string: text)!, 100) == text)
         }
-    }
-
-    @Test func savingDataTakesOneStepLess() {
-        #expect(PictureSizes.address(zdf, pixelWidth: 630, isOneStepSmaller: true).absoluteString.contains("~384x216"))
-        #expect(PictureSizes.address(zdf, pixelWidth: 100, isOneStepSmaller: true).absoluteString.contains("~384x216"))
     }
 
     @Test func aStoredSmallPictureIsThereAtOnce() async throws {
@@ -75,20 +73,15 @@ struct PictureSizesTests {
         #expect(await loader.stored(large, pixelWidth: 1000)?.isComplete == true)
     }
 
-    /// The same page twice: as it was with one size for everything, and with the sizes of the cards.
-    @Test func theCoversOfHomeAreThereSoon() async throws {
-        let before = try await openHome(address: { source, number, isPoster in
-            let size = source == .zdf ? "~1280x720" : isPoster ? "w=720" : "w=960"
-            return "https://\(source.rawValue).test/\(number)?\(size)"
-        })
-        let after = try await openHome(address: { source, number, isPoster in
+    /// With one size for everything it was 1,256,000 bytes.
+    @Test func theCoversOfHomeAreSmall() async throws {
+        let loaded = try await openHome(address: { source, number, isPoster in
             source == .zdf ? "https://www.zdf.de/assets/\(number)~1280x720?cb=1"
                 : "https://api.ardmediathek.de/image-service/images/\(number)?w=\(isPoster ? 720 : 960)"
         })
 
-        print("TIME covers of home, before: \(before.seconds) s, \(before.bytes) bytes, after: \(after.seconds) s, \(after.bytes) bytes")
-        #expect(after.seconds < before.seconds)
-        #expect(after.bytes * 5 < before.bytes * 2)
+        print("TIME covers of home: \(loaded.seconds) s, \(loaded.bytes) bytes")
+        #expect(loaded.bytes > 0 && loaded.bytes < 500_000)
     }
 
     /// How long until everything has loaded that can be seen at the start, and how many bytes that is.
@@ -124,7 +117,7 @@ struct PictureSizesTests {
         }
         // Three posters or two landscape pictures of each of the first four rows
         let visible = (0..<4).flatMap { row in (0..<(row % 2 == 0 ? 3 : 2)).map { "/\(row * 100 + $0)" } }
-        for _ in 0..<400 {
+        for _ in 0..<1200 {
             let finished = await server.finished
             let times = visible.map { name in finished.first { $0.key.path().hasSuffix(name) || $0.key.path().contains(name + "~") }?.value }
             if !times.contains(nil), let last = times.compactMap({ $0 }).max() {

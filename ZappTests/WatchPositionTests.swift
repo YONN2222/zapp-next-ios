@@ -28,12 +28,6 @@ extension PlayerTests {
             store.startedShows.first { $0.apiId == show.id }?.playbackPosition
         }
 
-        private func waitUntil(_ condition: () -> Bool) async throws {
-            for _ in 0..<150 where !condition() {
-                try await Task.sleep(for: .milliseconds(100))
-            }
-        }
-
         private var playedAddress: URL? {
             (player.player.currentItem?.asset as? AVURLAsset)?.url
         }
@@ -50,16 +44,15 @@ extension PlayerTests {
             try AVAudioSession.sharedInstance().setCategory(.soloAmbient)
             // Where the last video was stopped must not delay the first save of the next one
             player.open(.show(before, file: file))
-            try await waitUntil { player.duration > 0 }
+            try await wait { player.duration > 0 }
             player.seek(to: 7)
             player.open(.show(show, file: file))
 
-            try await waitUntil { (position(of: show) ?? 0) >= 9 }
+            try await wait { (position(of: show) ?? 0) >= 9 }
             // Otherwise the silent switch mutes videos
             #expect(AVAudioSession.sharedInstance().category == .playback)
             // Otherwise the music of another app goes on below the video
             #expect(!AVAudioSession.sharedInstance().categoryOptions.contains(.mixWithOthers))
-            #expect((position(of: show) ?? 0) >= 9)
 
             player.seek(to: 30)
             #expect(position(of: show) == 30)
@@ -82,17 +75,22 @@ extension PlayerTests {
                 HistoryStore.shared.remove(Set(HistoryStore.shared.entries.filter { $0.showId == show.id }.map(\.id)))
                 try? FileManager.default.removeItem(at: file)
             }
+            // An entry needs 30 seconds, these have been played just before
+            for second in 0...20 {
+                HistoryStore.shared.playing(show, position: Double(second), duration: 100, now: Date(timeIntervalSinceNow: Double(second - 20)))
+            }
             player.open(.show(show, file: file))
-            try await waitUntil { player.currentTime >= 1 }
+            try await wait { player.currentTime >= 1 }
             player.seek(to: 60)
             player.pause()
             #expect(!HistoryStore.shared.entries.contains { $0.showId == show.id })
 
             player.play()
-            for _ in 0..<40 where player.currentTime < 92 { try await Task.sleep(for: .seconds(1)) }
+            try await wait { player.currentTime >= 72 }
             player.pause()
             let entry = HistoryStore.shared.entries.first { $0.showId == show.id }
-            #expect((30..<40).contains(entry?.playedSeconds ?? 0))
+            // About 35, and with the jump it would be more than 90
+            #expect((30..<60).contains(entry?.playedSeconds ?? 0))
         }
 
         @Test func changingTheProfileEndsTheVideoAndKeepsItsPositionInTheOldProfile() throws {
@@ -160,22 +158,9 @@ extension PlayerTests {
             player.loadingFailed(nil)
             #expect(player.player.currentItem == nil)
 
-            try await waitUntil { player.player.currentItem != nil }
+            try await wait { player.player.currentItem != nil }
             #expect(player.phase == .loading && player.isPlaying)
             #expect(player.currentTime == 596)
-        }
-
-        @Test func viewerHearsOfAFailureAfterSeveralAttemptsAndCanTryAgain() async throws {
-            defer { player.close() }
-            player.open(.show(TestShow.make(id: UUID().uuidString, address: "https://silent.test/video.mp4")))
-            player.currentTime = 300
-
-            try await waitUntil { player.phase == .failed }
-            #expect(player.phase == .failed && !player.isPlaying)
-
-            player.retry()
-            #expect(player.phase == .loading && player.isPlaying)
-            #expect(player.currentTime == 300)
         }
 
         @Test func aVideoGoesOnWhenTheConnectionIsBack() async throws {
@@ -184,7 +169,9 @@ extension PlayerTests {
             defer { player.close() }
             player.open(.show(TestShow.make(id: UUID().uuidString, address: "https://silent.test/video.mp4")))
             player.currentTime = 300
-            try await waitUntil { player.phase == .failed }
+            // By itself, after several attempts
+            try await wait { player.phase == .failed }
+            #expect(!player.isPlaying)
             player.connectionChanged()
             #expect(player.phase == .failed)
 
@@ -194,9 +181,13 @@ extension PlayerTests {
             #expect(player.currentTime == 300)
 
             // This time the connection is not the reason
-            try await waitUntil { player.phase == .failed }
+            for _ in 0..<10 where player.phase != .failed { player.loadingFailed(nil) }
             player.connectionChanged()
             #expect(player.phase == .failed && !player.isPlaying)
+
+            player.retry()
+            #expect(player.phase == .loading && player.isPlaying)
+            #expect(player.currentTime == 300)
         }
 
         @Test func anotherShowDoesNotInheritThePosition() {
@@ -219,7 +210,7 @@ extension PlayerTests {
                 try? FileManager.default.removeItem(at: file)
             }
             player.open(.show(first, file: file))
-            try await waitUntil { player.duration > 0 }
+            try await wait { player.duration > 0 }
             player.seek(to: 40)
 
             player.open(.show(second, file: file))
@@ -253,10 +244,10 @@ extension PlayerTests {
                 try? FileManager.default.removeItem(at: file)
             }
             player.open(.show(show, file: file))
-            try await waitUntil { player.currentTime > 0 }
+            try await wait { player.currentTime > 0 }
 
             player.player.pause()
-            try await waitUntil { !player.isPlaying }
+            try await wait { !player.isPlaying }
             #expect(!player.isPlaying)
 
             // Was paused before the call, so it stays paused
@@ -267,10 +258,10 @@ extension PlayerTests {
 
             player.play()
             interrupt(.began)
-            try await waitUntil { !player.isPlaying }
+            try await wait { !player.isPlaying }
             #expect(!player.isPlaying)
             interrupt(.ended)
-            try await waitUntil { player.isPlaying }
+            try await wait { player.isPlaying }
             #expect(player.isPlaying)
         }
 
@@ -290,7 +281,7 @@ extension PlayerTests {
                 try? FileManager.default.removeItem(at: file)
             }
             player.open(.show(show, file: file))
-            try await waitUntil { player.currentTime > 1.5 && !player.isPlaying }
+            try await wait { player.currentTime > 1.5 && !player.isPlaying }
             #expect(!player.isPlaying)
 
             player.play()

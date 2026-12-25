@@ -7,9 +7,9 @@ extension PlayerTests {
     struct NextEpisodeTests {
         private let player = VideoPlayerManager()
 
-        /// Plays a video of 3 seconds to its end. Returns how often the next episode was prepared and started.
+        /// Plays a video of two seconds to its end. Returns how often the next episode was prepared and started.
         private func playToTheEnd(isDeclined: Bool = false) async throws -> (prepared: Int, started: Int) {
-            let file = try makeSilentFile(seconds: 3)
+            let file = try makeSilentFile(seconds: 2)
             let show = TestShow.make(id: UUID().uuidString)
             defer {
                 player.close()
@@ -24,10 +24,7 @@ extension PlayerTests {
                 play: { counts.started += 1 },
                 isDeclined: isDeclined
             )
-            for _ in 0..<100 where player.currentTime < 2.9 || player.isPlaying {
-                try await Task.sleep(for: .milliseconds(100))
-            }
-            #expect(player.currentTime >= 2.9 && !player.isPlaying)
+            try await wait { player.currentTime >= 1.9 && !player.isPlaying }
             return counts
         }
 

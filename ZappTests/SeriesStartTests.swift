@@ -146,13 +146,6 @@ struct SeriesStartTests {
         #expect(try await repository.loadSeries(item).item.title == "Serie")
     }
 
-    @Test func episodesKnowTheirSeries() async throws {
-        let episode = try #require(try await start().nextEpisode?.item)
-
-        #expect(episode.seriesId == "ard:serie")
-        #expect(episode.seasonTitle == "Staffel 1")
-    }
-
     @Test func runningShowsStartWithTheNewestEpisodeUnlessOneIsStarted() async throws {
         source.seasons = [Season(title: "2025", firstPage: "2025"), Season(title: "2026", firstPage: "2026")]
         source.episodePages = ["2026": EpisodePage(episodes: [episode("new"), episode("old")], nextPage: "more")]

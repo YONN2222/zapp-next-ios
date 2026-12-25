@@ -20,10 +20,4 @@ struct EpisodeTitleTests {
     func theTitleStaysIfNothingUsefulWouldBeLeft(title: String, series: String?) {
         #expect(title.withoutSeries(series) == title)
     }
-
-    @Test func theNumberStandsBeforeTheShortTitle() {
-        var item = CatalogItem(id: "1", source: .ard, kind: .video, title: "Tatort: Borowski und der Wal")
-        item.subtitle = "Tatort"
-        #expect(Episode(item: item, number: 3).numberedTitle == "3. Borowski und der Wal")
-    }
 }

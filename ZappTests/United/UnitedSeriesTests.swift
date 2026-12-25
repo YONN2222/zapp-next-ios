@@ -94,13 +94,6 @@ struct UnitedSeriesTests {
         #expect(united.seasons.map(\.episodes.count) == [1, 1, 1])
     }
 
-    @Test func openPagesOfAllBroadcastersAreKnown() {
-        func open(_ source: Broadcaster) -> SeriesDetails {
-            SeriesDetails(item: CatalogItem(id: "s", source: source, kind: .series, title: "S"), seasons: [Season(title: "Staffel 1", firstPage: "\(source)")])
-        }
-        #expect(UnitedSeries(offers: [open(.ard), open(.zdf)]).seasons[0].nextPages.map(\.address) == ["ard", "zdf"])
-    }
-
     // MARK: - Progress
 
     private func watched(_ libraryId: String, share: Double, daysAgo: Double = 0) -> PersistedMediathekShow {

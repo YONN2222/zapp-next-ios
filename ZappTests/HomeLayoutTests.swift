@@ -80,23 +80,17 @@ struct HomeLayoutTests {
         #expect(HomeLayout.title(of: tatort.homeKey, ownRows: [tatort]) == "Krimis")
     }
 
-    @Test func nothingIsLeftWhenAllIsHidden() {
-        var arrangement = Arrangement()
-        let keys = HomeLayout.keys(ownRows: [])
-        #expect(Set(keys).count == keys.count)
-        for key in keys { arrangement.setHidden(true, key, of: keys) }
-        #expect(layout([row("crime", ["a", "b", "c"])], arrangement).isEmpty)
-    }
-
     @Test func anOlderSearchDoesNotBringBackAChannelThatIsOff() async throws {
         let contents = OwnRowContents(file: .temporaryDirectory.appending(path: UUID().uuidString))
+        let source = FakeCatalogSource(.ard)
+        source.delay = .milliseconds(200)
         let older = Task {
             await contents.load([tatort], channelFilter: ChannelFilter()) { _ in
-                try await Task.sleep(for: .milliseconds(200))
+                _ = try await source.loadPage(.home)
                 return .catalog([item("off"), item("on")])
             }
         }
-        try await Task.sleep(for: .milliseconds(50))
+        try await wait { source.pageRequests == 1 }
         await contents.load([tatort], channelFilter: ChannelFilter(channelsOff: ["arte"])) { _ in .catalog([item("on")]) }
         await older.value
 

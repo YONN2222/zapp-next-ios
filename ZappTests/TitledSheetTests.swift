@@ -19,11 +19,6 @@ struct TitledSheetTests {
         }
     }
 
-    private func waitUntil(_ condition: () -> Bool) async throws {
-        for _ in 0..<100 where !condition() { try await Task.sleep(for: .milliseconds(50)) }
-        #expect(condition())
-    }
-
     /// What "Watch live" on the sheet of the programme does: the player must not close together with the sheet.
     @Test func whatOpensAfterTheSheetStaysOpen() async throws {
         let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
@@ -38,9 +33,9 @@ struct TitledSheetTests {
         model.onDismiss = { root.present(player, animated: true) }
 
         model.isOpen = true
-        try await waitUntil { root.presentedViewController != nil }
+        try await wait { root.presentedViewController != nil }
         model.isOpen = false
-        try await waitUntil { root.presentedViewController === player }
+        try await wait { root.presentedViewController === player }
         try await Task.sleep(for: .seconds(1))
 
         #expect(root.presentedViewController === player)

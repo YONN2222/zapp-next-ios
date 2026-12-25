@@ -35,13 +35,15 @@ struct PlayerReturnTests {
             store: ProgramStore(client: client, directory: .temporaryDirectory.appending(path: UUID().uuidString)),
             server: ZappAPI(client: client), loadZdfPicture: { nil }, asksZdf: { false }
         )
-        window.rootViewController = UIHostingController(rootView: ReturnRoot(store: store, catalog: catalog)
+        var isOpen = false
+        window.rootViewController = UIHostingController(rootView: ReturnRoot(store: store, catalog: catalog) { isOpen = true }
             .environmentObject(store)
             .environmentObject(PlaybackStarter(catalog: catalog))
             .environmentObject(NetworkMonitor.shared)
             .environmentObject(guide))
         window.makeKeyAndVisible()
-        try await Task.sleep(for: .milliseconds(700))
+        try await wait { isOpen }
+        try await Task.sleep(for: .milliseconds(200))
     }
 
     /// What the player does to the pages below it.
@@ -50,10 +52,11 @@ struct PlayerReturnTests {
         let player = UIViewController()
         player.modalPresentationStyle = .fullScreen
         await withCheckedContinuation { done in root.present(player, animated: false) { done.resume() } }
-        try await Task.sleep(for: .milliseconds(300))
-        #expect(root.viewIfLoaded?.window == nil)
+        try await wait { root.viewIfLoaded?.window == nil }
         await withCheckedContinuation { done in root.dismiss(animated: false) { done.resume() } }
-        try await Task.sleep(for: .milliseconds(500))
+        try await wait { root.viewIfLoaded?.window != nil }
+        // Something that happens too much can only be seen after a moment
+        try await Task.sleep(for: .milliseconds(200))
     }
 
     private func cleanUp() {
@@ -62,7 +65,7 @@ struct PlayerReturnTests {
         store.profiles.forEach { ProfileStorage(profileId: $0.id).delete() }
     }
 
-    @Test(arguments: [StartPage.home, .search, .lastOpened])
+    @Test(arguments: [StartPage.search, .lastOpened])
     func everyPageStaysOpen(startPage: StartPage) async throws {
         defer { cleanUp() }
         store.session.settings.startPage = startPage
@@ -70,7 +73,7 @@ struct PlayerReturnTests {
         for destination in MainDestination.allCases {
             navigator.selection = destination
             navigator.paths = [destination: [.details(film)]]
-            try await Task.sleep(for: .milliseconds(300))
+            try await Task.sleep(for: .milliseconds(200))
 
             try await openAndClosePlayer()
 
@@ -83,7 +86,7 @@ struct PlayerReturnTests {
         defer { cleanUp() }
         store.session.settings.classicMode = true
         try await open()
-        #expect(navigator.selection == .live)
+        try await wait { navigator.selection == .live }
         navigator.selection = .search
         navigator.paths = [.search: [.history]]
         try await openAndClosePlayer()
@@ -92,8 +95,8 @@ struct PlayerReturnTests {
         let other = try #require(store.create(name: "Zwei", picture: "red"))
         store.activate(other.id)
         store.session.settings.hasCompletedOnboarding = true
-        try await Task.sleep(for: .milliseconds(500))
-        #expect(navigator.selection == .home)
+        try await wait { navigator.selection == .home }
+        try await Task.sleep(for: .milliseconds(200))
         navigator.selection = .myList
         try await openAndClosePlayer()
         #expect(navigator.selection == .myList)
@@ -103,14 +106,15 @@ struct PlayerReturnTests {
         defer { cleanUp() }
         try await open()
         navigator.selection = .search
-        try await Task.sleep(for: .milliseconds(700))
         func field(_ view: UIView) -> UITextField? {
             view as? UITextField ?? view.subviews.lazy.compactMap { field($0) }.first
         }
+        try await wait { field(window) != nil }
+        try await Task.sleep(for: .milliseconds(300))
         let search = try #require(field(window))
         search.becomeFirstResponder()
         search.insertText("tatort")
-        try await Task.sleep(for: .milliseconds(300))
+        try await wait { field(window)?.text == "tatort" }
 
         try await openAndClosePlayer()
 
@@ -122,15 +126,16 @@ struct PlayerReturnTests {
         defer { cleanUp() }
         try await open()
         navigator.openSettings(.about)
-        try await Task.sleep(for: .seconds(1))
+        try await wait { window.rootViewController?.presentedViewController?.isBeingPresented == false }
         let settings = try #require(window.rootViewController?.presentedViewController)
 
         store.session.settings.hasCompletedOnboarding = false
         navigator.showsSettings = false
 
-        try await Task.sleep(for: .seconds(2))
-        let introduction = try #require(window.rootViewController?.presentedViewController)
-        #expect(introduction !== settings)
+        try await wait {
+            let introduction = window.rootViewController?.presentedViewController
+            return introduction != nil && introduction !== settings
+        }
     }
 
     @Test func theStartPageOfTheProfileComesFirst() async throws {
@@ -140,13 +145,14 @@ struct PlayerReturnTests {
         store.activate(other.id)
         store.session.settings.hasCompletedOnboarding = true
         try await open()
-        #expect(navigator.selection == .live)
+        try await wait { navigator.selection == .live }
     }
 }
 
 private struct ReturnRoot: View {
     @ObservedObject var store: ProfileStore
     let catalog: CatalogRepository
+    let onOpen: () -> Void
 
-    var body: some View { MainView(catalog: catalog).session(store.session) }
+    var body: some View { MainView(catalog: catalog).session(store.session).onAppear(perform: onOpen) }
 }

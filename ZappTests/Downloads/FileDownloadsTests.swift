@@ -22,7 +22,8 @@ struct FileDownloadsTests {
 
     private let defaults = UserDefaults(suiteName: UUID().uuidString)!
 
-    private func makeDownloads(background: URLProtocol.Type = AnsweringServer.self) -> FileDownloads {
+    /// The system is given up after three quiet checks, so only tests that want to see that check often.
+    private func makeDownloads(background: URLProtocol.Type = AnsweringServer.self, checkInterval: Duration = .seconds(60)) -> FileDownloads {
         let downloads = FileDownloads(
             makeConfiguration: { inBackground, _ in
                 let configuration = URLSessionConfiguration.ephemeral
@@ -30,7 +31,7 @@ struct FileDownloadsTests {
                 return configuration
             },
             isReady: { true },
-            checkInterval: .milliseconds(50),
+            checkInterval: checkInterval,
             defaults: defaults
         )
         downloads.onEvent = { [report] _, event in
@@ -100,7 +101,7 @@ struct FileDownloadsTests {
     }
 
     private func expectReplacement(of background: URLProtocol.Type) async throws {
-        let downloads = makeDownloads(background: background), video = download("video.mp4")
+        let downloads = makeDownloads(background: background, checkInterval: .milliseconds(50)), video = download("video.mp4")
         try await downloads.start(video, wifiOnly: false)
         try await wait { report.isInterrupted }
         #expect(!downloads.goesOnWithoutApp)
@@ -139,7 +140,7 @@ struct FileDownloadsTests {
     }
 
     @Test func endedDownloadReportsNothing() async throws {
-        let downloads = makeDownloads(background: SilentServer.self), video = download("video.mp4")
+        let downloads = makeDownloads(background: SilentServer.self, checkInterval: .milliseconds(50)), video = download("video.mp4")
         try await downloads.start(video, wifiOnly: false)
         downloads.cancel(video.apiId)
         try await Task.sleep(for: .milliseconds(300))

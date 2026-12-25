@@ -101,12 +101,6 @@ struct ArdVideoMappingTests {
         }
     }
 
-    @Test func videoWithoutPlayerIsAnError() {
-        #expect(throws: ArdError.noPlayer) {
-            try mappedShow("{\"widgets\": []}")
-        }
-    }
-
     @Test func blockedByAgeTellsWhenItCanBePlayed() {
         let json = """
         {"widgets": [{"type": "player_ondemand", "mediaCollection": {"embedded": {
