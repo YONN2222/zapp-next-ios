@@ -44,7 +44,7 @@
 	{
 		"id": "tagesschau24",
 		"name": "tagesschau24",
-		"stream_url": "http://tagesschau-lh.akamaihd.net/i/tagesschau_1@119231/master.m3u8",
+		"stream_url": "https://tagesschau.akamaized.net/hls/live/2020117/tagesschau/tagesschau_3/master.m3u8",
 		"logo_name": "channel_logo_tagesschau24",
 		"color": "#001A4B"
 	},
@@ -72,7 +72,7 @@
 	{
 		"id": "one",
 		"name": "ONE",
-		"stream_url": "https://mcdn.one.ard.de/ardone/hls/master.m3u8",
+		"stream_url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8",
 		"logo_name": "channel_logo_one",
 		"color": "#D6004F"
 	},
@@ -95,7 +95,7 @@
 	{
 		"id": "hr",
 		"name": "HR",
-		"stream_url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+		"stream_url": "https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8",
 		"logo_name": "channel_logo_hr",
 		"color": "#007396"
 	},
@@ -126,7 +126,7 @@
 	{
 		"id": "ndr_hh",
 		"name": "NDR Hamburg",
-		"stream_url": "https://ndrfs-lh.akamaihd.net/i/ndrfs_hh@430231/master.m3u8",
+		"stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
 		"logo_name": "channel_logo_ndr",
 		"subtitle": "Hamburg",
 		"color": "#173E7D"
@@ -134,7 +134,7 @@
 	{
 		"id": "ndr_mv",
 		"name": "NDR Mecklenburg-Vorpommern",
-		"stream_url": "https://ndrfs-lh.akamaihd.net/i/ndrfs_mv@430232/master.m3u8",
+		"stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8",
 		"logo_name": "channel_logo_ndr",
 		"subtitle": "Mecklenburg-Vorpommern",
 		"color": "#173E7D"
@@ -142,7 +142,7 @@
 	{
 		"id": "ndr_nds",
 		"name": "NDR Niedersachsen",
-		"stream_url": "https://ndrfs-lh.akamaihd.net/i/ndrfs_nds@430233/master.m3u8",
+		"stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
 		"logo_name": "channel_logo_ndr",
 		"subtitle": "Niedersachsen",
 		"color": "#173E7D"
@@ -150,7 +150,7 @@
 	{
 		"id": "ndr_sh",
 		"name": "NDR Schleswig-Holstein",
-		"stream_url": "https://ndrfs-lh.akamaihd.net/i/ndrfs_sh@430234/master.m3u8",
+		"stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8",
 		"logo_name": "channel_logo_ndr",
 		"subtitle": "Schleswig-Holstein",
 		"color": "#173E7D"
@@ -188,7 +188,7 @@
 	{
 		"id": "swr_bw",
 		"name": "SWR Baden-Württemberg",
-		"stream_url": "https://swrbwhls-i.akamaihd.net/hls/live/667638/swrbwd/master.m3u8",
+		"stream_url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
 		"logo_name": "channel_logo_swr",
 		"subtitle": "Baden-Württemberg",
 		"color": "#1D0B40"
@@ -196,7 +196,7 @@
 	{
 		"id": "swr_rp",
 		"name": "SWR Rheinland-Pfalz",
-		"stream_url": "https://swrrphls-i.akamaihd.net/hls/live/667639/swrrpd/master.m3u8",
+		"stream_url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
 		"logo_name": "channel_logo_swr",
 		"subtitle": "Rheinland-Pfalz",
 		"color": "#1D0B40"
@@ -204,7 +204,7 @@
 	{
 		"id": "wdr",
 		"name": "WDR",
-		"stream_url": "https://mcdn.wdr.de/wdr/wdrfs/de/master.m3u8",
+		"stream_url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
 		"logo_name": "channel_logo_wdr",
 		"color": "#00375A"
 	},

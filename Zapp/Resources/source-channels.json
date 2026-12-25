@@ -1,0 +1,46 @@
+{
+  "mediatheken": [
+    { "key": "ard", "name": "ARD", "channels": [
+      { "key": "das_erste", "name": "Das Erste", "names": ["das erste", "ard"], "live": ["das_erste"] },
+      { "key": "ard_alpha", "name": "ARD alpha", "names": ["ard alpha", "ard-alpha", "alpha"], "live": ["ard_alpha"] },
+      { "key": "ard_kultur", "name": "ARD Kultur", "names": ["ard kultur"], "live": [] },
+      { "key": "br", "name": "BR", "names": ["br", "br fernsehen", "br fernsehen süd", "br fernsehen nord"], "live": ["br_nord", "br_sued"] },
+      { "key": "funk", "name": "funk", "names": ["funk", "funk.net"], "live": [] },
+      { "key": "hr", "name": "hr", "names": ["hr", "hr-fernsehen", "hr fernsehen"], "live": ["hr"] },
+      { "key": "mdr", "name": "MDR", "names": ["mdr", "mdr fernsehen", "mdr sachsen", "mdr sachsen-anhalt", "mdr thüringen"], "live": ["mdr_sachsen", "mdr_sachsen_anhalt", "mdr_thueringen"] },
+      { "key": "ndr", "name": "NDR", "names": ["ndr", "ndr fernsehen", "ndr hamburg", "ndr mecklenburg-vorpommern", "ndr niedersachsen", "ndr schleswig-holstein"], "live": ["ndr_hh", "ndr_mv", "ndr_nds", "ndr_sh"] },
+      { "key": "one", "name": "ONE", "names": ["one"], "live": ["one"] },
+      { "key": "rb", "name": "Radio Bremen", "names": ["radio bremen", "radio bremen tv", "rbtv"], "live": ["rb"] },
+      { "key": "rbb", "name": "rbb", "names": ["rbb", "rbb fernsehen", "rbb fernsehen berlin", "rbb fernsehen brandenburg"], "live": ["rbb_berlin", "rbb_brandenburg"] },
+      { "key": "sr", "name": "SR", "names": ["sr", "sr fernsehen"], "live": ["sr"] },
+      { "key": "swr", "name": "SWR", "names": ["swr", "swr fernsehen", "swr bw", "swr rlp", "swr rp", "swr baden-württemberg", "swr rheinland-pfalz"], "live": ["swr_bw", "swr_rp"] },
+      { "key": "tagesschau24", "name": "tagesschau24", "names": ["tagesschau24"], "live": ["tagesschau24"] },
+      { "key": "wdr", "name": "WDR", "names": ["wdr", "wdr fernsehen", "wdr aachen", "wdr bielefeld", "wdr bonn", "wdr dortmund", "wdr duisburg", "wdr düsseldorf", "wdr essen", "wdr köln", "wdr münster", "wdr siegen", "wdr wuppertal"], "live": ["wdr"] }
+    ] },
+    { "key": "zdf", "name": "ZDF", "channels": [
+      { "key": "zdf", "name": "ZDF", "names": ["zdf", "zdf-tivi", "zdftivi"], "live": ["zdf"] },
+      { "key": "zdf_neo", "name": "ZDFneo", "names": ["zdfneo", "zdf neo", "neo"], "live": ["zdf_neo"] },
+      { "key": "zdf_info", "name": "ZDFinfo", "names": ["zdfinfo", "zdf info", "info"], "live": ["zdf_info"] },
+      { "key": "dreisat", "name": "3sat", "names": ["3sat"], "live": ["dreisat"] },
+      { "key": "kika", "name": "KiKA", "names": ["kika", "ki.ka"], "live": ["kika"] }
+    ] },
+    { "key": "arte", "name": "ARTE", "channels": [
+      { "key": "arte", "name": "ARTE", "names": ["arte", "arte.de", "arte.en", "arte.es", "arte.fr", "arte.it", "arte.pl"], "live": ["arte"] }
+    ] },
+    { "key": "srf", "name": "SRF", "channels": [
+      { "key": "srf", "name": "SRF", "names": ["srf"], "live": [] }
+    ] },
+    { "key": "orf", "name": "ORF", "channels": [
+      { "key": "orf", "name": "ORF", "names": ["orf"], "live": [] }
+    ] },
+    { "key": "phoenix", "name": "phoenix", "channels": [
+      { "key": "phoenix", "name": "phoenix", "names": ["phoenix"], "live": ["phoenix"] }
+    ] },
+    { "key": "dw", "name": "DW", "channels": [
+      { "key": "dw", "name": "DW", "names": ["dw", "deutsche welle"], "live": [] }
+    ] },
+    { "key": "bundestag", "name": "Deutscher Bundestag", "channels": [
+      { "key": "parlamentsfernsehen", "name": "Parlamentsfernsehen", "names": ["parlamentsfernsehen", "parlamentsfernsehen kanal 1", "parlamentsfernsehen kanal 2"], "live": ["parlamentsfernsehen_1", "parlamentsfernsehen_2"] }
+    ] }
+  ]
+}

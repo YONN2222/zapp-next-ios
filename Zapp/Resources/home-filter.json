@@ -1,0 +1,20 @@
+{
+  "words": ["trailer", "teaser", "vorschau", "preview", "making of", "making-of", "outtakes"],
+  "promotion": ["kinder unbesorgt", "ard mediathek", "zdf mediathek", "zdfmediathek", "arte mediathek", "app herunterladen", "jetzt registrieren", "spendenaufruf", "ende des senders", "playlist"],
+  "editionPattern": "vom \\d{1,2}\\. ?(\\d{1,2}\\.|[a-zä]+) ?\\d{4}",
+  "minimumMinutes": 10,
+  "minimumTitles": 5,
+  "maximumTitles": 20,
+  "maximumRows": 12,
+  "kinds": {
+    "top_series": { "kind": "series" },
+    "top_films": { "kind": "video", "minimumMinutes": 60 },
+    "top_docs": { "minimumMinutes": 20 }
+  },
+  "needsTwoBroadcasters": ["new", "popular", "top_series", "top_films", "top_docs", "classics", "awarded", "last_chance"],
+  "neverAlone": ["popular"],
+  "neverFirst": ["phoenix", "dw"],
+  "filmsFirst": ["new"],
+  "rows": ["new", "top_series", "top_films", "christmas", "top_docs"],
+  "genres": ["crime", "comedy", "drama", "romance", "true_crime", "fantasy", "action", "coming_of_age", "classics", "awarded", "history", "science", "nature", "travel", "society", "culture", "people", "shows", "sport", "kids"]
+}
