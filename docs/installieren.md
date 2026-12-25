@@ -17,7 +17,7 @@ So ist Zapp Next eine eigene App auf dem Home-Bildschirm, mit Widgets. Du brauch
 3. In iloader mit dem Apple-Account anmelden, das Gerät wählen und **SideStore (Stable)** installieren.
 4. Auf dem iPhone unter Einstellungen, Allgemein, VPN & Geräteverwaltung deinem Account vertrauen.
 5. Unter Einstellungen, Datenschutz & Sicherheit ganz unten den Entwicklermodus einschalten. Das iPhone startet neu.
-6. LocalDevVPN aus dem App Store installieren und verbinden. SideStore braucht es bei jedem Installieren, Aktualisieren und Erneuern.
+6. LocalDevVPN installieren und verbinden. SideStore braucht es bei jedem Installieren, Aktualisieren und Erneuern. Im App Store gibt es LocalDevVPN für neue Nutzer nicht mehr. Wer es schon hatte, findet es dort unter den gekauften Apps, alle anderen bekommen es in der EU über AltStore PAL, siehe Voraussetzungen unten.
 7. SideStore öffnen und mit demselben Apple-Account anmelden.
 8. Unter „My Apps“ neben SideStore auf „7 DAYS“ tippen. Fragt SideStore nach einem neuen Zertifikat, zustimmen.
 
@@ -109,7 +109,7 @@ This way Zapp Next is an app of its own on the home screen, with widgets. You ne
 3. Sign in to iloader with the Apple Account, pick your device and install **SideStore (Stable)**.
 4. On the iPhone, trust your account under Settings, General, VPN & Device Management.
 5. Switch on Developer Mode at the bottom of Settings, Privacy & Security. The iPhone restarts.
-6. Install LocalDevVPN from the App Store and connect. SideStore needs it whenever it installs, updates or refreshes an app.
+6. Install LocalDevVPN and connect. SideStore needs it whenever it installs, updates or refreshes an app. LocalDevVPN is no longer in the App Store for new users. If you had it before, you find it there under your purchased apps, everybody else in the EU gets it through AltStore PAL, see the prerequisites below.
 7. Open SideStore and sign in with the same Apple Account.
 8. Under "My Apps", tap "7 DAYS" beside SideStore. If SideStore asks for a new certificate, agree.
 
