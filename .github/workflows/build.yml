@@ -1,0 +1,75 @@
+name: Build and test
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+      ZAPP_DOWNLOADS: ${{ vars.ZAPP_DOWNLOADS }}
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check that the tag is the version of the app
+        if: startsWith(github.ref, 'refs/tags/')
+        run: python3 sideload/source.py version "$GITHUB_REF_NAME"
+
+      - name: Check the source for sideloading
+        run: |
+          python3 -m unittest discover -s sideload
+          python3 sideload/source.py check
+
+      - name: Run tests
+        run: |
+          xcodebuild \
+            -project Zapp.xcodeproj \
+            -scheme Zapp \
+            -destination "platform=iOS Simulator,name=iPhone 17,OS=26.5" \
+            CODE_SIGNING_ALLOWED=NO \
+            test
+
+      - name: Build unsigned app
+        env:
+          ZAPP_ANALYTICS_URL: ${{ vars.ZAPP_ANALYTICS_URL }}
+          ZAPP_ANALYTICS_ID: ${{ vars.ZAPP_ANALYTICS_ID }}
+        run: |
+          xcodebuild \
+            -project Zapp.xcodeproj \
+            -scheme Zapp \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            clean build
+
+      # Signed without an identity, only to carry the entitlements. AltStore and SideStore read them from
+      # there, and without the app group the widgets stay empty.
+      - name: Pack the IPA
+        run: |
+          version=$(python3 sideload/source.py version)
+          mkdir Payload release
+          cp -R build/Build/Products/Release-iphoneos/Zapp.app Payload/
+          for bundle in Payload/Zapp.app/PlugIns/ZappWidgets.appex Payload/Zapp.app; do
+            codesign --force --sign - --entitlements Zapp.entitlements "$bundle"
+          done
+          zip -qry "release/Zapp-$version.ipa" Payload
+          cd release
+          shasum -a 256 "Zapp-$version.ipa" > "Zapp-$version.ipa.sha256"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ipa
+          path: release/
+          if-no-files-found: error
