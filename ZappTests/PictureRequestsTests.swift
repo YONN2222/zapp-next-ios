@@ -6,6 +6,7 @@ import UIKit
 /// Counts what the app asks every server for.
 private actor CountingServer {
     private(set) var requests: [String: [URL]] = [:]
+    private(set) var answered: Set<URL> = []
     private(set) var mostAtOnce: [String: Int] = [:]
     private var running: [String: Int] = [:]
     private let picture: Data
@@ -21,6 +22,7 @@ private actor CountingServer {
         mostAtOnce[host] = max(mostAtOnce[host] ?? 0, running[host] ?? 0)
         defer { running[host]? -= 1 }
         try await Task.sleep(for: .milliseconds(120))
+        answered.insert(url)
         return picture
     }
 
@@ -94,25 +96,37 @@ struct PictureRequestsTests {
         let server = CountingServer(picture: picture)
         let source = FakeCatalogSource(.zdf, rows: (1...4).map { row($0, of: .zdf, count: 20) })
         let store = HomeRowsStore(directory: folder.appending(path: "rows"))
-        var pictures: [Int] = []
-        for _ in 1...2 {
-            // New objects, like after a restart. Only the files stay.
+        // New objects, like after a restart. Only the files stay.
+        func start() async throws -> (window: UIWindow, loader: PictureLoader) {
             let loader = PictureLoader(
                 client: HTTPClient { request in try await server.answer(try #require(request.url)) },
                 files: PictureFiles(directory: folder.appending(path: "pictures"), maximumBytes: 10_000_000)
             )
             let window = try openApp(CatalogRepository(sources: [source], homeRowsStore: store), loader)
             try await wait { await store.load(.home, from: .zdf) != nil && isShown(source.rows[0], loader) }
-            try await server.waitUntilQuiet()
-            pictures.append(await server.requests["zdf.test"]?.count ?? 0)
+            return (window, loader)
+        }
+        func close(_ window: UIWindow) {
             window.isHidden = true
             window.rootViewController = nil
         }
 
-        print("TIME pictures of ZDF after the first and second start \(pictures), pages \(source.pageRequests)")
+        let first = try await start()
+        close(first.window)
+        // Pictures still on their way may be asked for again
+        let answered = await server.answered.filter { $0.host() == "zdf.test" }
+        for url in answered { try await wait { await first.loader.stored(.image(url), pixelWidth: 100) != nil } }
+
+        let second = try await start()
+        try await server.waitUntilQuiet()
+        close(second.window)
+
+        let requests = await server.requests["zdf.test"] ?? []
+        let askedAgain = requests.count { answered.contains($0) } - answered.count
+        print("TIME pictures of ZDF answered in the first start \(answered.count), asked for again \(askedAgain), pages \(source.pageRequests)")
         #expect(source.pageRequests == 1)
         #expect(source.queries.isEmpty && source.seriesRequests == 0 && source.videoRequests == 0)
-        #expect(pictures[0] > 0 && pictures[1] == pictures[0])
+        #expect(!answered.isEmpty && askedAgain == 0)
     }
 
     @Test func homeAndAGridOnlyAskForWhatIsSeenSoon() async throws {
@@ -138,6 +152,7 @@ struct PictureRequestsTests {
         try await server.waitUntilQuiet()
         let atStart = await server.total
         for _ in 0..<3 { try await scroll(window, by: 700, server) }
+        try await wait { await server.total > atStart }
         let afterScrolling = await server.total
         let grid = row(9, of: .zdf, count: 60)
         navigator.open(.allItems(grid))
