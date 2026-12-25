@@ -1,0 +1,191 @@
+{
+  "format": "zapp-backup",
+  "version": 1,
+  "createdAt": "2026-12-24T20:00:00Z",
+  "device": {
+    "general_bottomBar": "+home\n+search\n-live\n+myList",
+    "appearance_cardSize": "large",
+    "appearance_cardTitles": false
+  },
+  "profiles": [
+    {
+      "name": "Lea",
+      "picture": "king",
+      "isKids": false,
+      "settings": {
+        "home_rows": "+drama\n-crime",
+        "search_maxMinutes": 1,
+        "home_hero": false,
+        "sources_channelsOff": "arte\nkika"
+      },
+      "saved": [
+        {
+          "item": {
+            "id": "tatort",
+            "kind": "series",
+            "portraitImageUrl": "https://example.org/tatort.jpg",
+            "seasonCount": 2,
+            "source": "ard",
+            "title": "Tatort"
+          },
+          "savedAt": "2026-12-20T10:00:00Z"
+        },
+        {
+          "show": {
+            "channel": "NDR",
+            "description": "Aus der Suche.",
+            "duration": 1800,
+            "filmlisteTimestamp": 1766000000,
+            "id": "x1",
+            "size": 1000,
+            "timestamp": 1766000000,
+            "title": "Hafenrundfahrt",
+            "topic": "Hamburg",
+            "url_video": "https://example.org/x1.mp4",
+            "url_video_hd": "https://example.org/x1-hd.mp4",
+            "url_video_low": "https://example.org/x1-low.mp4",
+            "url_website": "https://example.org/x1"
+          },
+          "savedAt": "2026-12-19T10:00:00Z"
+        },
+        {
+          "item": {
+            "channel": "ZDF",
+            "description": "Ein Film.",
+            "detailsUrl": "https://example.org/film",
+            "durationSeconds": 5400,
+            "id": "film",
+            "kind": "video",
+            "landscapeImageUrl": "https://example.org/film.jpg",
+            "source": "zdf",
+            "subtitle": "Drama",
+            "title": "Der Film"
+          },
+          "savedAt": "2026-12-18T10:00:00Z"
+        }
+      ],
+      "collections": [
+        {
+          "id": "00000000-0000-4000-8000-0000000000CC",
+          "name": "Für den Urlaub",
+          "createdAt": "2026-12-01T10:00:00Z",
+          "sortOrder": "manual",
+          "shows": [
+            {
+              "item": {
+                "id": "tatort",
+                "kind": "series",
+                "source": "ard",
+                "title": "Tatort"
+              },
+              "savedAt": "2026-12-02T10:00:00Z"
+            },
+            {
+              "show": {
+                "channel": "NDR",
+                "filmlisteTimestamp": 1766000000,
+                "id": "x1",
+                "size": 1000,
+                "timestamp": 1766000000,
+                "title": "Hafenrundfahrt",
+                "topic": "Hamburg",
+                "url_video": "https://example.org/x1.mp4"
+              },
+              "savedAt": "2026-12-03T10:00:00Z"
+            }
+          ]
+        }
+      ],
+      "progress": [
+        {
+          "show": {
+            "channel": "Das Erste",
+            "detailsUrl": "https://example.org/t1",
+            "duration": 5400,
+            "episodeNumber": 1,
+            "filmlisteTimestamp": 0,
+            "genre": "crime",
+            "id": "ard:t1",
+            "imageUrl": "https://example.org/t1.jpg",
+            "seasonTitle": "Staffel 1",
+            "seriesId": "ard:tatort",
+            "size": 0,
+            "timestamp": 0,
+            "title": "Folge 1",
+            "topic": "Tatort",
+            "url_video": "https://example.org/t1.mp4"
+          },
+          "position": 600,
+          "duration": 5400,
+          "playedAt": "2026-12-21T19:10:00Z"
+        },
+        {
+          "show": {
+            "channel": "NDR",
+            "description": "Aus der Suche.",
+            "duration": 1800,
+            "filmlisteTimestamp": 1766000000,
+            "id": "x1",
+            "size": 1000,
+            "timestamp": 1766000000,
+            "title": "Hafenrundfahrt",
+            "topic": "Hamburg",
+            "url_video": "https://example.org/x1.mp4",
+            "url_video_hd": "https://example.org/x1-hd.mp4",
+            "url_video_low": "https://example.org/x1-low.mp4",
+            "url_website": "https://example.org/x1"
+          },
+          "position": 1800,
+          "duration": 1800,
+          "playedAt": "2026-12-19T11:00:00Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "00000000-0000-4000-8000-000000000001",
+          "showId": "ard:t1",
+          "title": "Folge 1",
+          "channel": "Das Erste",
+          "seriesId": "ard:tatort",
+          "seriesTitle": "Tatort",
+          "genre": "crime",
+          "imageUrl": "https://example.org/t1.jpg",
+          "detailsUrl": "https://example.org/t1",
+          "start": "2026-12-21T19:00:00Z",
+          "end": "2026-12-21T19:10:00Z",
+          "playedSeconds": 590.5,
+          "length": 5400,
+          "share": 0.125
+        }
+      ],
+      "ownRows": [
+        {
+          "id": "00000000-0000-4000-8000-0000000000AA",
+          "name": "Lange Krimis",
+          "search": {
+            "query": "krimi",
+            "limits": {
+              "sources": [
+                "ard"
+              ],
+              "minMinutes": 60,
+              "maxMinutes": 0
+            },
+            "order": "newest",
+            "tab": "films"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mini",
+      "picture": "elf",
+      "isKids": true,
+      "settings": {},
+      "saved": [],
+      "progress": [],
+      "history": [],
+      "ownRows": []
+    }
+  ]
+}

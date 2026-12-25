@@ -1,0 +1,73 @@
+{
+ "attributes": {
+  "duration": {
+   "value": 2585000
+  },
+  "fsk": {
+   "value": "none"
+  },
+  "geoLocation": {
+   "value": "none"
+  }
+ },
+ "priorityList": [
+  {
+   "formitaeten": [
+    {
+     "mimeType": "application/x-mpegURL",
+     "facets": [],
+     "qualities": [
+      {
+       "quality": "auto",
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://stream.test/master.m3u8"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "formitaeten": [
+    {
+     "mimeType": "video/mp4",
+     "facets": [
+      "progressive"
+     ],
+     "qualities": [
+      {
+       "quality": "high",
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://files.test/808.mp4"
+         }
+        ]
+       }
+      },
+      {
+       "quality": "low",
+       "audio": {
+        "tracks": [
+         {
+          "class": "main",
+          "language": "deu",
+          "uri": "https://files.test/508.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

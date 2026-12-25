@@ -1,0 +1,7 @@
+{"mediaList":[
+ {"id":"love","urn":"urn:srf:video:love","type":"EPISODE","title":"Love Actually – Tatsächlich Liebe","lead":"Acht Romanzen in London.","imageUrl":"https://download-media.srf.ch/world/image/love.png","blockReason":"GEOBLOCK","date":"2026-11-27T20:10:00+01:00","duration":7754800,"show":{"id":"c5f011e6","title":"Film","transmission":"TV"}},
+ {"id":"ad","urn":"urn:srf:video:ad","type":"EPISODE","title":"Rentner K. gegen den Staat – mit Audiodeskription","duration":2000000,"show":{"id":"tc-ad","title":"True Crime Schweiz mit Audiodeskription"}},
+ {"id":"trailer","urn":"urn:srf:video:trailer","type":"TRAILER","title":"Vorschau","duration":30000},
+ {"id":"broken","type":"EPISODE","title":"Broken","duration":"long"},
+ {"id":"einstein","urn":"urn:srf:video:einstein","type":"EPISODE","title":"Der Päckli-Wahnsinn","duration":2091560,"show":{"id":"e","title":"Einstein"}}
+]}

@@ -1,0 +1,38 @@
+{
+  "broken": [
+    "",
+    "[]",
+    "kein JSON",
+    "<html></html>",
+    "{\"format\":\"zapp-backup\",\"version\":1,\"profiles\":[]}",
+    "{\"format\":\"zapp-sync\",\"version\":1}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":5,\"changedBy\":\"a\"}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{}} x",
+    "{'format':'zapp-sync','version':1,'profiles':{}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,/* a */\"profiles\":{}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":5}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":\"5\",\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":1.5,\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":-1,\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":4102444800001,\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":9223372036854775807,\"changedBy\":\"a\"}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":5,\"changedBy\":\"a\",\"value\":{\"n\":NaN}}}}}}",
+    "{\"format\":\"zapp-sync\",\"version\":1,\"profiles\":{\"P\":{\"saved\":{\"x\":{\"changedAt\":5,\"changedBy\":\"a\",\"value\":[]}}}}}"
+  ],
+  "newer": [
+    "{\"format\":\"zapp-sync\",\"version\":2,\"profiles\":\"unknown\"}"
+  ],
+  "merged": [
+    {"name":"what only a newer app understands stays on every level","file":{"format":"zapp-sync","version":1,"createdAt":5,"tools":{"a":{"b":1}},"profiles":{"P":{"color":"red","saved":{"sortedBy":"title","ard:1":{"changedAt":5,"changedBy":"a","value":{"n":1},"storedAt":9}},"playlists":{"42":{"changedAt":5,"changedBy":"a","value":{"deep":[1,{"a":true}]}},"info":{"a":1}}},"about":"all"}},"device":{"P":{"saved":{"ard:2":{"changedAt":6,"changedBy":"b","value":{"n":2}}}}},"expected":{"format":"zapp-sync","version":1,"createdAt":5,"tools":{"a":{"b":1}},"profiles":{"P":{"color":"red","saved":{"sortedBy":"title","ard:1":{"changedAt":5,"changedBy":"a","value":{"n":1},"storedAt":9},"ard:2":{"changedAt":6,"changedBy":"b","value":{"n":2}}},"playlists":{"42":{"changedAt":5,"changedBy":"a","value":{"deep":[1,{"a":true}]}},"info":{"a":1}}},"about":"all"}}},
+    {"name":"a deleted profile and a deleted entry keep only the deletion","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"color":"red","saved":{"sortedBy":"title","ard:1":{"changedAt":5,"changedBy":"a","value":{"n":1}}},"profile":{"profile":{"changedAt":5,"changedBy":"a","value":{"name":"Lea"},"x":1}}},"Q":{"saved":{"ard:1":{"changedAt":5,"changedBy":"a","storedAt":9}}}}},"device":{"P":{"profile":{"profile":{"changedAt":6,"changedBy":"b"}}}},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"profile":{"profile":{"changedAt":6,"changedBy":"b"}}},"Q":{"saved":{"ard:1":{"changedAt":5,"changedBy":"a"}}}}}},
+    {"name":"ids in small letters are the same ids, the newest change stays","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"collections":{"00000000-0000-4000-8000-0000000000cc":{"changedAt":5,"changedBy":"a","value":{"name":"Alt"}},"00000000-0000-4000-8000-0000000000CC":{"changedAt":6,"changedBy":"a"}},"collectionShows":{"00000000-0000-4000-8000-0000000000cc/ard:abc":{"changedAt":5,"changedBy":"a","value":{"n":1}}}}}},"device":{},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"collections":{"00000000-0000-4000-8000-0000000000CC":{"changedAt":6,"changedBy":"a"}},"collectionShows":{"00000000-0000-4000-8000-0000000000CC/ard:abc":{"changedAt":5,"changedBy":"a","value":{"n":1}}}}}}},
+    {"name":"a new name keeps the unknown fields of the profile and the entry","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"profile":{"profile":{"changedAt":5,"changedBy":"a","value":{"name":"Lea","picture":"king","isKids":false,"color":"red"},"storedAt":9}}}}},"device":{"P":{"profile":{"profile":{"changedAt":6,"changedBy":"b","value":{"name":"Lena","picture":"king","isKids":false}}}}},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"profile":{"profile":{"changedAt":6,"changedBy":"b","value":{"name":"Lena","picture":"king","isKids":false,"color":"red"},"storedAt":9}}}}}},
+    {"name":"a renamed row keeps the broadcaster and the filter this app does not know","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"ownRows":{"00000000-0000-4000-8000-0000000000AA":{"changedAt":5,"changedBy":"a","value":{"id":"00000000-0000-4000-8000-0000000000AA","name":"Krimis","search":{"query":"krimi","limits":{"sources":["ard","future"],"minMinutes":60,"maxMinutes":0,"mood":"calm"},"order":"newest","tab":"films"}}}}}}},"device":{"P":{"ownRows":{"00000000-0000-4000-8000-0000000000AA":{"changedAt":6,"changedBy":"b","value":{"id":"00000000-0000-4000-8000-0000000000AA","name":"Lange Krimis","search":{"query":"krimi","limits":{"sources":["ard"],"minMinutes":60,"maxMinutes":0},"order":"newest","tab":"films"}}}}}},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"ownRows":{"00000000-0000-4000-8000-0000000000AA":{"changedAt":6,"changedBy":"b","value":{"id":"00000000-0000-4000-8000-0000000000AA","name":"Lange Krimis","search":{"query":"krimi","limits":{"sources":["ard","future"],"minMinutes":60,"maxMinutes":0,"mood":"calm"},"order":"newest","tab":"films"}}}}}}}},
+    {"name":"a title saved again keeps its unknown fields, one that is older here changes nothing","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"saved":{"ard:a":{"changedAt":5,"changedBy":"a","value":{"item":{"id":"a","source":"ard","kind":"series","title":"A","mood":"calm"},"savedAt":"2026-12-20T10:00:00Z","note":"x"}},"ard:b":{"changedAt":9,"changedBy":"a","value":{"n":1}}}}}},"device":{"P":{"saved":{"ard:a":{"changedAt":6,"changedBy":"b","value":{"item":{"id":"a","source":"ard","kind":"series","title":"A"},"savedAt":"2026-12-21T10:00:00Z"}},"ard:b":{"changedAt":8,"changedBy":"b","value":{"n":2}}}}},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"saved":{"ard:a":{"changedAt":6,"changedBy":"b","value":{"item":{"id":"a","source":"ard","kind":"series","title":"A","mood":"calm"},"savedAt":"2026-12-21T10:00:00Z","note":"x"}},"ard:b":{"changedAt":9,"changedBy":"a","value":{"n":1}}}}}}},
+    {"name":"a list or a profile with nothing but unknown fields is no change, so the file is not written","file":{"format":"zapp-sync","version":1,"profiles":{"P":{"info":{"a":1},"saved":{"ard:1":{"changedAt":5,"changedBy":"a","value":{"n":1}}}},"Q":{"settings":{"color":"red"}},"R":{"b":2}}},"device":{},"expected":{"format":"zapp-sync","version":1,"profiles":{"P":{"info":{"a":1},"saved":{"ard:1":{"changedAt":5,"changedBy":"a","value":{"n":1}}}},"Q":{"settings":{"color":"red"}},"R":{"b":2}}}}
+  ],
+  "changedFields": [
+    {"name":"only what is different here changes, what is missing here is removed, what nobody understood stays","old":{"a":1,"b":2,"gone":3,"new":4,"sources":["ard","future"],"deep":{"x":1,"new":2}},"understood":{"a":1,"b":2,"gone":3,"sources":["ard"],"order":"added","deep":{"x":1}},"device":{"a":1,"b":5,"sources":["ard"],"order":"added","deep":{"x":7}},"expected":{"a":1,"b":5,"new":4,"sources":["ard","future"],"deep":{"x":7,"new":2}}}
+  ]
+}

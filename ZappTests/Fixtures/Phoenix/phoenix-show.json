@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "description": "Juristische Fragen"
+ },
+ "content": {
+  "items": [
+   {
+    "link": "/a/sex-a-4349242.html",
+    "titel": "Alles, was Recht ist",
+    "subtitel": "Die Sexarbeit",
+    "vorspann": "Film von",
+    "online": "2025-08-21 11:15:00",
+    "bild_ml": "/sixcms/a%20b.jpg",
+    "inhalt_video": true,
+    "typ": "Doku"
+   },
+   {
+    "link": "/a/drogen-a-4349222.html",
+    "titel": "Alles, was Recht ist",
+    "subtitel": "Die Drogen",
+    "vorspann": "Film von",
+    "online": "2025-01-13 12:45:00",
+    "bild_ml": "/sixcms/a%20b.jpg",
+    "inhalt_video": true,
+    "typ": "Doku"
+   }
+  ],
+  "next_url": "/response/id/2076355/skip/25"
+ }
+}

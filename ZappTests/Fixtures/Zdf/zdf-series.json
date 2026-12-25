@@ -1,0 +1,124 @@
+{
+  "data": {
+    "smartCollectionByCanonical": {
+      "teaser": {
+        "title": "Das Traumschiff",
+        "description": "Leinen los! Das Traumschiff steuert Sehnsuchtsorte auf der ganzen Welt an – und nimmt seine Passagiere mit auf eine Reise voller Emotionen. Von karibischen Tropenstränden bis ins eisige Lappland.",
+        "imageWithoutLogo": {
+          "layouts": {
+            "dim384X216": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~384x216?cb=1795526969124",
+            "dim768X432": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~768x432?cb=1795526969124",
+            "dim1280X720": "https://www.zdf.de/assets/hero-das-traumschiff-2026-100~1280x720?cb=1795526969124"
+          }
+        }
+      },
+      "seasonList": {"nodes": [{"number": 39, "title": "Staffel 39"}, {"number": 38, "title": "Staffel 38"}, {"number": 37, "title": "Staffel 37"}]},
+      "seasons": {
+        "nodes": [
+          {
+            "number": 39,
+            "title": "Staffel 39",
+            "episodes": {
+              "pageInfo": {"hasNextPage": false, "endCursor": "WyIwOTc3ZGZkODliIiwzLCI2N2I3NzI2Zi1mYTJjLTQ3OGQtYjViMi00MjlmODhhNTYzNWIiXQ=="},
+              "nodes": [
+                {
+                  "canonical": "bangkok-112",
+                  "title": "Bangkok",
+                  "editorialDate": "2026-11-22T19:15:00.000000+00:00",
+                  "contentType": "EPISODE",
+                  "currentMediaType": "EPISODE",
+                  "teaser": {
+                    "title": "Bangkok",
+                    "description": "Wenn das Traumschiff Kurs auf Bangkok nimmt, beginnt eine Reise voller überraschender Begegnungen, großer Lebensfragen und, für manche, der Chance, ihrem Leben eine neue Richtung zu geben.",
+                    "imageWithoutLogo": {
+                      "layouts": {
+                        "dim384X216": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~384x216?cb=1789381367912",
+                        "dim768X432": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~768x432?cb=1789381367912",
+                        "dim1280X720": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~1280x720?cb=1789381367912"
+                      }
+                    }
+                  },
+                  "episodeInfo": {"episodeNumber": 1},
+                  "smartCollection": {"title": "Das Traumschiff"},
+                  "contentOwner": {"title": "ZDF"},
+                  "availability": {"fskBlocked": false, "vod": {"visibleTo": "2027-09-11T21:59:00.000000+00:00", "fsk": "none"}},
+                  "currentMedia": {
+                    "nodes": [
+                      {
+                        "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/260911_1000_sendung_trs/9",
+                        "vodMediaType": "DEFAULT",
+                        "duration": 5302
+                      }
+                    ]
+                  }
+                },
+                {
+                  "canonical": "nil-100",
+                  "title": "Nil",
+                  "editorialDate": "2026-12-26T19:15:00.000000+00:00",
+                  "contentType": "EPISODE",
+                  "currentMediaType": "EPISODE",
+                  "teaser": {
+                    "title": "Nil",
+                    "description": "Ägypten wird für die Passagiere des \"Traumschiffs\" zu einer Zeitreise voller Geheimnisse, großer Gefühle und Momente für die Ewigkeit.",
+                    "imageWithoutLogo": {
+                      "layouts": {
+                        "dim384X216": "https://epg-image.zdf.de/fotobase-webdelivery/images/cd4cd229-ba9b-410b-a7a6-f8788db5795a?layout=384x216",
+                        "dim768X432": "https://epg-image.zdf.de/fotobase-webdelivery/images/cd4cd229-ba9b-410b-a7a6-f8788db5795a?layout=768x432",
+                        "dim1280X720": "https://epg-image.zdf.de/fotobase-webdelivery/images/cd4cd229-ba9b-410b-a7a6-f8788db5795a?layout=1280x720"
+                      }
+                    }
+                  },
+                  "episodeInfo": {"episodeNumber": 2},
+                  "smartCollection": {"title": "Das Traumschiff"},
+                  "contentOwner": {"title": "ZDF"},
+                  "availability": {"fskBlocked": false, "vod": {"visibleTo": "2028-11-12T22:59:00.000000+00:00", "fsk": "none"}},
+                  "currentMedia": {
+                    "nodes": [
+                      {
+                        "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/261112_1000_sendung_trs/5",
+                        "vodMediaType": "DEFAULT",
+                        "duration": 5300
+                      }
+                    ]
+                  }
+                },
+                {
+                  "canonical": "vietnam-phu-quoc-102",
+                  "title": "Vietnam: Phu Quoc",
+                  "editorialDate": "2027-01-01T19:15:00.000000+00:00",
+                  "contentType": "EPISODE",
+                  "currentMediaType": "EPISODE",
+                  "teaser": {
+                    "title": "Vietnam: Phu Quoc",
+                    "description": "Das Schiff nimmt Kurs auf Phu Quoc, eine vietnamesische Insel, die mit ihrer tropischen Schönheit und jahrhundertealten Kultur nicht nur die Herzen der Passagiere höher schlagen lässt.",
+                    "imageWithoutLogo": {
+                      "layouts": {
+                        "dim384X216": "https://www.zdf.de/assets/hero-das-traumschiff-vietnam-phu-quoc-100~384x216?cb=1793883492043",
+                        "dim768X432": "https://www.zdf.de/assets/hero-das-traumschiff-vietnam-phu-quoc-100~768x432?cb=1793883492043",
+                        "dim1280X720": "https://www.zdf.de/assets/hero-das-traumschiff-vietnam-phu-quoc-100~1280x720?cb=1793883492043"
+                      }
+                    }
+                  },
+                  "episodeInfo": {"episodeNumber": 3},
+                  "smartCollection": {"title": "Das Traumschiff"},
+                  "contentOwner": {"title": "ZDF"},
+                  "availability": {"fskBlocked": false, "vod": {"visibleTo": "2028-11-12T22:59:00.000000+00:00", "fsk": "none"}},
+                  "currentMedia": {
+                    "nodes": [
+                      {
+                        "ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/261112_1001_sendung_trs/7",
+                        "vodMediaType": "DEFAULT",
+                        "duration": 5292
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

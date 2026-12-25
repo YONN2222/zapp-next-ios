@@ -1,0 +1,48 @@
+{
+  "zones": [
+    {
+      "code": "listing_SEARCH",
+      "title": "Alle Videos",
+      "displayOptions": {"template": "vertical-landscape"},
+      "content": {
+        "data": [
+          {
+            "kind": {"code": "TV_SERIES", "isCollection": true},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/h4yys22MGdv4VvXrRrwSG9/__SIZE__?type=TEXT"},
+            "shortDescription": "Morde auf offener Straße, Entführungen, Überfälle – die schillernde Mode- und Finanzmetropole Mailand galt zwischen 1970 und 1984 als eine der gefährlichsten Städte der Welt und als Brennpunkt des org...",
+            "subtitle": "Im Griff der Unterwelt",
+            "title": "Mailands kriminelle Vergangenheit",
+            "programId": "RC-028077"
+          },
+          {
+            "kind": {"code": "TV_SERIES", "isCollection": true},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/3HLnN52GcczhWaXJpgm6Xa/__SIZE__?type=TEXT"},
+            "shortDescription": "Nach dem Tod ihres Mannes ist eine steinreiche Londonerin plötzlich ruiniert und muss mit ihren beiden Kindern nach Australien zurückkehren. Dort trifft Simone (alias Samantha) auf ihre dysfunktionale...",
+            "title": "Plötzlich Pleite",
+            "programId": "RC-027718"
+          },
+          {
+            "kind": {"code": "SHOW", "isCollection": false},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/kjv8SteCnfCZXYpJg5iKDG/__SIZE__?type=TEXT"},
+            "shortDescription": "Kommissarin Michèle Varin wird seit dem Tod ihres Sohnes von Alpträumen verfolgt. Gleichzeitig muss sie den Suizid einer psychisch kranken Frau untersuchen. Als ihr Kollege sich während der Ermittlung...",
+            "title": "Im Schatten der Wälder",
+            "availability": {"end": "2027-01-23T04:00:00+00:00"},
+            "duration": 5642,
+            "programId": "040258-000-A"
+          }
+        ],
+        "pagination": {
+          "links": {
+            "next": "https://api.arte.tv/api/emac/v4/de/web/zones/f75e7b54-a37b-4f8f-b01b-dbefa877c041/content?authorizedCountry=DE&page=2&query=krimi"
+          }
+        }
+      }
+    },
+    {
+      "code": "7f389127-70a2-4751-aae9-f41379c74756_7f389127-70a2-4751-aae9-f41379c74756",
+      "title": "Chatbot - Zone event",
+      "displayOptions": {"template": "event-textOnRightSide"},
+      "content": {"data": []}
+    }
+  ]
+}

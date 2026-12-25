@@ -1,0 +1,26 @@
+{
+ "content": {
+  "items": [
+   {
+    "link": "/sendungen/dokumentationen/despoten-a-3071868.html",
+    "titel": "Despoten",
+    "subtitel": "Gaddafi",
+    "vorspann": "Film von",
+    "online": "2025-01-13 12:45:00",
+    "bild_ml": "/sixcms/a%20b.jpg",
+    "inhalt_video": true,
+    "typ": "Doku"
+   },
+   {
+    "link": "/eine-frage-a-5192595.html",
+    "titel": "Eine Frage des Gewissens",
+    "subtitel": "",
+    "vorspann": "Film von",
+    "online": "2025-01-13 12:45:00",
+    "bild_ml": "/sixcms/a%20b.jpg",
+    "inhalt_video": false,
+    "typ": "Doku"
+   }
+  ]
+ }
+}

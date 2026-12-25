@@ -1,0 +1,51 @@
+{
+  "zones": [
+    {
+      "code": "genres_HOME",
+      "title": "Alle Genres (App + Web)",
+      "displayOptions": {"template": "text-linear"},
+      "content": {
+        "data": [
+          {
+            "kind": {"code": "EXTERNAL", "isCollection": false},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/U4vnUKGupw3n7KEVdQXMck/__SIZE__"},
+            "title": "Info"
+          },
+          {
+            "kind": {"code": "EXTERNAL", "isCollection": false},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/5G5C9nL9ssuq4XaeJyNZzj/__SIZE__"},
+            "title": "Dokus"
+          }
+        ]
+      }
+    },
+    {
+      "code": "series",
+      "title": "Unsere Serienhighlights des Jahres",
+      "displayOptions": {"template": "horizontal-portrait"},
+      "content": {
+        "data": [
+          {
+            "kind": {"code": "TV_SERIES", "isCollection": true},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/aQ3kTLTPxrjdUwga8smQQU/__SIZE__?type=TEXT"},
+            "shortDescription": "Ronjas 18. Geburtstag endet im Albtraum : ihre Eltern werden verhaftet und das Elternhaus von einer SEK-Einheit verwüstet. Auf dem Revier erfährt Ronja dann, dass es um den größten Drogenring in NRW g...",
+            "subtitle": "Von der heilen Welt ins Drogenmilieu",
+            "title": "Westend Girl",
+            "programId": "RC-028049"
+          },
+          {
+            "kind": {"code": "TV_SERIES", "isCollection": true},
+            "mainImage": {"url": "https://api-cdn.arte.tv/img/v2/image/UacNtKfqY9nHN85dBWhPhb/__SIZE__?type=TEXT"},
+            "shortDescription": "In Halifax, West Yorkshire, kämpft Polizeisergeant Catherine Cawood täglich gegen Kriminalität und ihre eigenen Dämonen. Als der Vergewaltiger ihrer verstorbenen Tochter aus der Haft kommt, dreht er s...",
+            "subtitle": "Britische Krimiserie",
+            "title": "Happy Valley",
+            "programId": "RC-027708"
+          }
+        ],
+        "pagination": {
+          "links": {"next": "https://api.arte.tv/api/emac/v4/de/web/zones/75d62091-cebc-4047-8c6d-f4e43abea2ed/content?authorizedCountry=DE&page=2"}
+        }
+      }
+    }
+  ]
+}

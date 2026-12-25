@@ -1,0 +1,7 @@
+{"items":[
+ {"type":"VideoTeaser","name":"Drei Pakistanerinnen auf Gletscherexpedition in Europa","teaserText":"Gletscherforschung in Pakistan.","image":{"sizes":[{"width":0,"url":"https://static.dw.com/image/80262591_7.jpg"}]},"reference":{"id":80269062,"type":"VideoRef"},"duration":1564},
+ {"type":"AudioTeaser","name":"Podcast","reference":{"id":1,"type":"AudioRef"},"duration":1473},
+ {"type":"GalleryTeaser","name":"Bild des Tages","reference":{"id":2,"type":"GalleryRef"}},
+ {"type":"VideoTeaser","name":"Broken","reference":{"id":"x"},"duration":5},
+ {"type":"VideoTeaser","name":"Polen baut neue Schutzräume","teaserText":"Die Angst wächst.","image":{"sizes":[{"width":460,"url":"https://static.dw.com/image/80258691_302.jpg"},{"width":220,"url":"https://static.dw.com/image/80258691_301.jpg"}]},"reference":{"id":80270772,"type":"VideoRef"},"duration":125}
+]}

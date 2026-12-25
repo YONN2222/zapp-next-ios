@@ -1,0 +1,11 @@
+{
+  "data": {
+    "attributes": {
+      "restriction": {
+        "geoblocking": {
+          "userCountryCode": "DE"
+        }
+      }
+    }
+  }
+}

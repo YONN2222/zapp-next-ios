@@ -1,0 +1,66 @@
+{
+  "type": "gridlist",
+  "pagination": {
+    "pageNumber": 0,
+    "pageSize": 2,
+    "totalElements": 14
+  },
+  "teasers": [
+    {
+      "type": "ondemand",
+      "coreAssetType": "EPISODE",
+      "duration": 5214,
+      "longTitle": "Inferno der Flammen",
+      "mediumTitle": "Inferno der Flammen",
+      "shortTitle": "Inferno der Flammen",
+      "availableTo": "2027-05-17T21:59:00Z",
+      "isChildContent": false,
+      "maturityContentRating": "NONE",
+      "publicationService": {
+        "name": "ARD"
+      },
+      "show": {
+        "title": "Filme in der ARD"
+      },
+      "links": {
+        "target": {
+          "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOS0wN18wMi0zMC1NRVNa",
+          "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOS0wN18wMi0zMC1NRVNa?devicetype=pc&embedded=true"
+        }
+      },
+      "images": {
+        "aspect16x9": {
+          "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b080b0ad02621426?w={width}&ch=1da61ecd7e2380ea"
+        }
+      }
+    },
+    {
+      "type": "ondemand",
+      "coreAssetType": "EPISODE",
+      "duration": 179,
+      "longTitle": "Mehr Feuerlöschboote für NRW nach Inferno bei Emmerich",
+      "mediumTitle": "Mehr Feuerlöschboote für NRW nach Inferno bei Emmerich",
+      "shortTitle": "Mehr Feuerlöschboote für NRW nach Inferno bei Emmerich",
+      "availableTo": null,
+      "isChildContent": false,
+      "maturityContentRating": "NONE",
+      "publicationService": {
+        "name": "WDR"
+      },
+      "show": {
+        "title": "WDR Retro ∙ Hier und heute"
+      },
+      "links": {
+        "target": {
+          "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLTkyMjA4YzEzLTRkNzAtNGU0OS05MzUwLTZhMmVmYjgxM2UwYQ",
+          "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLTkyMjA4YzEzLTRkNzAtNGU0OS05MzUwLTZhMmVmYjgxM2UwYQ?devicetype=pc&embedded=true"
+        }
+      },
+      "images": {
+        "aspect16x9": {
+          "src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4b77363714b88f5c?w={width}&ch=989e706aa80b8bd0"
+        }
+      }
+    }
+  ]
+}

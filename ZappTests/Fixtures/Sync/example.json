@@ -1,0 +1,76 @@
+{
+  "format": "zapp-sync",
+  "version": 1,
+  "profiles": {
+    "00000000-0000-4000-8000-0000000000F1": {
+      "profile": {
+        "profile": { "changedAt": 1798142400000, "changedBy": "a1b2c3d4", "value": { "name": "Lea", "picture": "king", "isKids": false } }
+      },
+      "saved": {
+        "ard:tatort": { "changedAt": 1798142400001, "changedBy": "a1b2c3d4", "value": {
+          "item": { "id": "tatort", "kind": "series", "source": "ard", "title": "Tatort", "seasonCount": 2 },
+          "savedAt": "2026-12-20T10:00:00Z"
+        } },
+        "x1": { "changedAt": 1798142400002, "changedBy": "e5f60718", "value": {
+          "show": {
+            "channel": "NDR", "description": "Aus der Suche.", "duration": 1800, "filmlisteTimestamp": 1766000000, "id": "x1",
+            "size": 1000, "timestamp": 1766000000, "title": "Hafenrundfahrt", "topic": "Hamburg", "url_video": "https://example.org/x1.mp4"
+          },
+          "savedAt": "2026-12-19T10:00:00Z"
+        } },
+        "zdf:film": { "changedAt": 1798142400003, "changedBy": "e5f60718" }
+      },
+      "progress": {
+        "ard:t1": { "changedAt": 1798142400004, "changedBy": "a1b2c3d4", "value": {
+          "show": {
+            "channel": "Das Erste", "detailsUrl": "https://example.org/t1", "duration": 5400, "episodeNumber": 1, "filmlisteTimestamp": 0,
+            "genre": "crime", "id": "ard:t1", "seasonTitle": "Staffel 1", "seriesId": "ard:tatort", "size": 0, "timestamp": 0,
+            "title": "Folge 1", "topic": "Tatort", "url_video": "https://example.org/t1.mp4"
+          },
+          "position": 600, "duration": 5400, "playedAt": "2026-12-21T19:10:00Z"
+        } },
+        "ard:t2": { "changedAt": 1798142400005, "changedBy": "e5f60718" }
+      },
+      "history": {
+        "00000000-0000-4000-8000-000000000001": { "changedAt": 1798142400006, "changedBy": "a1b2c3d4", "value": {
+          "id": "00000000-0000-4000-8000-000000000001", "showId": "ard:t1", "title": "Folge 1", "channel": "Das Erste",
+          "seriesId": "ard:tatort", "seriesTitle": "Tatort", "genre": "crime", "detailsUrl": "https://example.org/t1",
+          "start": "2026-12-21T19:00:00Z", "end": "2026-12-21T19:10:00Z", "playedSeconds": 590.5, "length": 5400, "share": 0.125
+        } }
+      },
+      "followed": {
+        "ard:tatort": { "changedAt": 1798142400007, "changedBy": "a1b2c3d4", "value": {
+          "item": { "id": "tatort", "kind": "series", "source": "ard", "title": "Tatort" }
+        } },
+        "zdf:alt": { "changedAt": 1798142400008, "changedBy": "a1b2c3d4" }
+      },
+      "collections": {
+        "00000000-0000-4000-8000-0000000000CC": { "changedAt": 1798142400009, "changedBy": "a1b2c3d4", "value": {
+          "id": "00000000-0000-4000-8000-0000000000CC", "name": "Für den Urlaub", "createdAt": "2026-12-01T10:00:00Z",
+          "sortOrder": "manual", "shows": []
+        } }
+      },
+      "collectionShows": {
+        "00000000-0000-4000-8000-0000000000CC/ard:tatort": { "changedAt": 1798142400010, "changedBy": "a1b2c3d4", "value": {
+          "item": { "id": "tatort", "kind": "series", "source": "ard", "title": "Tatort" },
+          "savedAt": "2026-12-02T10:00:00Z", "position": -1
+        } },
+        "00000000-0000-4000-8000-0000000000CC/x1": { "changedAt": 1798142400011, "changedBy": "e5f60718" }
+      },
+      "ownRows": {
+        "00000000-0000-4000-8000-0000000000AA": { "changedAt": 1798142400012, "changedBy": "a1b2c3d4", "value": {
+          "id": "00000000-0000-4000-8000-0000000000AA", "name": "Lange Krimis",
+          "search": { "query": "krimi", "limits": { "sources": ["ard"], "minMinutes": 60, "maxMinutes": 0 }, "order": "newest", "tab": "films" }
+        } },
+        "00000000-0000-4000-8000-0000000000AB": { "changedAt": 1798142400013, "changedBy": "a1b2c3d4", "value": {
+          "id": "00000000-0000-4000-8000-0000000000AB", "name": "Für den Urlaub", "collectionId": "00000000-0000-4000-8000-0000000000CC"
+        } }
+      }
+    },
+    "00000000-0000-4000-8000-0000000000F2": {
+      "profile": {
+        "profile": { "changedAt": 1798142400014, "changedBy": "e5f60718", "value": { "name": "Mini", "picture": "elf", "isKids": true } }
+      }
+    }
+  }
+}

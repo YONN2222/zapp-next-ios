@@ -1,0 +1,9 @@
+{"chapterUrn":"urn:srf:video:d78a9b3e",
+ "show":{"id":"18477e06","title":"Reporter","topicList":[{"id":"516421f0","title":"Dokus & Reportagen"}]},
+ "chapterList":[{"id":"d78a9b3e","urn":"urn:srf:video:d78a9b3e","type":"EPISODE","title":"Moderne Esoterik (Teil 2)","description":"Halt finden.","date":"2027-01-27T21:00:00+01:00","duration":2091560,
+  "resourceList":[
+   {"url":"https://srf-vod-amd.akamaized.net/world/hls/reporter/sd/master.m3u8","quality":"SD","mimeType":"application/x-mpegURL","tokenType":"NONE"},
+   {"url":"https://srf-vod-amd.akamaized.net/world/hls/reporter/master.m3u8","quality":"HD","mimeType":"application/x-mpegURL","tokenType":"NONE","audioTrackList":[{"isAudioDescription":false}]},
+   {"url":"http://download-media.srf.ch/world/video/reporter/plain.mp4","quality":"SD","mimeType":"video/mp4","tokenType":"NONE"},
+   {"url":"https://download-media.srf.ch/world/video/reporter/q50.mp4","quality":"HD","mimeType":"video/mp4","tokenType":"NONE"}
+  ]}]}

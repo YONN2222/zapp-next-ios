@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "name": "the newest change of every entry wins, not the newest device",
+      "devices": [
+        { "P": {
+          "profile": { "profile": { "changedAt": 999999990000, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } },
+          "progress": {
+            "ard:1": { "changedAt": 999999990100, "changedBy": "a", "value": { "position": 100 } },
+            "ard:2": { "changedAt": 999999990900, "changedBy": "a", "value": { "position": 200 } }
+          }
+        } },
+        { "P": {
+          "profile": { "profile": { "changedAt": 999999990500, "changedBy": "b", "value": { "name": "Lea", "picture": "elf", "isKids": false } } },
+          "progress": {
+            "ard:1": { "changedAt": 999999990800, "changedBy": "b", "value": { "position": 50 } },
+            "ard:2": { "changedAt": 999999990300, "changedBy": "b", "value": { "position": 900 } }
+          }
+        } }
+      ],
+      "expected": { "P": {
+        "profile": { "profile": { "changedAt": 999999990500, "changedBy": "b", "value": { "name": "Lea", "picture": "elf", "isKids": false } } },
+        "progress": {
+          "ard:1": { "changedAt": 999999990800, "changedBy": "b", "value": { "position": 50 } },
+          "ard:2": { "changedAt": 999999990900, "changedBy": "a", "value": { "position": 200 } }
+        }
+      } }
+    },
+    {
+      "name": "a deletion counts like a change, saving again later brings the title back",
+      "devices": [
+        { "P": { "saved": {
+          "ard:gone": { "changedAt": 999999990100, "changedBy": "a", "value": { "savedAt": "2001-09-09T01:46:30Z" } },
+          "ard:again": { "changedAt": 999999990100, "changedBy": "a", "value": { "savedAt": "2001-09-09T01:46:30Z" } }
+        } } },
+        { "P": { "saved": {
+          "ard:gone": { "changedAt": 999999990200, "changedBy": "b" },
+          "ard:again": { "changedAt": 999999990200, "changedBy": "b" }
+        } } },
+        { "P": { "saved": {
+          "ard:again": { "changedAt": 999999990300, "changedBy": "c", "value": { "savedAt": "2001-09-09T01:46:31Z" } }
+        } } }
+      ],
+      "expected": { "P": { "saved": {
+        "ard:gone": { "changedAt": 999999990200, "changedBy": "b" },
+        "ard:again": { "changedAt": 999999990300, "changedBy": "c", "value": { "savedAt": "2001-09-09T01:46:31Z" } }
+      } } }
+    },
+    {
+      "name": "same millisecond, the larger id of the device wins, also against a deletion",
+      "devices": [
+        { "P": { "saved": { "zdf:x": { "changedAt": 999999990000, "changedBy": "0b", "value": { "n": 2 } }, "zdf:y": { "changedAt": 999999990000, "changedBy": "0b" } } } },
+        { "P": { "saved": { "zdf:x": { "changedAt": 999999990000, "changedBy": "0a", "value": { "n": 1 } }, "zdf:y": { "changedAt": 999999990000, "changedBy": "0a", "value": { "n": 1 } } } } },
+        { "P": { "saved": { "zdf:x": { "changedAt": 999999990000, "changedBy": "0C", "value": { "n": 3 } } } } }
+      ],
+      "expected": { "P": { "saved": {
+        "zdf:x": { "changedAt": 999999990000, "changedBy": "0b", "value": { "n": 2 } },
+        "zdf:y": { "changedAt": 999999990000, "changedBy": "0b" }
+      } } }
+    },
+    {
+      "name": "unknown lists, broadcasters and fields of a newer app survive",
+      "devices": [
+        { "P": {
+          "playlists": { "42": { "changedAt": 999999990000, "changedBy": "a", "value": { "new": [1, { "deep": true }] } } },
+          "saved": { "future:1": { "changedAt": 999999990000, "changedBy": "a", "value": { "item": { "source": "future", "id": "1", "mood": "calm" } } } }
+        } },
+        { "P": { "saved": { "ard:1": { "changedAt": 999999990000, "changedBy": "b", "value": { "n": 1 } } } } }
+      ],
+      "expected": { "P": {
+        "playlists": { "42": { "changedAt": 999999990000, "changedBy": "a", "value": { "new": [1, { "deep": true }] } } },
+        "saved": {
+          "future:1": { "changedAt": 999999990000, "changedBy": "a", "value": { "item": { "source": "future", "id": "1", "mood": "calm" } } },
+          "ard:1": { "changedAt": 999999990000, "changedBy": "b", "value": { "n": 1 } }
+        }
+      } }
+    },
+    {
+      "name": "a deleted profile stays deleted, also against later changes, and none of its data stays",
+      "devices": [
+        { "P": { "profile": { "profile": { "changedAt": 999999990100, "changedBy": "a" } } } },
+        { "P": {
+          "profile": { "profile": { "changedAt": 999999990900, "changedBy": "b", "value": { "name": "Neu", "picture": "red", "isKids": false } } },
+          "history": { "H": { "changedAt": 999999990950, "changedBy": "b", "value": { "title": "Geheim" } } }
+        } },
+        { "P": { "profile": { "profile": { "changedAt": 999999990200, "changedBy": "c" } } },
+          "Q": { "saved": { "ard:1": { "changedAt": 1, "changedBy": "c", "value": {} } } } }
+      ],
+      "expected": {
+        "P": { "profile": { "profile": { "changedAt": 999999990200, "changedBy": "c" } } },
+        "Q": { "saved": { "ard:1": { "changedAt": 1, "changedBy": "c", "value": {} } } }
+      }
+    },
+    {
+      "name": "a deletion never leaves the file, however old it is and however late it arrives",
+      "devices": [
+        { "P": { "saved": { "ard:1": { "changedAt": 900000000000, "changedBy": "a", "value": {} }, "ard:alive": { "changedAt": 5, "changedBy": "a", "value": {} } } } },
+        { "P": { "saved": { "ard:1": { "changedAt": 900000000001, "changedBy": "b" } }, "progress": {} }, "Q": { "profile": { "profile": { "changedAt": 5, "changedBy": "b" } } } },
+        { "P": { "saved": { "ard:1": { "changedAt": 900000000000, "changedBy": "a", "value": {} } } }, "Q": { "profile": { "profile": { "changedAt": 999999990000, "changedBy": "c", "value": { "name": "Lea", "picture": "king", "isKids": false } } } } }
+      ],
+      "expected": {
+        "P": { "saved": { "ard:1": { "changedAt": 900000000001, "changedBy": "b" }, "ard:alive": { "changedAt": 5, "changedBy": "a", "value": {} } } },
+        "Q": { "profile": { "profile": { "changedAt": 5, "changedBy": "b" } } }
+      }
+    },
+    {
+      "name": "a deleted profile loses what is still in the same file, also without another device",
+      "devices": [
+        { "P": { "profile": { "profile": { "changedAt": 5, "changedBy": "a" } }, "saved": { "ard:1": { "changedAt": 9, "changedBy": "a", "value": {} } } } },
+        {}
+      ],
+      "expected": { "P": { "profile": { "profile": { "changedAt": 5, "changedBy": "a" } } } }
+    },
+    {
+      "name": "the shows of a deleted collection stay, so a later new name brings them back",
+      "devices": [
+        { "P": {
+          "collections": { "C": { "changedAt": 50, "changedBy": "a", "value": { "name": "Alt" } }, "D": { "changedAt": 50, "changedBy": "a", "value": { "name": "Weg" } } },
+          "collectionShows": { "C/ard:1": { "changedAt": 51, "changedBy": "a", "value": {} }, "D/ard:1": { "changedAt": 51, "changedBy": "a", "value": {} } }
+        } },
+        { "P": { "collections": { "C": { "changedAt": 200, "changedBy": "b" }, "D": { "changedAt": 200, "changedBy": "b" } } } },
+        { "P": { "collections": { "C": { "changedAt": 300, "changedBy": "c", "value": { "name": "Neu" } } } } }
+      ],
+      "expected": { "P": {
+        "collections": { "C": { "changedAt": 300, "changedBy": "c", "value": { "name": "Neu" } }, "D": { "changedAt": 200, "changedBy": "b" } },
+        "collectionShows": { "C/ard:1": { "changedAt": 51, "changedBy": "a", "value": {} }, "D/ard:1": { "changedAt": 51, "changedBy": "a", "value": {} } }
+      } }
+    },
+    {
+      "name": "a device whose clock is far ahead does not break the others",
+      "devices": [
+        { "P": { "saved": { "ard:1": { "changedAt": 2000000000000, "changedBy": "a", "value": { "n": 1 } } } } },
+        { "P": { "saved": { "ard:1": { "changedAt": 2000000000001, "changedBy": "b" }, "ard:2": { "changedAt": 999999990000, "changedBy": "b", "value": { "n": 2 } } } } }
+      ],
+      "expected": { "P": { "saved": {
+        "ard:1": { "changedAt": 2000000000001, "changedBy": "b" },
+        "ard:2": { "changedAt": 999999990000, "changedBy": "b", "value": { "n": 2 } }
+      } } }
+    },
+    {
+      "name": "both devices start without a file",
+      "devices": [ {}, {} ],
+      "expected": {}
+    }
+  ]
+}

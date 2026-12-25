@@ -1,0 +1,19 @@
+{
+ "id": 3071868,
+ "absaetze": [
+  {
+   "typ": "fliesstext",
+   "content": "Text"
+  },
+  {
+   "typ": "video-smubl",
+   "subtype": "live",
+   "content": 1
+  },
+  {
+   "typ": "video-smubl",
+   "subtype": "vod",
+   "content": 4494027
+  }
+ ]
+}

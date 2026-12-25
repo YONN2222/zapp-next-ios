@@ -1,0 +1,68 @@
+{
+  "data": {
+    "metaCollectionContent": {
+      "tabs": [
+        {"id": "pub-form-99999", "label": "Neu verfügbar"},
+        {"id": "genre-10019", "label": "Drama"},
+        {"id": "genre-10292", "label": "Thriller"}
+      ],
+      "pageInfo": {"hasNextPage": true, "endCursor": "cDEyX3NlbmRlYmVyZWljaF81OTkwNzc2"},
+      "smartCollections": [
+        {
+          "__typename": "EndlessSeriesSmartCollection",
+          "canonical": "der-kommissar-und-der-see-102",
+          "title": "Der Kommissar und der See",
+          "teaser": {
+            "title": "Der Kommissar und der See",
+            "description": "Erik Ode spielt den legendären Kommissar Keller, der sein Team mit stoischer Besonnenheit und scharfem Verstand leitet. Die Kriminalfälle führen ihn von der Münchner Schickeria bis ins Hippie-Milieu.",
+            "imageWithoutLogo": {
+              "layouts": {
+                "dim384X216": "https://www.zdf.de/assets/der-kommissar-und-der-see-buehnen-100~384x216?cb=1664276448468",
+                "dim768X432": "https://www.zdf.de/assets/der-kommissar-und-der-see-buehnen-100~768x432?cb=1664276448468",
+                "dim1280X720": "https://www.zdf.de/assets/der-kommissar-und-der-see-buehnen-100~1280x720?cb=1664276448468"
+              }
+            }
+          },
+          "contentOwner": {"title": "ZDF"},
+          "countSeasons": 1
+        },
+        {
+          "__typename": "EndlessSeriesSmartCollection",
+          "canonical": "die-rosenheim-cops-104",
+          "title": "Die Rosenheim-Cops",
+          "teaser": {
+            "title": "Die Rosenheim-Cops",
+            "description": "Das Verbrechen schläft nie, erst recht nicht in Rosenheim. Mit Spürsinn, Charme und einer Prise bayrischem Humor ermittelt das Team um die Kommissare Stadler und Hansen. Aufklärungsquote 100 %!",
+            "imageWithoutLogo": {
+              "layouts": {
+                "dim384X216": "https://www.zdf.de/assets/hero-die-rosenheim-cops-100~384x216?cb=1795523188848",
+                "dim768X432": "https://www.zdf.de/assets/hero-die-rosenheim-cops-100~768x432?cb=1795523188848",
+                "dim1280X720": "https://www.zdf.de/assets/hero-die-rosenheim-cops-100~1280x720?cb=1795523188848"
+              }
+            }
+          },
+          "contentOwner": {"title": "ZDF"},
+          "countSeasons": 16
+        },
+        {
+          "__typename": "SeasonSeriesSmartCollection",
+          "canonical": "ludwig-moerderische-raetsel-100",
+          "title": "Ludwig - Mörderische Rätsel",
+          "teaser": {
+            "title": "Ludwig - Mörderische Rätsel",
+            "description": "Der menschenscheue John veröffentlicht als \"Ludwig\" kniffelige Rätsel, bis seine Schwägerin ihn bittet, in die Rolle seines verschwundenen Zwillingsbruders zu schlüpfen - und der ist Mordermittler.",
+            "imageWithoutLogo": {
+              "layouts": {
+                "dim384X216": "https://www.zdf.de/assets/hero-ludwig-100~384x216?cb=1795766221230",
+                "dim768X432": "https://www.zdf.de/assets/hero-ludwig-100~768x432?cb=1795766221230",
+                "dim1280X720": "https://www.zdf.de/assets/hero-ludwig-100~1280x720?cb=1795766221230"
+              }
+            }
+          },
+          "contentOwner": {"title": "ZDF"},
+          "countSeasons": 1
+        }
+      ]
+    }
+  }
+}

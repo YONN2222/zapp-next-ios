@@ -1,0 +1,72 @@
+{
+  "teasers": [
+    {
+      "availableTo": "2028-12-21T22:59:59Z",
+      "coreAssetType": "EPISODE",
+      "duration": 2628,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:fc7c9a4d0359fb4d?w={width}&ch=d6dc79de7367855d"},
+        "aspect3x4": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7e119461caa8002c?ch=d7266a172593db48&w={width}"}
+      },
+      "mediumTitle": "Reinhard Mey · Soundtrack eines Landes ",
+      "publicationService": {"name": "rbb"},
+      "show": {"title": "Reinhard Mey – Soundtrack eines Landes"},
+      "type": "poster",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/rbb/item/Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24?devicetype=pc&embedded=true",
+          "id": "Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24"
+        }
+      }
+    },
+    {
+      "availableTo": "2031-12-22T23:00:00Z",
+      "coreAssetType": "EPISODE",
+      "duration": 1740,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a51f3a3865b8475d?w={width}&ch=cede0bcf3b853761"},
+        "aspect3x4": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:29f94c8c416f90dc?ch=883cebe853b76773&w={width}"}
+      },
+      "mediumTitle": "Ilka Bessin und das Rätsel Weihnachten",
+      "publicationService": {"name": "MDR"},
+      "show": {"title": "Ilka Bessin und das Rätsel Weihnachten"},
+      "type": "poster",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/mdr/item/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk?devicetype=pc&embedded=true",
+          "id": "Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk"
+        }
+      }
+    },
+    {
+      "availableTo": "2028-12-31T11:00:00Z",
+      "coreAssetType": "EPISODE",
+      "duration": 2669,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:d3de41206b05727e?ch=e648ac2081ad7d70&w={width}"},
+        "aspect3x4": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c4739fc752c32225?ch=c4c0f2b3c3a3fd84&w={width}"}
+      },
+      "mediumTitle": "ARD Jahresrückblick 2026",
+      "publicationService": {"name": "ARD"},
+      "show": {"title": "ARD Jahresrückblick 2026"},
+      "type": "poster",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/NjVjM2YyMjUtZjkwNC00NjljLThiMWMtYTU4NzI0YTk5MGEx?devicetype=pc&embedded=true",
+          "id": "NjVjM2YyMjUtZjkwNC00NjljLThiMWMtYTU4NzI0YTk5MGEx"
+        }
+      }
+    }
+  ],
+  "compilationType": "editorial",
+  "pagination": {"pageNumber": 1, "pageSize": 3, "totalElements": 35},
+  "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+  "links": {
+    "self": {
+      "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A3945748791191973508?pageNumber=1&pageSize=3&embedded=true",
+      "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508"
+    }
+  },
+  "title": "Spannende Dokus und Reportagen",
+  "type": "gridlist"
+}

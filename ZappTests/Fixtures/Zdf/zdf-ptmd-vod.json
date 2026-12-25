@@ -1,0 +1,211 @@
+{
+  "attributes": {"duration": {"value": 5302000}, "geoLocation": {"value": "none"}},
+  "captions": [
+    {
+      "class": "hoh",
+      "format": "ebu-tt-d-basic-de",
+      "language": "deu",
+      "uri": "https://utstreaming.zdf.de/mtt/zdf/26/09/260911_1000_sendung_trs/9/F1054313_hoh_deu_Das_Traumschiff_Bangkok_221126.xml"
+    },
+    {
+      "class": "hoh",
+      "format": "webvtt",
+      "language": "deu",
+      "uri": "https://utstreaming.zdf.de/mtt/zdf/26/09/260911_1000_sendung_trs/9/F1054313_hoh_deu_Das_Traumschiff_Bangkok_221126.vtt"
+    }
+  ],
+  "priorityList": [
+    {
+      "formitaeten": [
+        {
+          "facets": ["progressive"],
+          "mimeType": "video/webm",
+          "qualities": [
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_4328k_p19v17.webm"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_4328k_p19v17.webm"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 1080,
+              "quality": "fhd"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_2128k_p18v17.webm"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_2128k_p18v17.webm"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 720,
+              "quality": "hd"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_1128k_p17v17.webm"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_1128k_p17v17.webm"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 540,
+              "quality": "veryhigh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formitaeten": [
+        {
+          "facets": [],
+          "mimeType": "application/x-mpegURL",
+          "qualities": [
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a1a2_508k_p9,_a3a4_508k_p9,_a1a2_808k_p11,_a1a2_1628k_p13,_a1a2_3328k_p15,_a1a2_6628k_p61,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:TV%20Ton,1:deu:Audiodeskription"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a3a4_508k_p9,_a1a2_508k_p9,_a3a4_808k_p11,_a3a4_1628k_p13,_a3a4_3328k_p15,_a3a4_6628k_p61,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:Audiodeskription,1:deu:TV%20Ton"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 1080,
+              "quality": "auto"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a1a2_508k_p9,_a3a4_508k_p9,_a1a2_808k_p11,_a1a2_1628k_p13,_a1a2_3328k_p15,_a1a2_6628k_p61,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:TV%20Ton,1:deu:Audiodeskription"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a3a4_508k_p9,_a1a2_508k_p9,_a3a4_808k_p11,_a3a4_1628k_p13,_a3a4_3328k_p15,_a3a4_6628k_p61,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:Audiodeskription,1:deu:TV%20Ton"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 1080,
+              "quality": "high"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a1a2_508k_p9,_a3a4_508k_p9,_a1a2_808k_p11,_a1a2_1628k_p13,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:TV%20Ton,1:deu:Audiodeskription"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://zdfvod.akamaized.net/i/mp4/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs,_a3a4_508k_p9,_a1a2_508k_p9,_a3a4_808k_p11,_a3a4_1628k_p13,v17.mp4.csmil/master.m3u8?audiotrack=0:deu:Audiodeskription,1:deu:TV%20Ton"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 540,
+              "quality": "med"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "formitaeten": [
+        {
+          "facets": ["progressive"],
+          "mimeType": "video/mp4",
+          "qualities": [
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_6628k_p61v17.mp4"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_6628k_p61v17.mp4"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 1080,
+              "quality": "fhd"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_3328k_p15v17.mp4"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_3328k_p15v17.mp4"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 720,
+              "quality": "hd"
+            },
+            {
+              "audio": {
+                "tracks": [
+                  {
+                    "class": "main",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a1a2_1628k_p13v17.mp4"
+                  },
+                  {
+                    "class": "ad",
+                    "language": "deu",
+                    "uri": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260911_1000_sendung_trs/4/260911_1000_sendung_trs_a3a4_1628k_p13v17.mp4"
+                  }
+                ]
+              },
+              "highestVerticalResolution": 540,
+              "quality": "veryhigh"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

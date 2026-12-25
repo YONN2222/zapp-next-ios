@@ -1,0 +1,144 @@
+import SwiftUI
+import Testing
+import UIKit
+@testable import Zapp
+
+/// Counts what the app asks every server for.
+private actor CountingServer {
+    private(set) var requests: [String: [URL]] = [:]
+    private(set) var mostAtOnce: [String: Int] = [:]
+    private var running: [String: Int] = [:]
+    private let picture: Data
+
+    init(picture: Data) {
+        self.picture = picture
+    }
+
+    func answer(_ url: URL) async throws -> Data {
+        let host = url.host() ?? ""
+        requests[host, default: []].append(url)
+        running[host, default: 0] += 1
+        mostAtOnce[host] = max(mostAtOnce[host] ?? 0, running[host] ?? 0)
+        defer { running[host]? -= 1 }
+        try await Task.sleep(for: .milliseconds(120))
+        return picture
+    }
+
+    var total: Int { requests.values.reduce(0) { $0 + $1.count } }
+}
+
+/// People in one household share an address, so a broadcaster must not get more requests than needed.
+@MainActor
+struct PictureRequestsTests {
+    private let folder = URL.temporaryDirectory.appending(path: UUID().uuidString)
+
+    /// With a title that home shows, for the first six numbers.
+    private func row(_ number: Int, of source: Broadcaster, count: Int) -> CatalogRow {
+        let items = (0..<count).map { index in
+            var item = CatalogItem(id: "\(number)-\(index)", source: source, kind: .series, title: "\(source.name) \(number)-\(index)")
+            item.landscapeImageUrl = URL(string: "https://\(source.rawValue).test/\(number)-\(index).jpg")
+            return item
+        }
+        let keys = HomeFilter.shared.rules.rows
+        let group = number <= keys.count ? RowGroups.shared.groups.first { $0.key == keys[number - 1] } : nil
+        let title = group?.titles.sorted().first ?? "\(source.name) Reihe \(number)"
+        return CatalogRow(id: "\(source.rawValue)-\(number)", title: title, items: items)
+    }
+
+    private func pages(in view: UIView) -> [UIScrollView] {
+        view.subviews.flatMap { [$0 as? UIScrollView].compactMap { $0 } + pages(in: $0) }
+    }
+
+    private func scroll(_ window: UIWindow, by distance: CGFloat) async throws {
+        let page = pages(in: window)
+            .filter { $0.bounds.height > 400 && $0.convert($0.bounds, to: window).intersects(window.bounds) }
+            .max { $0.contentSize.height < $1.contentSize.height }
+        if let page { page.setContentOffset(CGPoint(x: 0, y: page.contentOffset.y + distance), animated: false) }
+        try await Task.sleep(for: .seconds(1))
+    }
+
+    private func openApp(_ catalog: CatalogRepository, _ loader: PictureLoader) throws -> UIWindow {
+        let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene)
+        window.rootViewController = UIHostingController(rootView: MainView(catalog: catalog)
+            .session(ProfileStore.shared.session)
+            .environmentObject(ProfileStore.shared)
+            .environmentObject(PlaybackStarter(catalog: catalog))
+            .environmentObject(NetworkMonitor.shared)
+            .environmentObject(ProgramGuide.shared)
+            .environment(\.pictureLoader, loader)
+            .environment(\.scenePhase, .active))
+        window.isHidden = false
+        return window
+    }
+
+    /// ZDF refused us after about a dozen starts in 15 minutes.
+    @Test func aSecondStartShowsTheStoredPageAndAsksNoBroadcaster() async throws {
+        let picture = UIGraphicsImageRenderer(size: CGSize(width: 16, height: 9)).pngData { $0.fill(CGRect(x: 0, y: 0, width: 16, height: 9)) }
+        let server = CountingServer(picture: picture)
+        let source = FakeCatalogSource(.zdf, rows: (1...4).map { row($0, of: .zdf, count: 20) })
+        let store = HomeRowsStore(directory: folder.appending(path: "rows"))
+        var pictures: [Int] = []
+        for _ in 1...2 {
+            // New objects, like after a restart. Only the files stay.
+            let loader = PictureLoader(
+                client: HTTPClient { request in try await server.answer(try #require(request.url)) },
+                files: PictureFiles(directory: folder.appending(path: "pictures"), maximumBytes: 10_000_000)
+            )
+            let window = try openApp(CatalogRepository(sources: [source], homeRowsStore: store), loader)
+            try await Task.sleep(for: .seconds(3))
+            pictures.append(await server.requests["zdf.test"]?.count ?? 0)
+            window.isHidden = true
+            window.rootViewController = nil
+        }
+
+        print("TIME pictures of ZDF after the first and second start \(pictures), pages \(source.pageRequests)")
+        #expect(source.pageRequests == 1)
+        #expect(source.queries.isEmpty && source.seriesRequests == 0 && source.videoRequests == 0)
+        #expect(pictures[0] > 0 && pictures[1] == pictures[0])
+    }
+
+    @Test func homeAndAGridOnlyAskForWhatIsSeenSoon() async throws {
+        let picture = UIGraphicsImageRenderer(size: CGSize(width: 16, height: 9)).pngData { $0.fill(CGRect(x: 0, y: 0, width: 16, height: 9)) }
+        let server = CountingServer(picture: picture)
+        let loader = PictureLoader(
+            client: HTTPClient { request in try await server.answer(try #require(request.url)) },
+            files: PictureFiles(directory: folder, maximumBytes: 10_000_000)
+        )
+        let sources = [Broadcaster.ard, .zdf, .arte].map { source in
+            FakeCatalogSource(source, rows: (1...8).map { row($0, of: source, count: 20) })
+        }
+        let catalog = CatalogRepository(sources: sources, homeRowsStore: HomeRowsStore(directory: folder.appending(path: "rows")))
+        let navigator = ProfileStore.shared.session.navigator
+        let window = try openApp(catalog, loader)
+        defer {
+            navigator.paths = [:]
+            window.isHidden = true
+            window.rootViewController = nil
+        }
+
+        try await Task.sleep(for: .seconds(4))
+        let atStart = await server.total
+        for _ in 0..<3 { try await scroll(window, by: 700) }
+        let afterScrolling = await server.total
+        navigator.open(.allItems(row(9, of: .zdf, count: 60)))
+        try await Task.sleep(for: .seconds(2))
+        for _ in 0..<2 { try await scroll(window, by: 700) }
+        let afterGrid = await server.total
+        navigator.paths = [:]
+        try await Task.sleep(for: .seconds(1))
+        loader.removeFromMemory()
+        for _ in 0..<2 { try await scroll(window, by: -700) }
+
+        let requests = await server.requests
+        let twice = requests.values.reduce(0) { $0 + $1.count - Set($1).count }
+        let mostAtOnce = await server.mostAtOnce.filter { $0.key.hasSuffix(".test") }
+        let own = requests.filter { $0.key.hasSuffix(".test") }.mapValues(\.count)
+        print("TIME picture requests: start \(atStart), scrolled three screens \(afterScrolling), grid \(afterGrid), back \(await server.total)")
+        print("TIME picture requests per server \(own), at once \(mostAtOnce), twice \(twice)")
+        #expect(twice == 0)
+        #expect(own.count == 3)
+        #expect(atStart < afterScrolling && afterScrolling < afterGrid)
+        #expect(mostAtOnce.values.allSatisfy { $0 <= 4 })
+    }
+}

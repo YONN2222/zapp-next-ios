@@ -1,0 +1,71 @@
+{
+  "teasers": [
+    {
+      "availableTo": "2028-09-29T01:30:00Z",
+      "broadcastedOn": "2027-01-20T00:40:00Z",
+      "coreAssetType": "EPISODE",
+      "duration": 1710,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:5e4df20a9ce18a87?w={width}&ch=f3744ef3d7b4a579"}
+      },
+      "mediumTitle": "Tatort Supermarkt – Detektive im Einsatz",
+      "publicationService": {"name": "NDR"},
+      "show": {"title": "Die Nordreportage"},
+      "type": "ondemand",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/ndr/item/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+          "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM1MzE2Nl9nYW56ZVNlbmR1bmc"
+        }
+      }
+    },
+    {
+      "availableTo": "2027-07-28T18:15:00Z",
+      "broadcastedOn": "2027-01-12T19:15:00Z",
+      "coreAssetType": "EPISODE",
+      "duration": 5321,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"}
+      },
+      "mediumTitle": "Mord ist die beste Medizin (2014)",
+      "publicationService": {"name": "WDR"},
+      "show": {"title": "Tatort"},
+      "type": "ondemand",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3?devicetype=pc&embedded=true",
+          "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3"
+        }
+      }
+    },
+    {
+      "availableTo": "2027-07-28T18:15:00Z",
+      "broadcastedOn": "2027-01-12T19:15:00Z",
+      "coreAssetType": "EPISODE",
+      "duration": 5321,
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:06d1a4b16ee817bf?w={width}&ch=39303bc62aee4545"}
+      },
+      "mediumTitle": "Mord ist die beste Medizin (2014) (Audiodeskription)",
+      "publicationService": {"name": "WDR"},
+      "show": {"title": "Tatort"},
+      "type": "ondemand",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/wdr/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24?devicetype=pc&embedded=true",
+          "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWM4ZDdiYTMtY2QzZi00NzFmLWJlNWEtZGFiYmJmYWJkMzI3L2F1ZGlvZGVza3JpcHRpb24"
+        }
+      }
+    }
+  ],
+  "pagination": {"pageNumber": 0, "pageSize": 3, "totalElements": 2145},
+  "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA",
+  "links": {
+    "self": {
+      "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/search/vod?searchString=tatort&pageNumber=0&pageSize=3&embedded=true",
+      "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA"
+    }
+  },
+  "title": "SearchCompilationWidget:tatort",
+  "type": "gridlist"
+}

@@ -1,0 +1,64 @@
+{
+  "cases": [
+    { "name": "a year with everything: one series of two broadcasters, watched twice, first and last second of a year", "timeZone": "Europe/Berlin", "now": "2026-12-24T20:00:00Z", "year": 2026,
+    "entries": [
+      {"id":"00000000-0000-4000-8000-000000000001","showId":"ard:t1","title":"Folge 1","channel":"Das Erste","start":"2026-12-21T19:00:00Z","end":"2026-12-21T20:30:00Z","playedSeconds":5400,"length":5400,"share":1,"seriesId":"ard:tatort","seriesTitle":"Tatort","genre":"crime"},
+      {"id":"00000000-0000-4000-8000-000000000002","showId":"ard:t2","title":"Folge 2","channel":"Das Erste","start":"2026-12-21T20:45:00Z","end":"2026-12-21T22:15:00Z","playedSeconds":5400,"length":5400,"share":1,"seriesId":"ard:tatort","seriesTitle":"Tatort","genre":"crime","imageUrl":"https://example.org/tatort.jpg"},
+      {"id":"00000000-0000-4000-8000-000000000003","showId":"zdf:t3","title":"Folge 3","channel":"ZDF","start":"2026-12-02T18:00:00Z","end":"2026-12-02T19:00:00Z","playedSeconds":3600,"length":7200,"share":0.5,"seriesId":"zdf:tatort","seriesTitle":"tatort ","genre":"crime"},
+      {"id":"00000000-0000-4000-8000-000000000004","showId":"arte:d1","title":"Die Wüste","channel":"ARTE.DE","start":"2026-03-10T18:00:00Z","end":"2026-03-10T19:00:00Z","playedSeconds":3600,"length":3600,"share":1,"genre":"nature"},
+      {"id":"00000000-0000-4000-8000-000000000005","showId":"arte:d1","title":"Die Wüste","channel":"arte","start":"2026-03-12T18:00:00Z","end":"2026-03-12T18:30:00Z","playedSeconds":1800,"length":3600,"share":0.5,"genre":"nature"},
+      {"id":"00000000-0000-4000-8000-000000000006","showId":"ard:n1","title":"Neujahr","channel":"Das Erste","start":"2025-12-31T23:00:00Z","end":"2025-12-31T23:30:00Z","playedSeconds":1800,"length":5400,"share":0.33,"genre":"comedy"},
+      {"id":"00000000-0000-4000-8000-000000000007","showId":"x1","title":"Silvester","channel":"NDR","start":"2025-12-31T22:59:59Z","end":"2025-12-31T23:29:59Z","playedSeconds":1800,"length":3600,"share":0.5,"videoUrl":"https://example.org/x1.mp4"}
+    ],
+    "statistics": {"secondsThisWeek":10800,"secondsThisMonth":14400,"secondsThisYear":21600,"finishedCount":3,"topSeries":[{"title":"Tatort","seconds":14400}],"topChannels":[{"title":"Das Erste","seconds":12600},{"title":"ARTE","seconds":5400},{"title":"ZDF","seconds":3600},{"title":"NDR","seconds":1800}]},
+    "review": {"seconds":21600,"topSeries":{"title":"Tatort","seconds":14400},"topShows":[{"title":"Tatort","seconds":14400},{"title":"Die Wüste","seconds":5400},{"title":"Neujahr","seconds":1800}],"topChannel":{"title":"Das Erste","seconds":12600},"topGenre":{"title":"crime","seconds":14400},"topMonth":{"number":12,"seconds":14400},"longestEvening":{"start":"2026-12-21T19:00:00Z","seconds":10800},"viewer":"crime"} },
+    { "name": "equal places by name, parts of a second, pages without enough data", "timeZone": "Europe/Berlin", "now": "2026-06-01T10:00:00Z", "year": 2026,
+    "entries": [
+      {"id":"00000000-0000-4000-8000-000000000008","showId":"zdf:b","title":"b","channel":"ZDF","start":"2026-05-01T16:00:00Z","end":"2026-05-01T17:00:00Z","playedSeconds":3600,"length":3600,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000009","showId":"ard:c","title":"c","channel":"3sat","start":"2026-05-02T16:00:00Z","end":"2026-05-02T17:00:00Z","playedSeconds":3600,"length":3600,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000010","showId":"ard:a","title":"A","channel":"3sat","start":"2026-05-03T16:00:00Z","end":"2026-05-03T17:00:00Z","playedSeconds":3600,"length":3600,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000011","showId":"zdf:d","title":"d","channel":"ZDF","start":"2026-05-04T16:00:00Z","end":"2026-05-04T16:59:59Z","playedSeconds":3599.4,"length":3600,"share":1}
+    ],
+    "statistics": {"secondsThisWeek":0,"secondsThisMonth":0,"secondsThisYear":14399,"finishedCount":4,"topSeries":[],"topChannels":[{"title":"3sat","seconds":7200},{"title":"ZDF","seconds":7199}]},
+    "review": {"seconds":14399,"topShows":[{"title":"A","seconds":3600},{"title":"b","seconds":3600},{"title":"c","seconds":3600},{"title":"d","seconds":3599}],"topChannel":{"title":"3sat","seconds":7200},"longestEvening":{"start":"2026-05-01T16:00:00Z","seconds":3600},"viewer":"films"} },
+    { "name": "one second less than three hours is no review", "timeZone": "Europe/Berlin", "now": "2026-06-01T10:00:00Z", "year": 2026,
+    "entries": [
+      {"id":"00000000-0000-4000-8000-000000000012","showId":"ard:a","title":"A","channel":"ARD","start":"2026-05-01T16:00:00Z","end":"2026-05-01T18:59:59Z","playedSeconds":10799,"length":10799,"share":1}
+    ],
+    "statistics": {"secondsThisWeek":0,"secondsThisMonth":0,"secondsThisYear":10799,"finishedCount":1,"topSeries":[],"topChannels":[{"title":"Das Erste","seconds":10799}]},
+    "review": null }
+  ],
+  "viewers": [
+    { "viewer": "night_owl", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000013","showId":"ard:v12","title":"Video 12","channel":"ARD","start":"2026-07-01T20:00:00Z","end":"2026-07-01T21:00:00Z","playedSeconds":3600,"length":1800,"share":1,"genre":"crime"},
+      {"id":"00000000-0000-4000-8000-000000000014","showId":"ard:v13","title":"Video 13","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T12:00:00Z","playedSeconds":7200,"length":1800,"share":1,"genre":"crime"}
+    ] },
+    { "viewer": "crime", "timeZone": "Europe/London", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000015","showId":"ard:v14","title":"Video 14","channel":"ARD","start":"2026-07-01T20:00:00Z","end":"2026-07-01T21:00:00Z","playedSeconds":3600,"length":1800,"share":1,"genre":"crime"},
+      {"id":"00000000-0000-4000-8000-000000000016","showId":"ard:v15","title":"Video 15","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T12:00:00Z","playedSeconds":7200,"length":1800,"share":1,"genre":"true_crime"}
+    ] },
+    { "viewer": "docs", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000017","showId":"ard:v16","title":"Video 16","channel":"ARD","start":"2026-07-01T10:00:00Z","end":"2026-07-01T11:00:00Z","playedSeconds":3600,"length":1800,"share":1,"genre":"nature"},
+      {"id":"00000000-0000-4000-8000-000000000018","showId":"ard:v17","title":"Video 17","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T10:30:00Z","playedSeconds":1800,"length":1800,"share":1,"genre":"history"},
+      {"id":"00000000-0000-4000-8000-000000000019","showId":"ard:v18","title":"Video 18","channel":"ARD","start":"2026-07-03T10:00:00Z","end":"2026-07-03T12:00:00Z","playedSeconds":7200,"length":1800,"share":1}
+    ] },
+    { "viewer": "comedy", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000020","showId":"ard:v19","title":"Video 19","channel":"ARD","start":"2026-07-01T10:00:00Z","end":"2026-07-01T11:30:00Z","playedSeconds":5400,"length":1800,"share":1,"genre":"comedy"},
+      {"id":"00000000-0000-4000-8000-000000000021","showId":"ard:v20","title":"Video 20","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T11:30:00Z","playedSeconds":5400,"length":1800,"share":1,"genre":"news"}
+    ] },
+    { "viewer": "films", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000022","showId":"ard:v21","title":"Video 21","channel":"ARD","start":"2026-07-01T10:00:00Z","end":"2026-07-01T11:30:00Z","playedSeconds":5400,"length":5400,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000023","showId":"ard:v22","title":"Video 22","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T11:30:00Z","playedSeconds":5400,"length":1800,"share":1}
+    ] },
+    { "viewer": "marathon", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000024","showId":"ard:v23","title":"Video 23","channel":"ARD","start":"2026-07-01T10:00:00Z","end":"2026-07-01T11:30:00Z","playedSeconds":5400,"length":5400,"share":1,"seriesTitle":"Dark"},
+      {"id":"00000000-0000-4000-8000-000000000025","showId":"ard:v24","title":"Video 24","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T11:30:00Z","playedSeconds":5400,"length":1800,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000026","showId":"ard:v25","title":"Video 25","channel":"ARD","start":"2026-07-03T10:00:00Z","end":"2026-07-03T10:30:00Z","playedSeconds":1800,"length":1800,"share":1,"seriesTitle":"dark"}
+    ] },
+    { "viewer": "explorer", "timeZone": "Europe/Berlin", "entries": [
+      {"id":"00000000-0000-4000-8000-000000000027","showId":"ard:v26","title":"Video 26","channel":"ARD","start":"2026-07-01T10:00:00Z","end":"2026-07-01T11:00:00Z","playedSeconds":3600,"length":1800,"share":1},
+      {"id":"00000000-0000-4000-8000-000000000028","showId":"ard:v27","title":"Video 27","channel":"ARD","start":"2026-07-02T10:00:00Z","end":"2026-07-02T11:00:00Z","playedSeconds":3600,"length":3600,"share":1,"seriesTitle":"Dark"},
+      {"id":"00000000-0000-4000-8000-000000000029","showId":"ard:v28","title":"Video 28","channel":"ARD","start":"2026-07-03T10:00:00Z","end":"2026-07-03T11:00:00Z","playedSeconds":3600,"length":1800,"share":1,"genre":"comedy"}
+    ] }
+  ]
+}

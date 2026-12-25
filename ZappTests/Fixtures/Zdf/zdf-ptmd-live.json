@@ -1,0 +1,34 @@
+{
+  "attributes": {"geoLocation": {"value": "dach"}},
+  "captions": [],
+  "priorityList": [
+    {
+      "formitaeten": [
+        {
+          "facets": ["https"],
+          "mimeType": "application/x-mpegURL",
+          "qualities": [
+            {
+              "audio": {
+                "tracks": [{"class": "main", "language": "deu", "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"}]
+              },
+              "quality": "auto"
+            },
+            {
+              "audio": {
+                "tracks": [{"class": "main", "language": "deu", "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8"}]
+              },
+              "quality": "veryhigh"
+            },
+            {
+              "audio": {
+                "tracks": [{"class": "main", "language": "deu", "uri": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/med/master.m3u8"}]
+              },
+              "quality": "med"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

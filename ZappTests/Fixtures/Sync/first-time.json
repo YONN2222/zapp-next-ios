@@ -1,0 +1,170 @@
+{
+  "links": [
+    {
+      "name": "same name joins without looking at capitals and spaces, everything else gets a new id",
+      "profiles": [
+        { "id": "first", "name": " lea", "isKids": false, "isEmpty": false },
+        { "id": "second", "name": "Mini", "isKids": true, "isEmpty": false },
+        { "id": "third", "name": "Tom", "isKids": false, "isEmpty": false }
+      ],
+      "links": {},
+      "onlyHere": [],
+      "file": {
+        "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea ", "picture": "king", "isKids": false } } } },
+        "F2": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Mini", "picture": "elf", "isKids": false } } } }
+      },
+      "expected": { "first": "F1", "second": "new1", "third": "new2" }
+    },
+    {
+      "name": "a known profile keeps its id after it was renamed, and nobody else gets it",
+      "profiles": [
+        { "id": "first", "name": "Papa", "isKids": false, "isEmpty": false },
+        { "id": "second", "name": "Lea", "isKids": false, "isEmpty": false }
+      ],
+      "links": { "first": "F1", "gone": "F9" },
+      "onlyHere": [],
+      "file": {
+        "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } }
+      },
+      "expected": { "first": "F1", "second": "new1" }
+    },
+    {
+      "name": "two with the same name in the file, the smaller id is taken first",
+      "profiles": [
+        { "id": "first", "name": "Lea", "isKids": false, "isEmpty": false },
+        { "id": "second", "name": "Lea", "isKids": false, "isEmpty": false }
+      ],
+      "links": {},
+      "onlyHere": [],
+      "file": {
+        "F2": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } },
+        "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "elf", "isKids": false } } } }
+      },
+      "expected": { "first": "F1", "second": "F2" }
+    },
+    {
+      "name": "only on this device: never a new id, but the same name in the file is still recognised",
+      "profiles": [
+        { "id": "first", "name": "Lea", "isKids": false, "isEmpty": false },
+        { "id": "second", "name": "Tom", "isKids": false, "isEmpty": false }
+      ],
+      "links": {},
+      "onlyHere": ["first", "second"],
+      "file": {
+        "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } }
+      },
+      "expected": { "first": "F1" }
+    },
+    {
+      "name": "a deleted profile is never joined",
+      "profiles": [ { "id": "first", "name": "Lea", "isKids": false, "isEmpty": false } ],
+      "links": {},
+      "onlyHere": [],
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a" } } } },
+      "expected": { "first": "new1" }
+    },
+    {
+      "name": "the default names of both languages are the same name, also with a picture somebody has chosen",
+      "profiles": [
+        { "id": "first", "name": "Mein Profil", "isKids": false, "isEmpty": false },
+        { "id": "second", "name": "My profile", "isKids": true, "isEmpty": false }
+      ],
+      "links": {},
+      "onlyHere": [],
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "My profile ", "picture": "king", "isKids": false } } } } },
+      "expected": { "first": "F1", "second": "new1" }
+    },
+    {
+      "name": "an empty profile is not written, but joined with one of the same name",
+      "profiles": [
+        { "id": "first", "name": "Mein Profil", "isKids": false, "isEmpty": true },
+        { "id": "second", "name": "Lea", "isKids": false, "isEmpty": true },
+        { "id": "third", "name": "Gast", "isKids": false, "isEmpty": true }
+      ],
+      "links": {},
+      "onlyHere": [],
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } } },
+      "expected": { "second": "F1" }
+    },
+    {
+      "name": "a known profile that has become empty stays known",
+      "profiles": [ { "id": "first", "name": "Lea", "isKids": false, "isEmpty": true } ],
+      "links": { "first": "F1" },
+      "onlyHere": [],
+      "file": {},
+      "expected": { "first": "F1" }
+    },
+    {"name":"the same letters in another spelling are the same name","profiles":[{"id":"first","name":"J\u00fcrgen","isKids":false,"isEmpty":false}],"links":{},"onlyHere":[],"file":{"F1":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Ju\u0308rgen","picture":"king","isKids":false}}}}},"expected":{"first":"F1"}},
+    {"name":"an id the file does not know: the same name is joined, otherwise the id stays","profiles":[{"id":"first","name":"Lea","isKids":false,"isEmpty":false},{"id":"second","name":"Tom","isKids":false,"isEmpty":true}],"links":{"first":"F8","second":"F9"},"onlyHere":[],"file":{"F1":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Lea","picture":"king","isKids":false}}}}},"expected":{"first":"F1","second":"F9"}},
+    {"name":"a profile that does not say whether it is for children is never joined","profiles":[{"id":"first","name":"Lea","isKids":false,"isEmpty":false}],"links":{},"onlyHere":[],"file":{"F1":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Lea","picture":"king","isKids":"true"}}}}},"expected":{"first":"new1"}},
+    {"name":"a profile this device has just deleted is never joined, a new one with its name gets a new id","profiles":[{"id":"first","name":"Lea","isKids":false,"isEmpty":false},{"id":"second","name":"Tom","isKids":false,"isEmpty":true}],"links":{},"onlyHere":[],"deletedHere":["F1","F2"],"file":{"F1":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Lea","picture":"king","isKids":false}}}},"F2":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Tom","picture":"king","isKids":false}}}}},"expected":{"first":"new1"}},
+    {"name":"another one with the same name that was not deleted is still joined","profiles":[{"id":"first","name":"Lea","isKids":false,"isEmpty":false}],"links":{},"onlyHere":[],"deletedHere":["F1"],"file":{"F1":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"Lea","picture":"king","isKids":false}}}},"F2":{"profile":{"profile":{"changedAt":1,"changedBy":"a","value":{"name":"lea","picture":"king","isKids":false}}}}},"expected":{"first":"F2"}}
+  ],
+  "unused": [
+    {"name":"never used","profile":{"id":"a","name":"My profile","isKids":false,"isEmpty":true,"hasLocalData":false},"expected":true},
+    {"name":"a download, a reminder, a search or a changed setting","profile":{"id":"a","name":"My profile","isKids":false,"isEmpty":true,"hasLocalData":true},"expected":false},
+    {"name":"a saved title","profile":{"id":"a","name":"My profile","isKids":false,"isEmpty":false,"hasLocalData":false},"expected":false},
+    {"name":"a name of its own","profile":{"id":"a","name":"Lea","isKids":false,"isEmpty":true,"hasLocalData":false},"expected":false},
+    {"name":"for a child","profile":{"id":"a","name":"Mein Profil","isKids":true,"isEmpty":true,"hasLocalData":false},"expected":false}
+  ],
+  "choices": [
+    {
+      "name": "the profile of a new device becomes one of the cloud, but not one of a child. Changed settings do not matter, they stay",
+      "openProfile": { "id": "first", "name": "My profile", "isKids": false, "isEmpty": true, "hasLocalData": true },
+      "links": { "second": "F4" },
+      "file": { "F3": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Tom", "picture": "king", "isKids": false } } } }, "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } }, "F2": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Mini", "picture": "king", "isKids": true } } } }, "F4": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Oma", "picture": "king", "isKids": false } } } }, "F5": { "profile": { "profile": { "changedAt": 1, "changedBy": "a" } } } },
+      "expected": ["F1", "F3"]
+    },
+    {
+      "name": "no choice once something is in it",
+      "openProfile": { "id": "first", "name": "Mein Profil", "isKids": false, "isEmpty": false },
+      "links": {},
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } } },
+      "expected": []
+    },
+    {
+      "name": "no choice for a profile somebody has named, it stays although it is empty",
+      "openProfile": { "id": "first", "name": "Papa", "isKids": false, "isEmpty": true },
+      "links": {},
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } } },
+      "expected": []
+    },
+    {
+      "name": "no choice if it was joined, and none without a file",
+      "openProfile": { "id": "first", "name": "Mein Profil", "isKids": false, "isEmpty": true },
+      "links": { "first": "F1" },
+      "file": { "F1": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "My profile", "picture": "king", "isKids": false } } } }, "F2": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } } },
+      "expected": []
+    }
+  ],
+  "empty": [
+    { "name": "only name and picture", "profile": { "profile": { "profile": { "changedAt": 1, "changedBy": "a", "value": { "name": "Lea", "picture": "king", "isKids": false } } } }, "expected": true },
+    { "name": "only deletions", "profile": { "saved": { "ard:1": { "changedAt": 1, "changedBy": "a" } } }, "expected": true },
+    { "name": "one own row", "profile": { "ownRows": { "A": { "changedAt": 1, "changedBy": "a", "value": {} } } }, "expected": false }
+  ],
+  "keepEverything": [
+    {
+      "name": "what the device has survives an older and a newer deletion, a newer change still wins, and its own old deletions do not count",
+      "device": { "saved": {
+        "ard:1": { "changedAt": 100, "changedBy": "b", "value": { "n": 1 } },
+        "ard:2": { "changedAt": 100, "changedBy": "b", "value": { "n": 2 } },
+        "ard:3": { "changedAt": 100, "changedBy": "b", "value": { "n": 3 } },
+        "ard:4": { "changedAt": 100, "changedBy": "b", "value": { "n": 4 } },
+        "ard:5": { "changedAt": 900, "changedBy": "b" }
+      } },
+      "file": { "saved": {
+        "ard:1": { "changedAt": 900, "changedBy": "a" },
+        "ard:2": { "changedAt": 100, "changedBy": "c" },
+        "ard:3": { "changedAt": 50, "changedBy": "a" },
+        "ard:4": { "changedAt": 900, "changedBy": "a", "value": { "n": 40 } },
+        "ard:5": { "changedAt": 10, "changedBy": "a", "value": { "n": 5 } }
+      } },
+      "expected": { "saved": {
+        "ard:1": { "changedAt": 901, "changedBy": "b", "value": { "n": 1 } },
+        "ard:2": { "changedAt": 101, "changedBy": "b", "value": { "n": 2 } },
+        "ard:3": { "changedAt": 100, "changedBy": "b", "value": { "n": 3 } },
+        "ard:4": { "changedAt": 100, "changedBy": "b", "value": { "n": 4 } }
+      } }
+    }
+  ]
+}

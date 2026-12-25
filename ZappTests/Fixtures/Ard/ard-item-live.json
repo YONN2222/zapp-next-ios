@@ -1,0 +1,41 @@
+{
+  "widgets": [
+    {
+      "mediaCollection": {
+        "embedded": {
+          "meta": {},
+          "streams": [
+            {
+              "media": [
+                {
+                  "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+                  "mimeType": "application/vnd.apple.mpegurl",
+                  "audios": [{"kind": "standard", "languageCode": "deu"}],
+                  "maxHResolutionPx": 1920
+                }
+              ],
+              "kind": "main"
+            }
+          ],
+          "isGeoBlocked": true,
+          "subtitles": []
+        }
+      },
+      "broadcastedOn": "2021-10-20T07:12:18.06Z",
+      "geoblocked": false,
+      "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ",
+      "maturityContentRating": "NONE",
+      "publicationService": {"name": "Das Erste"},
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/daserste/editorials/player_livestream_widget_daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?pageNumber=0&pageSize=100&embedded=true",
+          "id": "player_livestream_widget_daserste"
+        }
+      },
+      "synopsis": "Das Erste im Livestream - die aktuelle Sendung jetzt live",
+      "title": "Das Erste",
+      "type": "player_live"
+    }
+  ],
+  "fskRating": "NONE"
+}

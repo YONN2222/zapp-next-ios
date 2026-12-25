@@ -1,0 +1,30 @@
+{
+  "data": {
+    "videoByCanonical": {
+      "canonical": "bangkok-112",
+      "title": "Bangkok",
+      "editorialDate": "2026-11-22T19:15:00.000000+00:00",
+      "contentType": "EPISODE",
+      "currentMediaType": "EPISODE",
+      "teaser": {
+        "title": "Bangkok",
+        "description": "Wenn das Traumschiff Kurs auf Bangkok nimmt, beginnt eine Reise voller überraschender Begegnungen, großer Lebensfragen und, für manche, der Chance, ihrem Leben eine neue Richtung zu geben.",
+        "imageWithoutLogo": {
+          "layouts": {
+            "dim384X216": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~384x216?cb=1789381367912",
+            "dim768X432": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~768x432?cb=1789381367912",
+            "dim1280X720": "https://www.zdf.de/assets/hero-traumschiff-bangkok-100~1280x720?cb=1789381367912"
+          }
+        }
+      },
+      "episodeInfo": {"episodeNumber": 1},
+      "smartCollection": {"title": "Das Traumschiff"},
+      "contentOwner": {"title": "ZDF"},
+      "availability": {"fskBlocked": false, "vod": {"visibleTo": "2027-09-11T21:59:00.000000+00:00", "fsk": "none"}},
+      "currentMedia": {
+        "nodes": [{"ptmdTemplate": "/tmd/2/{playerId}/vod/ptmd/mediathek/260911_1000_sendung_trs/9", "vodMediaType": "DEFAULT", "duration": 5302}]
+      },
+      "sharingUrl": "https://www.zdf.de/video/serien/das-traumschiff-104/bangkok-112"
+    }
+  }
+}

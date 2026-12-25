@@ -1,0 +1,7 @@
+{"data":[
+ {"id":"small","title":"Auf und davon","transmission":"TV","numberOfEpisodes":20,"topicList":["516421f0-ec89-43ba-823b-1b5ceec262f3"]},
+ {"id":"dok","title":"DOK","lead":"Dokumentarfilme und Reportagen.","imageUrl":"https://download-media.srf.ch/world/image/dok-16x9.jpg","posterImageUrl":"https://download-media.srf.ch/world/image/dok-2x3.jpg","posterImageIsFallbackUrl":false,"transmission":"TV","numberOfEpisodes":1161,"topicList":["516421f0-ec89-43ba-823b-1b5ceec262f3"]},
+ {"id":"sign","title":"DOK in Gebärdensprache","transmission":"TV","numberOfEpisodes":900,"topicList":["516421f0-ec89-43ba-823b-1b5ceec262f3"]},
+ {"id":"blind","title":"BLIND","transmission":"TV","numberOfEpisodes":8,"topicList":["fa793c13-bebc-41b9-9710-bf8a34192c15"]},
+ {"id":"none","title":"#SayHi – Eure Videos","transmission":"TV","numberOfEpisodes":1690}
+]}

@@ -1,0 +1,5 @@
+{"show":{"id":"dok","title":"DOK","lead":"Dokumentarfilme und Reportagen."},
+ "episodeList":[
+  {"mediaList":[{"id":"dolly","type":"EPISODE","title":"Dollys Erbe","date":"2026-12-27T22:30:00+01:00","duration":3123880,"validTo":"2027-03-27T23:59:59+01:00","blockReason":"GEOBLOCK"}]},
+  {"mediaList":[{"id":"stickerei","type":"EPISODE","title":"Stickerei im Appenzellerland","date":"2026-12-20T22:30:00+01:00","duration":3069120}]}
+ ]}

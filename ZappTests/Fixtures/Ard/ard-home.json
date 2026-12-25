@@ -1,0 +1,240 @@
+{
+  "widgets": [
+    {
+      "teasers": [
+        {
+          "broadcastedOn": "2021-10-20T07:12:18.06Z",
+          "coreAssetType": "PERMANENT_LIVESTREAM",
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:45106dc4cef4d67b?ch=971b4c3018ead297&w={width}"}
+          },
+          "mediumTitle": "O du fröhliche · Deutschland singt | Mit Esther Sedlaczek",
+          "publicationService": {"name": "Das Erste"},
+          "type": "live",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-12-18T04:30:00Z",
+          "broadcastedOn": "2026-12-22T19:15:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2673,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:42d8b44cdb6ad603?ch=c9fa85f54339e4d4&w={width}"}
+          },
+          "mediumTitle": "Charité | Die 5. Staffel der Historienserie führt ins Berlin von 1831",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Charité"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzUyNDllOTA3LWJlYTItNDNiZi1iNTM1LTgxYjFjZTJkZjQ5Ml9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzUyNDllOTA3LWJlYTItNDNiZi1iNTM1LTgxYjFjZTJkZjQ5Ml9nYW56ZVNlbmR1bmc"
+            }
+          }
+        }
+      ],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 13},
+      "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5299873058662924535",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-5299873058662924535?pageNumber=0&pageSize=100&embedded=true",
+          "id": "1FdQ5oz2JK6o2qmyqMsqiI:-5299873058662924535"
+        }
+      },
+      "title": "Die besten Videos aus der ARD Mediathek",
+      "type": "stage"
+    },
+    {
+      "teasers": [
+        {
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3c3272a07b3f2327?ch=cb1450012cc25128&w={width}"}
+          },
+          "mediumTitle": "Alle Rubriken",
+          "type": "compilation",
+          "links": {
+            "target": {"href": "https://api.ardmediathek.de/page-gateway/pages/ard/compilation/alle-rubriken?embedded=true", "id": "alle-rubriken"}
+          }
+        },
+        {
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:676234aaab63d021?ch=07ba339e5420f05c&w={width}"}
+          },
+          "mediumTitle": "Filme",
+          "type": "editorialPage",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/filme?embedded=true",
+              "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8924155217250593118"
+            }
+          }
+        }
+      ],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 11},
+      "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7294599990048467640",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7294599990048467640?pageNumber=0&pageSize=100&embedded=true",
+          "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7294599990048467640"
+        }
+      },
+      "title": "Menü",
+      "type": "navigation"
+    },
+    {
+      "teasers": [
+        {
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:89d789fdb0f5d300?ch=52d19f096de50d81&w={width}"}
+          },
+          "mediumTitle": "Kinder unbesorgt schauen lassen?",
+          "type": "banner",
+          "links": {
+            "target": {
+              "href": "https://accounts.ard.de/?clientId=mt&redirect_uri=https%3A%2F%2Fwww.ardmediathek.de%2F",
+              "id": "1FdQ5oz2JK6o2qmyqMsqiI:-8989335949833638967"
+            }
+          }
+        }
+      ],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 1},
+      "id": "1FdQ5oz2JK6o2qmyqMsqiI:8330261763856387771",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A8330261763856387771?pageNumber=0&pageSize=100&embedded=true",
+          "id": "1FdQ5oz2JK6o2qmyqMsqiI:8330261763856387771"
+        }
+      },
+      "title": "Kinder unbesorgt schauen lassen?",
+      "type": "banner"
+    },
+    {
+      "teasers": [
+        {
+          "coreAssetType": "SEASON_SERIES",
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cfe48f9438be4042?ch=9c973d2b6f0f9864&w={width}"}
+          },
+          "mediumTitle": "Ein Ort, der sich Zuhause nennt | Zweiteiliges Historien-Drama",
+          "publicationService": {"name": "ARD"},
+          "type": "show",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Vpbi1vcnQtZGVyLXNpY2gtenVoYXVzZS1uZW5udA?embedded=true",
+              "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2Vpbi1vcnQtZGVyLXNpY2gtenVoYXVzZS1uZW5udA"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-12-20T22:59:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 5350,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:0014d429cb2afab3?w={width}&ch=542d385c66847736"},
+            "aspect3x4": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:8622cf3e7f9d0052?ch=810dec5a1172a158&w={width}"}
+          },
+          "mediumTitle": "Immer wieder Weihnachten | Romantische Weihnachtskomödie",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Immer wieder Weihnachten"},
+          "type": "poster",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY0YzU2NzkzLWExNjUtNGNlOS05YWY0LWUxMjU1YzJhNGRiNV9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY0YzU2NzkzLWExNjUtNGNlOS05YWY0LWUxMjU1YzJhNGRiNV9nYW56ZVNlbmR1bmc"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-12-18T04:30:00Z",
+          "broadcastedOn": "2026-12-22T19:15:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2673,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:42d8b44cdb6ad603?ch=c9fa85f54339e4d4&w={width}"}
+          },
+          "mediumTitle": "Charité | Die 5. Staffel der Historienserie führt ins Berlin von 1831",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Charité"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzUyNDllOTA3LWJlYTItNDNiZi1iNTM1LTgxYjFjZTJkZjQ5Ml9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzUyNDllOTA3LWJlYTItNDNiZi1iNTM1LTgxYjFjZTJkZjQ5Ml9nYW56ZVNlbmR1bmc"
+            }
+          }
+        },
+        {
+          "broadcastedOn": "2021-10-20T07:12:18.06Z",
+          "coreAssetType": "PERMANENT_LIVESTREAM",
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:45106dc4cef4d67b?ch=971b4c3018ead297&w={width}"}
+          },
+          "mediumTitle": "O du fröhliche · Deutschland singt | Mit Esther Sedlaczek",
+          "publicationService": {"name": "Das Erste"},
+          "type": "live",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/daserste/item/Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2xpdmUvY2xpcC9hYmNhMDdhMy0zNDc2LTQ4NTEtYjE2Mi1mZGU4ZjY0NmQ0YzQ"
+            }
+          }
+        },
+        {
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ec61218e1c801411?ch=0ba05e674db9df7e&w={width}"}
+          },
+          "mediumTitle": "Tatort · Murot und das Gespenst | Team Wiesbaden ermittelt",
+          "type": "editorialPage",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/editorial/tatort?embedded=true",
+              "id": "1FdQ5oz2JK6o2qmyqMsqiI:3465599436289661600"
+            }
+          }
+        },
+        {
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ff3ff72095653fb1?ch=84c6dfdffd1df7d3&w={width}"}
+          },
+          "mediumTitle": "Handverlesene Tipps der Redaktion",
+          "type": "external",
+          "links": {"target": {"href": "https://ard-nl.sr.de/newsletter-anmelden.php", "id": "1FdQ5oz2JK6o2qmyqMsqiI:-442149299020228981"}},
+          "longTitle": "Handverlesene Tipps der Redaktion | Unsere Highlights der Woche"
+        }
+      ],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 6},
+      "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7666595063303533716",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/1FdQ5oz2JK6o2qmyqMsqiI%3A-7666595063303533716?pageNumber=0&pageSize=100&embedded=true",
+          "id": "1FdQ5oz2JK6o2qmyqMsqiI:-7666595063303533716"
+        }
+      },
+      "title": "Charité 1831",
+      "type": "gridlist"
+    },
+    {
+      "teasers": [],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 0},
+      "id": "1FdQ5oz2JK6o2qmyqMsqiI:-947156297680186331",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/region/1FdQ5oz2JK6o2qmyqMsqiI%3A-947156297680186331/{regionId}?pageNumber=0&pageSize=100&embedded=true",
+          "id": "1FdQ5oz2JK6o2qmyqMsqiI:-947156297680186331"
+        }
+      },
+      "title": "Unsere Region",
+      "type": "region_gridlist"
+    }
+  ]
+}

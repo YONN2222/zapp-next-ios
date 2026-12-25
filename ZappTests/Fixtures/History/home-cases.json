@@ -1,0 +1,2088 @@
+{
+ "rows": [
+  {
+   "key": "new",
+   "items": [
+    {
+     "id": "80269062",
+     "source": "dw",
+     "kind": "video",
+     "title": "Drei Pakistanerinnen auf Gletscherexpedition in Europa",
+     "seconds": 1564
+    },
+    {
+     "id": "036710-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Shakespeare in Love",
+     "showTitle": "Ein Dichter, eine Muse, ein Versteckspiel",
+     "seconds": 6996
+    },
+    {
+     "id": "d78a9b3e-fc25-4bb6-97f7-3f7fdadec343",
+     "source": "srf",
+     "kind": "video",
+     "title": "Moderne Esoterik – Alles in deiner Hand? (Teil 2)",
+     "showTitle": "Reporter",
+     "seconds": 2091
+    },
+    {
+     "id": "80270772",
+     "source": "dw",
+     "kind": "video",
+     "title": "Angst vor russischem Angriff: Polen baut neue Schutzräume",
+     "seconds": 125
+    },
+    {
+     "id": "128708-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Weihnachten der Tiere",
+     "showTitle": "Auf ins Winterabenteuer",
+     "seconds": 4139
+    },
+    {
+     "id": "ef477c23-439d-40da-b25a-88e0f3d8f0f1",
+     "source": "srf",
+     "kind": "video",
+     "title": "Moderne Esoterik – Sehnsucht nach mehr (Teil 1)",
+     "showTitle": "Reporter",
+     "seconds": 2098
+    },
+    {
+     "id": "80264713",
+     "source": "dw",
+     "kind": "video",
+     "title": "Auf dem Weihnachtsmarkt in Rothenburg ob der Tauber",
+     "seconds": 1564
+    },
+    {
+     "id": "133871-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Christmas in Helsinki",
+     "showTitle": "Finnish National Opera",
+     "seconds": 4403
+    },
+    {
+     "id": "d9fc16e4-ae64-4405-9fd3-38f67dc289d9",
+     "source": "srf",
+     "kind": "video",
+     "title": "Rentner K. gegen den Staat – Was war Wahn und was Schuld?",
+     "showTitle": "True Crime Schweiz",
+     "seconds": 1839
+    },
+    {
+     "id": "80264748",
+     "source": "dw",
+     "kind": "video",
+     "title": "Der Künstler, der Harry-Potter-Bücher auseinandernimmt",
+     "seconds": 298
+    },
+    {
+     "id": "112249-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Eastwood Symphonic",
+     "showTitle": "Clint und Kyle Eastwood über ihre Liebe zur Musik",
+     "seconds": 5417
+    },
+    {
+     "id": "c4efc9f8-cb6d-4dce-9a98-b79094e24abc",
+     "source": "srf",
+     "kind": "video",
+     "title": "Rentner K. gegen den Staat – Täter auf der Flucht, Biel in Angst",
+     "showTitle": "True Crime Schweiz",
+     "seconds": 2064
+    },
+    {
+     "id": "80266092",
+     "source": "dw",
+     "kind": "video",
+     "title": "Nepal nach der Flut: Das Wasser geht, die Not bleibt",
+     "seconds": 753
+    },
+    {
+     "id": "127467-019-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Leben wir in einer Simulation?",
+     "showTitle": "Über die Grenzen unseres Bewußtseins",
+     "seconds": 1776
+    },
+    {
+     "id": "f80bab3c-d302-41ee-8cd9-4326e946daa9",
+     "source": "srf",
+     "kind": "video",
+     "title": "Rentner K. gegen den Staat – Verfolgungswahn endet in Schüssen",
+     "showTitle": "True Crime Schweiz",
+     "seconds": 1525
+    },
+    {
+     "id": "80264746",
+     "source": "dw",
+     "kind": "video",
+     "title": "Sind Märchen zu grausam?",
+     "seconds": 265
+    },
+    {
+     "id": "127610-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "George Michael",
+     "showTitle": "Porträt des Weltstars",
+     "seconds": 5629
+    },
+    {
+     "id": "7c64dc9d-59c7-4a45-96b5-786ffaef7a79",
+     "source": "srf",
+     "kind": "video",
+     "title": "Emil auf der Post",
+     "showTitle": "Film",
+     "seconds": 2673
+    },
+    {
+     "id": "80261939",
+     "source": "dw",
+     "kind": "video",
+     "title": "Neue Regierung in Israel - Hoffnung und Zweifel in Gaza",
+     "seconds": 169
+    },
+    {
+     "id": "133778-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Giuseppe Verdi: Aida",
+     "showTitle": "Arena di Verona",
+     "seconds": 9198
+    },
+    {
+     "id": "90feed37-3607-4275-92ab-c66ffaaa8523",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 4)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2699
+    },
+    {
+     "id": "80264727",
+     "source": "dw",
+     "kind": "video",
+     "title": "Besonders stimmungsvoll: Weihnachtsmarkt in Rothenburg ob der Tauber",
+     "seconds": 317
+    },
+    {
+     "id": "127455-004-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "War Verzicht immer selbstlos?",
+     "showTitle": "Von Bettelmönchen bis zum Handy-Detox",
+     "seconds": 1387
+    },
+    {
+     "id": "389a2a97-de0a-4436-afe9-cf1224b20787",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 3)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2752
+    },
+    {
+     "id": "80264968",
+     "source": "dw",
+     "kind": "video",
+     "title": "Superfood Avocado? Wie Keralas Bauern vom Boom profitieren",
+     "seconds": 379
+    },
+    {
+     "id": "115009-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Mythos Marrakesch",
+     "showTitle": "Magisch, mystisch, mondän",
+     "seconds": 2590
+    },
+    {
+     "id": "7cfc8b44-f87b-488f-8692-5875c76bbcc8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 2)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2804
+    },
+    {
+     "id": "80239726",
+     "source": "dw",
+     "kind": "video",
+     "title": "Blackout: Halchter ist vorbereitet",
+     "seconds": 364
+    },
+    {
+     "id": "RC-023407",
+     "source": "arte",
+     "kind": "series",
+     "title": "Gold",
+     "showTitle": "Geschichten von Glanz und Elend"
+    },
+    {
+     "id": "dc218f57-a7fb-4bb9-aae2-fa8806e71fc8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 1)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2676
+    },
+    {
+     "id": "80239716",
+     "source": "dw",
+     "kind": "video",
+     "title": "Griechenland - Die verlorene Generation kehrt zurück",
+     "seconds": 368
+    },
+    {
+     "id": "ab038d15-a3c9-4f22-8768-ab9f9fde99f8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Forensikerin – Was geht in den Köpfen von Tätern vor?",
+     "showTitle": "True Crime Schweiz – Der Podcast",
+     "seconds": 2507
+    },
+    {
+     "id": "80239738",
+     "source": "dw",
+     "kind": "video",
+     "title": "Das Dorf mit dem Casino-Jackpot",
+     "seconds": 299
+    },
+    {
+     "id": "75739f19-315e-4aa0-88d9-1872329ccfc5",
+     "source": "srf",
+     "kind": "video",
+     "title": "Joan Baez – Mit lauter Stimme",
+     "showTitle": "Film",
+     "seconds": 6508
+    },
+    {
+     "id": "80240368",
+     "source": "dw",
+     "kind": "video",
+     "title": "G20-Gipfel: Was bleibt vom Treffen in Miami?",
+     "seconds": 144
+    },
+    {
+     "id": "87409e89-3759-4f93-8a03-56ff2ce4e24d",
+     "source": "srf",
+     "kind": "video",
+     "title": "Dollys Erbe – Klonen als Chance und Risiko",
+     "showTitle": "DOK",
+     "seconds": 3123
+    },
+    {
+     "id": "80221306",
+     "source": "dw",
+     "kind": "video",
+     "title": "Indien oder China: Wer beherrscht die Zukunft?",
+     "seconds": 940
+    },
+    {
+     "id": "5861cb22-db01-4224-8c88-7010888cff48",
+     "source": "srf",
+     "kind": "video",
+     "title": "Mit Barbara Steinemann (Folge 4)",
+     "showTitle": "Pattis Fight Club",
+     "seconds": 1416
+    },
+    {
+     "id": "80243385",
+     "source": "dw",
+     "kind": "video",
+     "title": "Nach dem US-Abzug – Der Irak zwischen Milizen und IS-Gefahr",
+     "seconds": 1267
+    },
+    {
+     "id": "c81d8968-2de7-4816-bfff-00457788168f",
+     "source": "srf",
+     "kind": "video",
+     "title": "Reise ins Licht",
+     "showTitle": "Sternstunde Religion",
+     "seconds": 3555
+    },
+    {
+     "id": "80181486",
+     "source": "dw",
+     "kind": "video",
+     "title": "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert",
+     "seconds": 168
+    },
+    {
+     "id": "229f028c-72c1-47fd-8f14-0037f2eff441",
+     "source": "srf",
+     "kind": "video",
+     "title": "Pulpo Girl (Staffel 1, Folge 19)",
+     "showTitle": "Maloney",
+     "seconds": 1556
+    },
+    {
+     "id": "80215361",
+     "source": "dw",
+     "kind": "video",
+     "title": "Indonesien: Der gefährliche Alltag der Kinderjockeys",
+     "seconds": 416
+    },
+    {
+     "id": "f26a209d-42a0-462f-a488-03dbd048e73b",
+     "source": "srf",
+     "kind": "video",
+     "title": "Samariter (Staffel 1, Folge 18)",
+     "showTitle": "Maloney",
+     "seconds": 1969
+    },
+    {
+     "id": "80232450",
+     "source": "dw",
+     "kind": "video",
+     "title": "Serbien: Barič nach der Explosion",
+     "seconds": 197
+    },
+    {
+     "id": "f3a1f64d-777c-47b2-b7fb-3d6b34462c7a",
+     "source": "srf",
+     "kind": "video",
+     "title": "Das Paradox Ginger Rogers",
+     "showTitle": "Sternstunde Kunst",
+     "seconds": 3205
+    },
+    {
+     "id": "80215349",
+     "source": "dw",
+     "kind": "video",
+     "title": "Ein Experiment zeigt, warum Dreck für Kinder gesund ist",
+     "seconds": 685
+    },
+    {
+     "id": "0b521159-2928-4333-9153-0f4a8dbad0ab",
+     "source": "srf",
+     "kind": "video",
+     "title": "Mola – Eine tibetische Geschichte von Liebe und Verlust",
+     "showTitle": "Sternstunde Religion",
+     "seconds": 3173
+    },
+    {
+     "id": "80172722",
+     "source": "dw",
+     "kind": "video",
+     "title": "Wirtschaftskrise bremst Frankreichs Unternehmer",
+     "seconds": 265
+    },
+    {
+     "id": "c46c4842-ec03-498c-8170-1cc44ea04928",
+     "source": "srf",
+     "kind": "video",
+     "title": "Heiliger Bimbam (Staffel 1, Folge 4)",
+     "showTitle": "Advent, Advent",
+     "seconds": 1555
+    },
+    {
+     "id": "80204677",
+     "source": "dw",
+     "kind": "video",
+     "title": "Hoch hinaus: Reisetipp für die polnische Tatra",
+     "seconds": 301
+    },
+    {
+     "id": "80202841",
+     "source": "dw",
+     "kind": "video",
+     "title": "Meerengen können globalen Handel belasten",
+     "seconds": 148
+    },
+    {
+     "id": "80219887",
+     "source": "dw",
+     "kind": "video",
+     "title": "F-35-Kampfjets: Wie abhängig wird die Bundeswehr von den USA?",
+     "seconds": 196
+    },
+    {
+     "id": "80204654",
+     "source": "dw",
+     "kind": "video",
+     "title": "Jung und europäisch – Aufwachsen in Gibraltar",
+     "seconds": 293
+    }
+   ]
+  },
+  {
+   "key": "top_series",
+   "items": [
+    {
+     "id": "Y3JpZDovL3dkci5kZS9XZXN0ZW5kIEdpcmw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Westend Girl",
+     "showTitle": "Drogen-Thriller-Serie"
+    },
+    {
+     "id": "RC-028049",
+     "source": "arte",
+     "kind": "series",
+     "title": "Westend Girl",
+     "showTitle": "Von der heilen Welt ins Drogenmilieu"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3JpdHVz",
+     "source": "ard",
+     "kind": "series",
+     "title": "Ritus",
+     "showTitle": "Sechsteilige Mystery-Thriller-Serie"
+    },
+    {
+     "id": "RC-028328",
+     "source": "arte",
+     "kind": "series",
+     "title": "Der Weihnachtscrush",
+     "showTitle": "Der etwas andere Adventskalender"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3NtaWxsYXMtZ2VzcHVlci1mdWVyLXNjaG5lZQ",
+     "source": "ard",
+     "kind": "series",
+     "title": "Smillas Gespür für Schnee",
+     "showTitle": "Futuristische Thriller-Serie"
+    },
+    {
+     "id": "RC-027708",
+     "source": "arte",
+     "kind": "series",
+     "title": "Happy Valley",
+     "showTitle": "Britische Krimiserie"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9vbmUvZGVyZG9rdG9ydW5kZGFzbGllYmV2aWVoc2Vhc29uc2VyaWVz",
+     "source": "ard",
+     "kind": "series",
+     "title": "Der Doktor und das liebe Vieh",
+     "showTitle": "Staffel 7 der historischen Dramedy-Serie"
+    },
+    {
+     "id": "RC-027969",
+     "source": "arte",
+     "kind": "series",
+     "title": "Catherine The Great",
+     "showTitle": "Macht, Intrigen, Liebe und Verrat"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JyZWl0c2NoZWlkcGxhdHo",
+     "source": "ard",
+     "kind": "series",
+     "title": "Breitscheidplatz 19/12",
+     "showTitle": "Serie über den Anschlag auf den Weihnachtsmarkt"
+    },
+    {
+     "id": "RC-027815",
+     "source": "arte",
+     "kind": "series",
+     "title": "Perfect Life",
+     "showTitle": "Spanische Dramedy"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1mcmllc2VuanVua2llcw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Die Friesenjunkies",
+     "showTitle": "Impro-Dramedy-Serie"
+    },
+    {
+     "id": "RC-027517",
+     "source": "arte",
+     "kind": "series",
+     "title": "Im Visier",
+     "showTitle": "Alles für die Familie"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2NoYXJpdGU",
+     "source": "ard",
+     "kind": "series",
+     "title": "Charité 1831",
+     "showTitle": "Staffel fünf der hochkarätigen Drama-Serie"
+    },
+    {
+     "id": "RC-027959",
+     "source": "arte",
+     "kind": "series",
+     "title": "Catastrophe",
+     "showTitle": "Eltern wider Willen?"
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTQ1",
+     "source": "ard",
+     "kind": "series",
+     "title": "Jossi",
+     "showTitle": "Culture-Clash-Comedy-Serie"
+    },
+    {
+     "id": "RC-028300",
+     "source": "arte",
+     "kind": "series",
+     "title": "Blood",
+     "showTitle": "Jede Familie hat ihre Geheimnisse ..."
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS93YWVsZGVybg",
+     "source": "ard",
+     "kind": "series",
+     "title": "Wäldern",
+     "showTitle": "Mystery-Thriller-Serie"
+    },
+    {
+     "id": "RC-028043",
+     "source": "arte",
+     "kind": "series",
+     "title": "Anatomie eines Augenblicks",
+     "showTitle": "Polit-Miniserie"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL29kZXJicnVjaA",
+     "source": "ard",
+     "kind": "series",
+     "title": "Oderbruch",
+     "showTitle": "Mystery-Thriller-Serie"
+    },
+    {
+     "id": "RC-027461",
+     "source": "arte",
+     "kind": "series",
+     "title": "Portobello",
+     "showTitle": "Wahre Geschichte eines Justizirrtums"
+    },
+    {
+     "id": "RC-021759",
+     "source": "arte",
+     "kind": "series",
+     "title": "The Split – Beziehungsstatus ungeklärt",
+     "showTitle": "Britische Dramedy"
+    },
+    {
+     "id": "RC-022391",
+     "source": "arte",
+     "kind": "series",
+     "title": "Mord im Mittsommer",
+     "showTitle": "Schwedische Krimireihe"
+    }
+   ]
+  },
+  {
+   "key": "top_films",
+   "items": [
+    {
+     "id": "14345720",
+     "source": "orf",
+     "kind": "video",
+     "title": "Benko - Size Does Matter",
+     "seconds": 5336
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
+     "source": "ard",
+     "kind": "video",
+     "title": "Die guten Leute",
+     "showTitle": "Tatort",
+     "seconds": 5332
+    },
+    {
+     "id": "065291-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Die Glasbläserin",
+     "showTitle": "Der Kampf zweier Frauen um Anerkennung",
+     "seconds": 5315
+    },
+    {
+     "id": "14331576",
+     "source": "orf",
+     "kind": "video",
+     "title": "Aufschneider (1/2)",
+     "seconds": 5132
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0",
+     "source": "ard",
+     "kind": "video",
+     "title": "Für eine Handvoll Dollar",
+     "showTitle": "3sat Filmkultur",
+     "seconds": 5742
+    },
+    {
+     "id": "133087-001-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Sturm kommt auf",
+     "showTitle": "Bewegendes Historiendrama",
+     "seconds": 5372
+    },
+    {
+     "id": "14346827",
+     "source": "orf",
+     "kind": "video",
+     "title": "Die Kinder der Villa Emma",
+     "seconds": 6147
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzFkMWM5NjVmLWE5NzctNDJhMi04M2MzLWVmMDU0ZmY5ZmMwNV9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Ein Ort, der sich Zuhause nennt (1)",
+     "showTitle": "Ein Ort, der sich Zuhause nennt",
+     "seconds": 5264
+    },
+    {
+     "id": "134440-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Die Stadt der Verlorenen",
+     "showTitle": "Mit John Wayne und Sophia Loren",
+     "seconds": 6243
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzFiOWUwNGZiLWM1YTYtNGEyYS04YzM2LWUwYjlhMWNlZjM4Nl9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Ein Ort, der sich Zuhause nennt (2)",
+     "showTitle": "Ein Ort, der sich Zuhause nennt",
+     "seconds": 5309
+    },
+    {
+     "id": "127960-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Flow",
+     "showTitle": "Ein tierisches Abenteuer",
+     "seconds": 4883
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzMzMDk",
+     "source": "ard",
+     "kind": "video",
+     "title": "Flucht von Alcatraz",
+     "showTitle": "Film",
+     "seconds": 6444
+    },
+    {
+     "id": "010729-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Die Strohpuppe",
+     "showTitle": "Ein abgekartetes Spiel",
+     "seconds": 6756
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY4MmJmYjgxLThjY2MtNDZiMC1iM2U2LTQ2NDBhZGIwYmNkMF9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Der letzte Vorhang · Maria Wern, Kripo Gotland",
+     "showTitle": "Maria Wern, Kripo Gotland",
+     "seconds": 5253
+    },
+    {
+     "id": "RC-024814",
+     "source": "arte",
+     "kind": "series",
+     "title": "Der Graf von Monte Christo",
+     "showTitle": "Nach dem Roman von Alexandre Dumas"
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS8zYzRlYjY4Ny0xYzNkLTQ0NGYtYWE3My0xNGViYjYxMzQxZWVfZ2FuemVTZW5kdW5n",
+     "source": "ard",
+     "kind": "video",
+     "title": "Prange 2 · Man ist ja jetzt Paar",
+     "showTitle": "Prange 2 – Man ist ja jetzt Paar",
+     "seconds": 5301
+    },
+    {
+     "id": "109753-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Inspektor Clouseau – Der beste Mann bei Interpol",
+     "showTitle": "Komödie mit Peter Sellers",
+     "seconds": 5946
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgxOWIzMTIwLWQ2N2MtNDBiZC1hZmRjLWQzMzRkMWIyMDgxNV9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Borchert und der Tod auf dem Gleis",
+     "showTitle": "Der Zürich-Krimi",
+     "seconds": 5306
+    },
+    {
+     "id": "036710-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Shakespeare in Love",
+     "showTitle": "Ein Dichter, eine Muse, ein Versteckspiel",
+     "seconds": 6996
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDIxOTY1QTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Ein einfacher Plan",
+     "showTitle": "Psycho-Thriller mit Billy Bob Thornton",
+     "seconds": 6796
+    },
+    {
+     "id": "113524-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Green Border",
+     "showTitle": "Drei Perspektiven auf eine Flucht",
+     "seconds": 8549
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzE5MDg",
+     "source": "ard",
+     "kind": "video",
+     "title": "Im Rosengarten",
+     "showTitle": "Familien-Drama",
+     "seconds": 5540
+    },
+    {
+     "id": "128708-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Weihnachten der Tiere",
+     "showTitle": "Auf ins Winterabenteuer",
+     "seconds": 4139
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM5MDIzMF9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Wild Men · Zurück zur Männlichkeit",
+     "showTitle": "Wild Men - Zurück zur Männlichkeit",
+     "seconds": 5902
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9iYTEyMjMzNS0wODFkLTQ1YjMtYTg4ZC1hMGUyYzg2MjdjOWZfb25saW5lYnJvYWRjYXN0",
+     "source": "ard",
+     "kind": "video",
+     "title": "Bubbles",
+     "showTitle": "Beziehungsdrama",
+     "seconds": 4938
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I5MTMzM2IyLTdjYTQtNDlmNi1hOTBmLTQ5YzU1MDNmZmUzMl9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Eisgrab · Das Haus am Gletscher",
+     "showTitle": "Eisgrab – Das Haus am Gletscher",
+     "seconds": 5255
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMWQ5YTJiZGUtMjllYy00NDhjLWE4YjYtYjY1ZDU1MjFlMjk5",
+     "source": "ard",
+     "kind": "video",
+     "title": "Dreißig Jahre an der Peitsche",
+     "showTitle": "Dokudrama",
+     "seconds": 5371
+    }
+   ]
+  },
+  {
+   "key": "christmas",
+   "items": [
+    {
+     "id": "Y3JpZDovL3JhZGlvYnJlbWVuLmRlLzBjOGZjMTUwLWEzYmYtNDQ2Yi05OTAxLWQ0NTUxNmU1OWQ4MC9lcGlzb2RlL3VybjphcmQ6c2hvdzoyOWZkYmJkZmI5YjI4YTNk",
+     "source": "ard",
+     "kind": "video",
+     "title": "Weihnachten bei Hoppenstedts",
+     "showTitle": "Loriots Klassiker",
+     "seconds": 1430
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjJkZGE1MWUtZWViZC00YzE1LWFiZjYtMDNhMDdjYmQ1NTM5",
+     "source": "ard",
+     "kind": "video",
+     "title": "Familie Heinz Becker · Alle Jahre wieder",
+     "showTitle": "Familie Heinz Becker",
+     "seconds": 1706
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2U4OWRmMDllLWZjMTEtNGJjMS1iNzBjLWVlYjQxNWQ4NWJmN19nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Der kleine Lord",
+     "showTitle": "Familien-Klassiker",
+     "seconds": 5889
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY0YzU2NzkzLWExNjUtNGNlOS05YWY0LWUxMjU1YzJhNGRiNV9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Immer wieder Weihnachten",
+     "showTitle": "Romantische Weihnachtskomödie",
+     "seconds": 5350
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2FsbGUtamFocmUtd2llZGVyLzIwMjQtMTItMDZfMjAtMTUtTUVa",
+     "source": "ard",
+     "kind": "video",
+     "title": "Alle Jahre wieder",
+     "showTitle": "Komödie",
+     "seconds": 5343
+    },
+    {
+     "id": "Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy85MmZlNDYzMi04YTkxLTRkNGUtYTBmMi1mYmFmNDNmMTBjZGM",
+     "source": "ard",
+     "kind": "video",
+     "title": "Die Prinzessin aus Glas",
+     "showTitle": "Märchen in der ARD",
+     "seconds": 3510
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDA2MTM4QTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Aufputzt is‘ · Ein Weihnachtsdebakel",
+     "showTitle": "Aufputzt is' - Ein Weihnachtsdebakel",
+     "seconds": 5685
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzQxYTQ0ZTc0LThjMjgtNDM1Ni04NTAyLTk0NmQzMmRlZTAxOF9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Der größte Wunsch",
+     "showTitle": "Tragikomödie",
+     "seconds": 5295
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjM2NDY",
+     "source": "ard",
+     "kind": "video",
+     "title": "Weihnachten in Sommerby",
+     "showTitle": "Bestseller-Verfilmung",
+     "seconds": 4447
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU1ZWE2MmEzLTVkNjEtNDI2YS04YTZkLTY0YWQ3M2Q4YmI5Zl9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Der Nikolaus im Haus",
+     "showTitle": "Filme in der ARD",
+     "seconds": 5319
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzA0MWY1MzE0LTFhMGEtNDVmMy1iYWUyLWMwYjk3ZTI1MTAzMl9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "24 Türchen zu dir",
+     "showTitle": "Romantische Weihnachtskomödie",
+     "seconds": 5267
+    },
+    {
+     "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzVmNGQ2M2E4LTM0MDUtNGFjYy1iODYyLWFkYjM4OTc3MTAxYl9nYW56ZVNlbmR1bmc",
+     "source": "ard",
+     "kind": "video",
+     "title": "Abenteuer Weihnachten · Familie kann nie groß genug sein",
+     "showTitle": "Filme in der ARD",
+     "seconds": 5300
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0xN18xMy0zMC1NRVo",
+     "source": "ard",
+     "kind": "video",
+     "title": "Oh Tannenbaum",
+     "showTitle": "Filme in der ARD",
+     "seconds": 5310
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA4MTE2QTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Schlittenfahrt ins Weihnachtsglück",
+     "showTitle": "Romantische Komödie",
+     "seconds": 5556
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNFdPMDA3MjIzQTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Blind Date unterm Weihnachtsbaum",
+     "showTitle": "Komödie",
+     "seconds": 5497
+    }
+   ]
+  },
+  {
+   "key": "top_docs",
+   "items": [
+    {
+     "id": "3071868",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Gaddafi - Libyens kaltblütiger Herrscher",
+     "showTitle": "Despoten"
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDI2MTAzQTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Cold Case Kaspar Hauser",
+     "seconds": 3636
+    },
+    {
+     "id": "RC-027727",
+     "source": "arte",
+     "kind": "series",
+     "title": "Marilyn Monroe",
+     "showTitle": "Aufstieg der Hollywood-Ikone"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9kZXJza3J1cGVsbG9zZUFwb3RoZWtlcg",
+     "source": "ard",
+     "kind": "series",
+     "title": "Der skrupellose Apotheker · Millionen mit gestreckten Chemos"
+    },
+    {
+     "id": "3071876",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Saddam Hussein - Der Schlächter von Bagdad",
+     "showTitle": "Despoten"
+    },
+    {
+     "id": "Y3JpZDovL2FydGUudHYvcHVibGljYXRpb24vMTA0MDAxLTAwMC1B",
+     "source": "ard",
+     "kind": "video",
+     "title": "Clint Eastwood · Der Letzte seiner Art",
+     "showTitle": "Clint Eastwood, der Letzte seiner Art",
+     "seconds": 4648
+    },
+    {
+     "id": "RC-028479",
+     "source": "arte",
+     "kind": "series",
+     "title": "Die Mafia und die US-Präsidenten",
+     "showTitle": "Mafiosi am Puls der Macht"
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS81MTUz",
+     "source": "ard",
+     "kind": "series",
+     "title": "Minentaucher · Harte Ausbildung, gefährliche Einsätze"
+    },
+    {
+     "id": "1327580",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Bin Laden - Drahtzieher des Terrors",
+     "showTitle": "Despoten"
+    },
+    {
+     "id": "Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82ZDVmN2QxNi02MDRlLTQyMTUtYmQ4MC1lMTY4OGUwZTYxYWU",
+     "source": "ard",
+     "kind": "video",
+     "title": "Brisant 2026 · Der Jahresrückblick",
+     "showTitle": "BRISANT",
+     "seconds": 2626
+    },
+    {
+     "id": "101934-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Die geheimnisvollen Krater der Arktis",
+     "showTitle": "Methanbomben im Permafrost",
+     "seconds": 3165
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS81MjEw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Im Rausch · Stell Dich Deiner Sucht!"
+    },
+    {
+     "id": "4583632",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Tel Aviv und der 07. Oktober",
+     "showTitle": "Vom Traum zum Trauma"
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzAzODA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Undercover Beauty-OPs · Das gefährliche Geschäft mit deiner Schönheit",
+     "showTitle": "Undercover Beauty-OPs – das gefährliche Geschäft mit deiner Schönheit",
+     "seconds": 2006
+    },
+    {
+     "id": "127610-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "George Michael",
+     "showTitle": "Porträt des Weltstars",
+     "seconds": 5629
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTYw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Handing Over · Grand Amalia Hotel"
+    },
+    {
+     "id": "5210690",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Vancouver, British Columbia und Banff mit Sarazar",
+     "showTitle": "Mit dem Camper durch Kanada"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzJmMmYzNjAtMzRlYy00NTE3LThlMmQtOTQ1ZWZjODc1ZGZk",
+     "source": "ard",
+     "kind": "video",
+     "title": "Die Wahrheit über Feinkost von Aldi und Lidl",
+     "showTitle": "Die Wahrheit über …",
+     "seconds": 2621
+    },
+    {
+     "id": "RC-026402",
+     "source": "arte",
+     "kind": "series",
+     "title": "TikTok",
+     "showTitle": "Die mächtigste App der Welt"
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JlaW5nLXN2ZW4taGFubmF3YWxk",
+     "source": "ard",
+     "kind": "series",
+     "title": "Being Sven Hannawald"
+    },
+    {
+     "id": "5152365",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Eine Katze in Not",
+     "showTitle": "Der Ozelot"
+    },
+    {
+     "id": "NjVjM2YyMjUtZjkwNC00NjljLThiMWMtYTU4NzI0YTk5MGEx",
+     "source": "ard",
+     "kind": "video",
+     "title": "ARD Jahresrückblick 2026",
+     "seconds": 2669
+    },
+    {
+     "id": "078721-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Jodorowsky’s Dune",
+     "showTitle": "Blick hinter die Kulissen eines nie realisierten Films",
+     "seconds": 5181
+    },
+    {
+     "id": "Y3JpZDovL3JiYi1vbmxpbmUuZGUvY2hhcml0ZS1pbnRlbnNpdi1nZWdlbi1kaWUtemVpdA",
+     "source": "ard",
+     "kind": "series",
+     "title": "Charité intensiv ‧ Gegen die Zeit"
+    },
+    {
+     "id": "2977993",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Ein neues Leben",
+     "showTitle": "Unser Land in den 50ern"
+    },
+    {
+     "id": "Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk",
+     "source": "ard",
+     "kind": "video",
+     "title": "Ilka Bessin und das Rätsel Weihnachten",
+     "seconds": 1740
+    },
+    {
+     "id": "128877-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Fentanyl & Co.",
+     "showTitle": "Die Bedrohung durch synthetische Drogen",
+     "seconds": 5405
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2tvZW5pZ2UtZGVzLWJpYXRobG9ucw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Könige des Biathlons · Fourcade gegen Boe"
+    },
+    {
+     "id": "2978023",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Wohlstand für alle",
+     "showTitle": "Unser Land in den 50ern"
+    },
+    {
+     "id": "Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24",
+     "source": "ard",
+     "kind": "video",
+     "title": "Reinhard Mey · Soundtrack eines Landes",
+     "showTitle": "Reinhard Mey – Soundtrack eines Landes",
+     "seconds": 2628
+    },
+    {
+     "id": "126926-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Die Almosenfalle",
+     "showTitle": "Ersetzen Freiwillige den Sozialstaat?",
+     "seconds": 3151
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS80ODg1",
+     "source": "ard",
+     "kind": "series",
+     "title": "Die Paartherapie"
+    },
+    {
+     "id": "2978013",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Wir sind wieder wer",
+     "showTitle": "Unser Land in den 50ern"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2ZhZDJhYTctNDE3Mi00N2E3LWI2OGEtZDZjMDExOGFhZjcy",
+     "source": "ard",
+     "kind": "video",
+     "title": "Geheime Verbindungen · Hells Angels, AfD & Neonazis",
+     "seconds": 1766
+    },
+    {
+     "id": "124030-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Karl der Große",
+     "showTitle": "Der Kaiser, der Legende wurde",
+     "seconds": 5398
+    },
+    {
+     "id": "NzhkNDA2ODAtNzQ5My00OTZjLTk4MTktNGY5N2FhZDZjOTdi",
+     "source": "ard",
+     "kind": "series",
+     "title": "Operation Cobalt · Der 70-Millionen-Raub"
+    },
+    {
+     "id": "2978003",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Aufbruch ins Wirtschaftswunderland",
+     "showTitle": "Unser Land in den 50ern"
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDAxMDA2QTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "Leo XIV. · Ein Papst gewinnt Profil",
+     "showTitle": "STATIONEN",
+     "seconds": 1730
+    },
+    {
+     "id": "123894-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Homo sapiens: Wie Geschichten uns prägen",
+     "showTitle": "Die Geschichte des Geschichtenerzählens",
+     "seconds": 3644
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2dlaGVpbXNhY2hlLWRvcGluZy1raW5kZXI",
+     "source": "ard",
+     "kind": "series",
+     "title": "Geheimsache Doping · Wie Minderjährige für Medaillen misshandelt werden"
+    },
+    {
+     "id": "4846922",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Die Weißen Busse 1945",
+     "showTitle": "Befreiung aus dem KZ"
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS9mYWYxOTFlZC04NTJhLTRkMjEtOTg3Ni05MWUzNmE5MDRiNzE",
+     "source": "ard",
+     "kind": "video",
+     "title": "Der Makler und der Obdachlose · Zwei ungleiche Freunde",
+     "showTitle": "Echtes Leben",
+     "seconds": 1770
+    },
+    {
+     "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JlaW5nLXNlYmFzdGlhbi12ZXR0ZWw",
+     "source": "ard",
+     "kind": "series",
+     "title": "Being Sebastian Vettel"
+    },
+    {
+     "id": "2264440",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Ian Flemming & 007 im Krieg",
+     "showTitle": "Wie James Bond begann"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOTNjYTY5MDUtY2Y4ZC00ZWYwLTlmNWItYzg5MWY2ZDJiMDky",
+     "source": "ard",
+     "kind": "video",
+     "title": "Grönemeyer · Alles bleibt anders",
+     "showTitle": "Grönemeyer - Alles bleibt anders",
+     "seconds": 5347
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9tb3RzaS11bmQtb3Rp",
+     "source": "ard",
+     "kind": "series",
+     "title": "Motsi & Oti · Meet the Mabuses"
+    },
+    {
+     "id": "2255050",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "James Bond an der Berliner Mauer",
+     "showTitle": "Die Echten 007"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDY5Y2M5N2MtZmViZC00YjFjLTk2NzItYTc0Yzk3ODM0N2E3",
+     "source": "ard",
+     "kind": "video",
+     "title": "Hape Kerkeling · Total normal",
+     "showTitle": "Hape Kerkeling - Total normal",
+     "seconds": 5356
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9TMjAyNldPMDA2NjkxQTA",
+     "source": "ard",
+     "kind": "series",
+     "title": "Seelenfänger · Der falsche Heiler"
+    },
+    {
+     "id": "3084692",
+     "source": "phoenix",
+     "kind": "video",
+     "title": "Sand River",
+     "showTitle": "Die wilden Flüsse Afrikas"
+    },
+    {
+     "id": "MWVhMzE4NDYtODVkNC00MTQzLWIwMzItNTkzN2Q4MjVjMDE3",
+     "source": "ard",
+     "kind": "video",
+     "title": "Hamid Mossadegh · Zwischen Hypercars und Crash",
+     "seconds": 1948
+    },
+    {
+     "id": "Y3JpZDovL21kci5kZS9zZW5kZXJlaWhlbi9hZjA2MGNkNC1hOWYxLTQ5ZTYtYTJlMy1kNGZhMzI1NDc1MWU",
+     "source": "ard",
+     "kind": "series",
+     "title": "No Angels · Das sind wir!"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzA1MTYxNzgtYmMzZC00YzYwLTkyYWItOTk4ZWMzYThhYzg3",
+     "source": "ard",
+     "kind": "video",
+     "title": "Ist ein Arzt hier? Gesundheitsreform 2027",
+     "showTitle": "Bundesvibe",
+     "seconds": 1601
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTM2",
+     "source": "ard",
+     "kind": "series",
+     "title": "History or Mystery · Die Burgenchallenge mit Alexander Prinz"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYjVhMzJkMGItOWQxNC00ZGJiLWIwYmQtMzAzMGQ5NWJhMDNi",
+     "source": "ard",
+     "kind": "video",
+     "title": "Kommt das Christkind auch zu uns? Weihnachten im Kinderheim",
+     "showTitle": "Menschen hautnah",
+     "seconds": 5017
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS81MjA4",
+     "source": "ard",
+     "kind": "series",
+     "title": "Der Fall Josephine R. · Eine Familie am Abgrund"
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDdlNjc3YzAtM2Q0My00MjJjLWIyMDItZDAzY2I0YmY3YzBh",
+     "source": "ard",
+     "kind": "video",
+     "title": "Naturgewalten · Überleben am Limit",
+     "showTitle": "Naturgewalten",
+     "seconds": 2607
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS81MTc0",
+     "source": "ard",
+     "kind": "series",
+     "title": "XATAR · Ein Leben ist nicht genug"
+    },
+    {
+     "id": "Y3JpZDovL3JiYl80NDcwNjNkZS1hZDE0LTRiMWEtODdiNC1jMDAxZDQ0OGMzZWRfcHVibGljYXRpb24",
+     "source": "ard",
+     "kind": "video",
+     "title": "Im Prinzip Familie",
+     "seconds": 5315
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS81MTk5",
+     "source": "ard",
+     "kind": "series",
+     "title": "Unter Haien"
+    },
+    {
+     "id": "Y3JpZDovL3JhZGlvYnJlbWVuLmRlL2M3NzA5NWJiLTYxNmMtNGFjOS1iYTZkLTRiODY4MTYzZjU2Ny9lcGlzb2RlL3VybjphcmQ6c2hvdzo2MjA5YjVhYmQ4ODZhN2Fj",
+     "source": "ard",
+     "kind": "video",
+     "title": "Wer stellt sich einen Dino ins Wohnzimmer?",
+     "showTitle": "Y-Kollektiv",
+     "seconds": 1908
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9TMjAyNldPMDA1MTE4QTA",
+     "source": "ard",
+     "kind": "series",
+     "title": "SUDO · Vom Schüler zum Darknet-Boss"
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjgzODk",
+     "source": "ard",
+     "kind": "video",
+     "title": "Lost Boys · Der Fall US5",
+     "showTitle": "LOST BOYS – Der Fall US5",
+     "seconds": 5082
+    },
+    {
+     "id": "Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDA2NDE3QTA",
+     "source": "ard",
+     "kind": "video",
+     "title": "KI · Die letzte Erfindung der Menschheit?",
+     "seconds": 4451
+    },
+    {
+     "id": "Y3JpZDovL25kci5kZS9hNWNlNmNjNy0yMjZiLTQ1NmUtODYwZi0yMDliN2U4NjIyYTNfZ2FuemVTZW5kdW5n",
+     "source": "ard",
+     "kind": "video",
+     "title": "Social Media Verbot · Das Australien-Experiment",
+     "showTitle": "Social Media Verbot – Das Australien-Experiment",
+     "seconds": 2604
+    },
+    {
+     "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTJiODEwYTAtMTAwNC00YTM0LTkwZDctMzk3MmJlY2ExZjI3",
+     "source": "ard",
+     "kind": "video",
+     "title": "Naturgewalten · Tobende Meere",
+     "showTitle": "Naturgewalten",
+     "seconds": 2611
+    },
+    {
+     "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjk2NDI",
+     "source": "ard",
+     "kind": "video",
+     "title": "Teures Tanken · Den hohen Sprit-Preisen auf der Spur",
+     "showTitle": "Story",
+     "seconds": 2638
+    }
+   ]
+  },
+  {
+   "key": "popular",
+   "items": [
+    {
+     "id": "104001-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Hommage an Clint Eastwood",
+     "showTitle": "Porträt der Hollywood-Legende",
+     "seconds": 4648
+    },
+    {
+     "id": "e0b7631a-e821-4f59-937a-1e1bef707bbb",
+     "source": "srf",
+     "kind": "video",
+     "title": "Love Actually – Tatsächlich Liebe",
+     "showTitle": "Film",
+     "seconds": 7754
+    },
+    {
+     "id": "RC-028480",
+     "source": "arte",
+     "kind": "series",
+     "title": "North and South",
+     "showTitle": "Liebesdrama und Klassenkampf"
+    },
+    {
+     "id": "4accdd39-52e6-40d1-ac45-647ade32218d",
+     "source": "srf",
+     "kind": "video",
+     "title": "2026 im Rückspiegel – Menschen, die das Jahr geprägt haben",
+     "showTitle": "Gredig direkt",
+     "seconds": 5683
+    },
+    {
+     "id": "RC-028485",
+     "source": "arte",
+     "kind": "series",
+     "title": "Masters of Sex",
+     "showTitle": "Sexuelle Revolution für Fortgeschrittene"
+    },
+    {
+     "id": "9b6da98e-1e11-47e0-8689-cd733bef0dca",
+     "source": "srf",
+     "kind": "video",
+     "title": "Heute bestellt, morgen da: Der Päckli-Wahnsinn",
+     "showTitle": "Einstein",
+     "seconds": 2209
+    },
+    {
+     "id": "132581-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Anna Karenina",
+     "showTitle": "Liebesdrama mit Keira Knightly und Jude Law",
+     "seconds": 7228
+    },
+    {
+     "id": "32b076b6-d8f3-4642-8561-029ccf69fc8a",
+     "source": "srf",
+     "kind": "video",
+     "title": "Didier Cuche – Wille und Perfektion",
+     "showTitle": "Sportdokus",
+     "seconds": 3017
+    },
+    {
+     "id": "RC-028051",
+     "source": "arte",
+     "kind": "series",
+     "title": "Mix Tape",
+     "showTitle": "Der Soundtrack einer Liebe"
+    },
+    {
+     "id": "ef477c23-439d-40da-b25a-88e0f3d8f0f1",
+     "source": "srf",
+     "kind": "video",
+     "title": "Moderne Esoterik – Sehnsucht nach mehr | Teil 1",
+     "showTitle": "Reporter",
+     "seconds": 2098
+    },
+    {
+     "id": "041219-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Das Geheimnis des gelben Zimmers",
+     "showTitle": "Eine charmante Krimi-Komödie",
+     "seconds": 6853
+    },
+    {
+     "id": "dc218f57-a7fb-4bb9-aae2-fa8806e71fc8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 1)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2676
+    },
+    {
+     "id": "RC-028479",
+     "source": "arte",
+     "kind": "series",
+     "title": "Die Mafia und die US-Präsidenten",
+     "showTitle": "Mafiosi am Puls der Macht"
+    },
+    {
+     "id": "128047-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Ozeane mit David Attenborough",
+     "showTitle": "Die Wunderwelt der Meere",
+     "seconds": 4700
+    },
+    {
+     "id": "389a2a97-de0a-4436-afe9-cf1224b20787",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 3)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2752
+    },
+    {
+     "id": "127610-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "George Michael",
+     "showTitle": "Porträt des Weltstars",
+     "seconds": 5629
+    },
+    {
+     "id": "9b61bb40-1e37-4249-a5ea-72ca07ec77f8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Wegen ÖV-Bussen im Gefängnis – Sinnvoll oder ungerecht?",
+     "showTitle": "Impact Reportage",
+     "seconds": 1599
+    },
+    {
+     "id": "109753-000-A",
+     "source": "arte",
+     "kind": "video",
+     "title": "Inspektor Clouseau – Der beste Mann bei Interpol",
+     "showTitle": "Komödie mit Peter Sellers",
+     "seconds": 5946
+    },
+    {
+     "id": "7cfc8b44-f87b-488f-8692-5875c76bbcc8",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 2)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2804
+    },
+    {
+     "id": "90feed37-3607-4275-92ab-c66ffaaa8523",
+     "source": "srf",
+     "kind": "video",
+     "title": "Inside High Society St. Moritz (Staffel 1, Folge 4)",
+     "showTitle": "Inside High Society St. Moritz",
+     "seconds": 2699
+    },
+    {
+     "id": "305f5c39-632c-495e-9b43-3ff50b4a2c40",
+     "source": "srf",
+     "kind": "video",
+     "title": "10 vor 10 vom 23.12.2026",
+     "showTitle": "10 vor 10",
+     "seconds": 1478
+    },
+    {
+     "id": "d788ffb4-71da-467b-9b2f-5313fb789694",
+     "source": "srf",
+     "kind": "video",
+     "title": "Dominique Gisin – Tausend letzte Chancen",
+     "showTitle": "Sportdokus",
+     "seconds": 3398
+    },
+    {
+     "id": "f1cc4f06-2925-46ef-8df0-1a5313556c56",
+     "source": "srf",
+     "kind": "video",
+     "title": "Wiehnachtsbrate – Tag 5",
+     "showTitle": "Mini Chuchi, dini Chuchi",
+     "seconds": 923
+    },
+    {
+     "id": "6594f131-528d-4893-9fcd-18446bde6284",
+     "source": "srf",
+     "kind": "video",
+     "title": "Sonja Nef – Allen Zweifeln zum Trotz",
+     "showTitle": "Sportdokus",
+     "seconds": 2330
+    },
+    {
+     "id": "d46b653a-6f52-4b85-a58d-9fcd6ddc49dc",
+     "source": "srf",
+     "kind": "video",
+     "title": "Tagesschau vom 23.12.2026: Hauptausgabe",
+     "showTitle": "Tagesschau",
+     "seconds": 1530
+    },
+    {
+     "id": "58721c4b-cd6f-4007-bbec-40314f92db68",
+     "source": "srf",
+     "kind": "video",
+     "title": "Erich Gysling: Wohin steuert die Welt im Krisenmodus?",
+     "showTitle": "Gredig direkt",
+     "seconds": 2063
+    },
+    {
+     "id": "5fff4dd3-a1ae-4a75-95e9-69dd84293c69",
+     "source": "srf",
+     "kind": "video",
+     "title": "Soundtrack für die Feiertage",
+     "showTitle": "Sternstunde Musik",
+     "seconds": 5736
+    },
+    {
+     "id": "31bb9a2c-f574-402a-8c89-da86bcb8db06",
+     "source": "srf",
+     "kind": "video",
+     "title": "Adventsschiff ahoi!",
+     "showTitle": "Happy Day",
+     "seconds": 10047
+    },
+    {
+     "id": "326152d5-8a43-4a8a-983f-47f8881b704f",
+     "source": "srf",
+     "kind": "video",
+     "title": "Das grosse Finale 2026 (Staffel 20, Folge 8)",
+     "showTitle": "SRF bi de Lüt – Landfrauenküche",
+     "seconds": 5420
+    }
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "key": "new",
+   "isShown": true,
+   "ids": [
+    "arte:036710-000-A",
+    "arte:128708-000-A",
+    "arte:133871-000-A",
+    "arte:112249-000-A",
+    "arte:127610-000-A",
+    "srf:75739f19-315e-4aa0-88d9-1872329ccfc5",
+    "arte:133778-000-A",
+    "arte:RC-023407",
+    "srf:d78a9b3e-fc25-4bb6-97f7-3f7fdadec343",
+    "dw:80269062",
+    "srf:d9fc16e4-ae64-4405-9fd3-38f67dc289d9",
+    "dw:80264713",
+    "srf:7c64dc9d-59c7-4a45-96b5-786ffaef7a79",
+    "dw:80266092",
+    "srf:90feed37-3607-4275-92ab-c66ffaaa8523",
+    "dw:80221306",
+    "arte:127467-019-A",
+    "srf:ab038d15-a3c9-4f22-8768-ab9f9fde99f8",
+    "dw:80243385",
+    "dw:80215349",
+    "srf:87409e89-3759-4f93-8a03-56ff2ce4e24d",
+    "arte:127455-004-A",
+    "srf:5861cb22-db01-4224-8c88-7010888cff48",
+    "arte:115009-000-A",
+    "srf:c81d8968-2de7-4816-bfff-00457788168f",
+    "srf:229f028c-72c1-47fd-8f14-0037f2eff441",
+    "srf:f26a209d-42a0-462f-a488-03dbd048e73b",
+    "srf:f3a1f64d-777c-47b2-b7fb-3d6b34462c7a",
+    "srf:0b521159-2928-4333-9153-0f4a8dbad0ab",
+    "srf:c46c4842-ec03-498c-8170-1cc44ea04928"
+   ]
+  },
+  {
+   "key": "top_series",
+   "isShown": true,
+   "ids": [
+    "ard:Y3JpZDovL3dkci5kZS9XZXN0ZW5kIEdpcmw",
+    "arte:RC-028328",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL3JpdHVz",
+    "arte:RC-027708",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL3NtaWxsYXMtZ2VzcHVlci1mdWVyLXNjaG5lZQ",
+    "arte:RC-027969",
+    "ard:Y3JpZDovL3dkci5kZS9vbmUvZGVyZG9rdG9ydW5kZGFzbGllYmV2aWVoc2Vhc29uc2VyaWVz",
+    "arte:RC-027815",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2JyZWl0c2NoZWlkcGxhdHo",
+    "arte:RC-027517",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1mcmllc2VuanVua2llcw",
+    "arte:RC-027959",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2NoYXJpdGU",
+    "arte:RC-028300",
+    "ard:Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTQ1",
+    "arte:RC-028043",
+    "ard:Y3JpZDovL3dkci5kZS93YWVsZGVybg",
+    "arte:RC-027461",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL29kZXJicnVjaA",
+    "arte:RC-021759",
+    "arte:RC-022391"
+   ]
+  },
+  {
+   "key": "top_films",
+   "isShown": true,
+   "ids": [
+    "orf:14345720",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
+    "arte:065291-000-A",
+    "orf:14331576",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wZjMwY2NmNS0zNjZhLTRmNjYtOWNlNC0wOGZmZDU0ZWM1MmZfb25saW5lYnJvYWRjYXN0",
+    "arte:133087-001-A",
+    "orf:14346827",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzFkMWM5NjVmLWE5NzctNDJhMi04M2MzLWVmMDU0ZmY5ZmMwNV9nYW56ZVNlbmR1bmc",
+    "arte:134440-000-A",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzMzMDk",
+    "arte:127960-000-A",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY4MmJmYjgxLThjY2MtNDZiMC1iM2U2LTQ2NDBhZGIwYmNkMF9nYW56ZVNlbmR1bmc",
+    "arte:010729-000-A",
+    "ard:Y3JpZDovL25kci5kZS8zYzRlYjY4Ny0xYzNkLTQ0NGYtYWE3My0xNGViYjYxMzQxZWVfZ2FuemVTZW5kdW5n",
+    "arte:109753-000-A",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgxOWIzMTIwLWQ2N2MtNDBiZC1hZmRjLWQzMzRkMWIyMDgxNV9nYW56ZVNlbmR1bmc",
+    "arte:113524-000-A",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDIxOTY1QTA",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzE5MDg",
+    "ard:Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM5MDIzMF9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9iYTEyMjMzNS0wODFkLTQ1YjMtYTg4ZC1hMGUyYzg2MjdjOWZfb25saW5lYnJvYWRjYXN0",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I5MTMzM2IyLTdjYTQtNDlmNi1hOTBmLTQ5YzU1MDNmZmUzMl9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMWQ5YTJiZGUtMjllYy00NDhjLWE4YjYtYjY1ZDU1MjFlMjk5"
+   ]
+  },
+  {
+   "key": "christmas",
+   "isShown": true,
+   "ids": [
+    "ard:Y3JpZDovL3JhZGlvYnJlbWVuLmRlLzBjOGZjMTUwLWEzYmYtNDQ2Yi05OTAxLWQ0NTUxNmU1OWQ4MC9lcGlzb2RlL3VybjphcmQ6c2hvdzoyOWZkYmJkZmI5YjI4YTNk",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjJkZGE1MWUtZWViZC00YzE1LWFiZjYtMDNhMDdjYmQ1NTM5",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2U4OWRmMDllLWZjMTEtNGJjMS1iNzBjLWVlYjQxNWQ4NWJmN19nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY0YzU2NzkzLWExNjUtNGNlOS05YWY0LWUxMjU1YzJhNGRiNV9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2FsbGUtamFocmUtd2llZGVyLzIwMjQtMTItMDZfMjAtMTUtTUVa",
+    "ard:Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy85MmZlNDYzMi04YTkxLTRkNGUtYTBmMi1mYmFmNDNmMTBjZGM",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDA2MTM4QTA",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzQxYTQ0ZTc0LThjMjgtNDM1Ni04NTAyLTk0NmQzMmRlZTAxOF9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjM2NDY",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU1ZWE2MmEzLTVkNjEtNDI2YS04YTZkLTY0YWQ3M2Q4YmI5Zl9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzA0MWY1MzE0LTFhMGEtNDVmMy1iYWUyLWMwYjk3ZTI1MTAzMl9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzVmNGQ2M2E4LTM0MDUtNGFjYy1iODYyLWFkYjM4OTc3MTAxYl9nYW56ZVNlbmR1bmc",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0xN18xMy0zMC1NRVo",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA4MTE2QTA",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNFdPMDA3MjIzQTA"
+   ]
+  },
+  {
+   "key": "top_docs",
+   "isShown": true,
+   "ids": [
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDI2MTAzQTA",
+    "arte:RC-027727",
+    "phoenix:3071868",
+    "ard:Y3JpZDovL3dkci5kZS9kZXJza3J1cGVsbG9zZUFwb3RoZWtlcg",
+    "arte:RC-028479",
+    "phoenix:3071876",
+    "ard:Y3JpZDovL2FydGUudHYvcHVibGljYXRpb24vMTA0MDAxLTAwMC1B",
+    "arte:101934-000-A",
+    "phoenix:1327580",
+    "ard:Y3JpZDovL25kci5kZS81MTUz",
+    "arte:RC-026402",
+    "phoenix:4583632",
+    "ard:Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82ZDVmN2QxNi02MDRlLTQyMTUtYmQ4MC1lMTY4OGUwZTYxYWU",
+    "arte:078721-000-A",
+    "phoenix:5210690",
+    "ard:Y3JpZDovL25kci5kZS81MjEw",
+    "arte:128877-000-A",
+    "phoenix:5152365",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzAzODA",
+    "arte:126926-000-A",
+    "phoenix:2977993",
+    "ard:Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTYw",
+    "arte:124030-000-A",
+    "phoenix:2978023",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzJmMmYzNjAtMzRlYy00NTE3LThlMmQtOTQ1ZWZjODc1ZGZk",
+    "arte:123894-000-A",
+    "phoenix:2978013",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2JlaW5nLXN2ZW4taGFubmF3YWxk",
+    "phoenix:2978003",
+    "ard:NjVjM2YyMjUtZjkwNC00NjljLThiMWMtYTU4NzI0YTk5MGEx",
+    "phoenix:4846922",
+    "ard:Y3JpZDovL3JiYi1vbmxpbmUuZGUvY2hhcml0ZS1pbnRlbnNpdi1nZWdlbi1kaWUtemVpdA",
+    "phoenix:2264440",
+    "ard:Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MGJiM2IzZi02ZWE3LTQxYzctOGRhNy1hMzM4YmM5YzkzNDk",
+    "phoenix:2255050",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2tvZW5pZ2UtZGVzLWJpYXRobG9ucw",
+    "phoenix:3084692",
+    "ard:Y3JpZDovL3JiYl9lOThmZjcyZC03ZmM3LTQ5OGEtODdkOC1hNjA3Mjg4NGY0ZDdfcHVibGljYXRpb24",
+    "ard:Y3JpZDovL25kci5kZS80ODg1",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2ZhZDJhYTctNDE3Mi00N2E3LWI2OGEtZDZjMDExOGFhZjcy",
+    "ard:NzhkNDA2ODAtNzQ5My00OTZjLTk4MTktNGY5N2FhZDZjOTdi",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDAxMDA2QTA",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2dlaGVpbXNhY2hlLWRvcGluZy1raW5kZXI",
+    "ard:Y3JpZDovL25kci5kZS9mYWYxOTFlZC04NTJhLTRkMjEtOTg3Ni05MWUzNmE5MDRiNzE",
+    "ard:Y3JpZDovL2Rhc2Vyc3RlLmRlL2JlaW5nLXNlYmFzdGlhbi12ZXR0ZWw",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOTNjYTY5MDUtY2Y4ZC00ZWYwLTlmNWItYzg5MWY2ZDJiMDky",
+    "ard:Y3JpZDovL3dkci5kZS9tb3RzaS11bmQtb3Rp",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDY5Y2M5N2MtZmViZC00YjFjLTk2NzItYTc0Yzk3ODM0N2E3",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9TMjAyNldPMDA2NjkxQTA",
+    "ard:MWVhMzE4NDYtODVkNC00MTQzLWIwMzItNTkzN2Q4MjVjMDE3",
+    "ard:Y3JpZDovL21kci5kZS9zZW5kZXJlaWhlbi9hZjA2MGNkNC1hOWYxLTQ5ZTYtYTJlMy1kNGZhMzI1NDc1MWU",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzA1MTYxNzgtYmMzZC00YzYwLTkyYWItOTk4ZWMzYThhYzg3",
+    "ard:Y3JpZDovL3N3ci5kZS9zZGIvc3RJZC8xOTM2",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYjVhMzJkMGItOWQxNC00ZGJiLWIwYmQtMzAzMGQ5NWJhMDNi",
+    "ard:Y3JpZDovL25kci5kZS81MjA4",
+    "ard:Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDdlNjc3YzAtM2Q0My00MjJjLWIyMDItZDAzY2I0YmY3YzBh",
+    "ard:Y3JpZDovL25kci5kZS81MTc0",
+    "ard:Y3JpZDovL3JiYl80NDcwNjNkZS1hZDE0LTRiMWEtODdiNC1jMDAxZDQ0OGMzZWRfcHVibGljYXRpb24",
+    "ard:Y3JpZDovL25kci5kZS81MTk5",
+    "ard:Y3JpZDovL3JhZGlvYnJlbWVuLmRlL2M3NzA5NWJiLTYxNmMtNGFjOS1iYTZkLTRiODY4MTYzZjU2Ny9lcGlzb2RlL3VybjphcmQ6c2hvdzo2MjA5YjVhYmQ4ODZhN2Fj",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9TMjAyNldPMDA1MTE4QTA",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjgzODk",
+    "ard:Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDA2NDE3QTA",
+    "ard:Y3JpZDovL25kci5kZS9hNWNlNmNjNy0yMjZiLTQ1NmUtODYwZi0yMDliN2U4NjIyYTNfZ2FuemVTZW5kdW5n",
+    "ard:Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjk2NDI"
+   ]
+  },
+  {
+   "key": "popular",
+   "isShown": true,
+   "ids": [
+    "arte:104001-000-A",
+    "srf:e0b7631a-e821-4f59-937a-1e1bef707bbb",
+    "arte:RC-028480",
+    "srf:4accdd39-52e6-40d1-ac45-647ade32218d",
+    "arte:RC-028485",
+    "srf:9b6da98e-1e11-47e0-8689-cd733bef0dca",
+    "arte:132581-000-A",
+    "srf:32b076b6-d8f3-4642-8561-029ccf69fc8a",
+    "arte:RC-028051",
+    "srf:9b61bb40-1e37-4249-a5ea-72ca07ec77f8",
+    "arte:041219-000-A",
+    "srf:d788ffb4-71da-467b-9b2f-5313fb789694",
+    "arte:128047-000-A",
+    "srf:f1cc4f06-2925-46ef-8df0-1a5313556c56",
+    "srf:6594f131-528d-4893-9fcd-18446bde6284",
+    "srf:58721c4b-cd6f-4007-bbec-40314f92db68",
+    "srf:5fff4dd3-a1ae-4a75-95e9-69dd84293c69",
+    "srf:31bb9a2c-f574-402a-8c89-da86bcb8db06",
+    "srf:326152d5-8a43-4a8a-983f-47f8881b704f"
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "row": "new",
+   "title": "Angst vor russischem Angriff: Polen baut neue Schutzräume",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Moderne Esoterik – Sehnsucht nach mehr (Teil 1)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Der Künstler, der Harry-Potter-Bücher auseinandernimmt",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Rentner K. gegen den Staat – Täter auf der Flucht, Biel in Angst",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Rentner K. gegen den Staat – Verfolgungswahn endet in Schüssen",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Sind Märchen zu grausam?",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Neue Regierung in Israel - Hoffnung und Zweifel in Gaza",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Besonders stimmungsvoll: Weihnachtsmarkt in Rothenburg ob der Tauber",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 3)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Superfood Avocado? Wie Keralas Bauern vom Boom profitieren",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 2)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Blackout: Halchter ist vorbereitet",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 1)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "new",
+   "title": "Griechenland - Die verlorene Generation kehrt zurück",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Das Dorf mit dem Casino-Jackpot",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "G20-Gipfel: Was bleibt vom Treffen in Miami?",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Indonesien: Der gefährliche Alltag der Kinderjockeys",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Serbien: Barič nach der Explosion",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Wirtschaftskrise bremst Frankreichs Unternehmer",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Hoch hinaus: Reisetipp für die polnische Tatra",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Meerengen können globalen Handel belasten",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "F-35-Kampfjets: Wie abhängig wird die Bundeswehr von den USA?",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "new",
+   "title": "Jung und europäisch – Aufwachsen in Gibraltar",
+   "source": "dw",
+   "reason": "short"
+  },
+  {
+   "row": "top_series",
+   "title": "Westend Girl",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "top_films",
+   "title": "Ein Ort, der sich Zuhause nennt (2)",
+   "source": "ard",
+   "reason": "repeated"
+  },
+  {
+   "row": "top_films",
+   "title": "Der Graf von Monte Christo",
+   "source": "arte",
+   "reason": "kind"
+  },
+  {
+   "row": "top_films",
+   "title": "Shakespeare in Love",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "top_films",
+   "title": "Weihnachten der Tiere",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "top_docs",
+   "title": "George Michael",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "top_docs",
+   "title": "Naturgewalten · Tobende Meere",
+   "source": "ard",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Moderne Esoterik – Sehnsucht nach mehr | Teil 1",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 1)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Die Mafia und die US-Präsidenten",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 3)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "George Michael",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Inspektor Clouseau – Der beste Mann bei Interpol",
+   "source": "arte",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 2)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "Inside High Society St. Moritz (Staffel 1, Folge 4)",
+   "source": "srf",
+   "reason": "repeated"
+  },
+  {
+   "row": "popular",
+   "title": "10 vor 10 vom 23.12.2026",
+   "source": "srf",
+   "reason": "edition"
+  },
+  {
+   "row": "popular",
+   "title": "Tagesschau vom 23.12.2026: Hauptausgabe",
+   "source": "srf",
+   "reason": "edition"
+  }
+ ]
+}

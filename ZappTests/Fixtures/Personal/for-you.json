@@ -1,0 +1,130 @@
+[
+  { "name": "best genre first, three in a row at most, every fifth place for another genre, four per row",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-4","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-5","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"top_series","items":[{"id":"ard:t1"},{"id":"ard:t2"}]},
+      {"id":"crime","items":[{"id":"ard:c1"},{"id":"ard:c2"},{"id":"ard:c3"},{"id":"ard:c4"},{"id":"ard:c5"}]},
+      {"id":"comedy","items":[{"id":"ard:k1"},{"id":"ard:k2"}]}
+    ],
+    "expected": ["ard:c1","ard:c2","ard:c3","ard:t1","ard:k1","ard:c4","ard:t2","ard:k2"] },
+  { "name": "points halve every 30 days",
+    "shows": [
+      {"id":"srf:1","group":"crime","share":1,"daysAgo":60},
+      {"id":"srf:2","group":"crime","share":1,"daysAgo":60},
+      {"id":"srf:3","group":"drama","share":null,"daysAgo":30},
+      {"id":"srf:4","group":"drama","share":null,"daysAgo":30},
+      {"id":"srf:5","group":"comedy","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"}]},
+      {"id":"drama","items":[{"id":"ard:d1"}]},
+      {"id":"comedy","items":[{"id":"ard:k1"}]}
+    ],
+    "expected": ["ard:k1","ard:d1","ard:c1"] },
+  { "name": "a genre that was stopped early is left out, but not in the first five minutes",
+    "shows": [
+      {"id":"srf:1","group":"comedy","share":null,"daysAgo":0},
+      {"id":"srf:2","group":"comedy","share":null,"daysAgo":0},
+      {"id":"srf:3","group":"comedy","share":null,"daysAgo":0},
+      {"id":"srf:4","group":"comedy","share":null,"daysAgo":0},
+      {"id":"srf:5","group":"comedy","share":null,"daysAgo":0},
+      {"id":"srf:6","group":"crime","share":0.05,"daysAgo":1},
+      {"id":"srf:7","group":"drama","share":0.05,"daysAgo":0.001}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"}]},
+      {"id":"drama","items":[{"id":"ard:d1"}]},
+      {"id":"comedy","items":[{"id":"ard:k1"},{"id":"ard:k2"}]}
+    ],
+    "expected": ["ard:k1","ard:k2","ard:d1"] },
+  { "name": "too little data",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-4","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"},{"id":"ard:c2"},{"id":"ard:c3"}]}
+    ],
+    "expected": [] },
+  { "name": "stopped shows and live do not count as data",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:stopped","group":"crime","share":0.05,"daysAgo":1},
+      {"id":"srf:live","group":"crime","share":1,"daysAgo":0,"kind":"live"}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"},{"id":"ard:c2"},{"id":"ard:c3"}]}
+    ],
+    "expected": [] },
+  { "name": "several episodes of one series are one show",
+    "shows": [
+      {"id":"srf:same","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:same","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:same","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:same","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:same","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"}]}
+    ],
+    "expected": [] },
+  { "name": "finished, started and saved shows are left out, also at another broadcaster",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"arte:finished","group":"crime","share":1,"daysAgo":0,"title":"Alpha"},
+      {"id":"ard:started","group":"crime","share":0.3,"daysAgo":0},
+      {"id":"ard:saved","group":"crime","share":null,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:copy","title":" alpha"},{"id":"ard:started"},{"id":"ard:saved"},{"id":"ard:c1"},{"id":"ard:live","kind":"live"}]}
+    ],
+    "expected": ["ard:c1"] },
+  { "name": "a broadcaster that is watched often adds up to a quarter",
+    "shows": [
+      {"id":"zdf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"zdf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"zdf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"zdf:crime-seen-4","group":"crime","share":1,"daysAgo":0},
+      {"id":"ard:crime-seen-1","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"arte:c1"},{"id":"ard:c2"},{"id":"zdf:c3"}]}
+    ],
+    "expected": ["zdf:c3","ard:c2","arte:c1"] },
+  { "name": "genre comes from a later row",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-4","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-5","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"top_series","items":[{"id":"ard:t1"},{"id":"ard:c1"}]},
+      {"id":"crime","items":[{"id":"ard:c1"},{"id":"ard:c2"}]}
+    ],
+    "expected": ["ard:c1","ard:c2","ard:t1"] },
+  { "name": "nothing else to mix in ends the row",
+    "shows": [
+      {"id":"srf:crime-seen-1","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-2","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-3","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-4","group":"crime","share":1,"daysAgo":0},
+      {"id":"srf:crime-seen-5","group":"crime","share":1,"daysAgo":0}
+    ],
+    "rows": [
+      {"id":"crime","items":[{"id":"ard:c1"},{"id":"ard:c2"},{"id":"ard:c3"},{"id":"ard:c4"}]}
+    ],
+    "expected": ["ard:c1","ard:c2","ard:c3"] }
+]

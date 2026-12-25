@@ -1,0 +1,60 @@
+{
+  "teasers": [
+    {
+      "coreAssetType": "INFINITE_SERIES",
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:9318592f30be56ae?w={width}&ch=a8719952f925a1ef"},
+        "aspect3x4": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:a12f5aabff3abc41?w={width}&ch=531b26b336a2aa9b"}
+      },
+      "mediumTitle": "Tatort",
+      "publicationService": {"name": "ARD"},
+      "type": "show",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/ard/grouping/Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA?embedded=true",
+          "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL3RhdG9ydA"
+        }
+      }
+    },
+    {
+      "coreAssetType": "SEASON_SERIES",
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:4a25409c49a5c464?w={width}&ch=a3298cd0bbbf6db9"}
+      },
+      "mediumTitle": "Tatort Syrien",
+      "publicationService": {"name": "ZDF"},
+      "type": "show",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/zdf/grouping/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw?embedded=true",
+          "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzY0ZTFhNjExLTNjNWEtNDg5ZC1hMjAxLWJhZGU1NDhjYzYyYw"
+        }
+      }
+    },
+    {
+      "coreAssetType": "INFINITE_SERIES",
+      "images": {
+        "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:80b2620881ad7bee?w={width}&ch=f0e6bb0cefb9126a"}
+      },
+      "mediumTitle": "Tatort Mittelalter",
+      "publicationService": {"name": "ZDF"},
+      "type": "show",
+      "links": {
+        "target": {
+          "href": "https://api.ardmediathek.de/page-gateway/pages/zdf/grouping/Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw?embedded=true",
+          "id": "Y3JpZDovL3pkZi5kZS9QUk9EMS9TQ01TXzVlNDM0ZGJhLWYxMDgtNDY3NS04NjlhLTcxOGJhZDFkZjE1Mw"
+        }
+      }
+    }
+  ],
+  "pagination": {"pageNumber": 0, "pageSize": 3, "totalElements": 47},
+  "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA",
+  "links": {
+    "self": {
+      "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/search/grouping?searchString=tatort&pageNumber=0&pageSize=3&embedded=true",
+      "id": "U2VhcmNoQ29tcGlsYXRpb25XaWRnZXQ6IEFSRHRhdG9ydA"
+    }
+  },
+  "title": "SearchCompilationWidget:tatort",
+  "type": "gridlist"
+}

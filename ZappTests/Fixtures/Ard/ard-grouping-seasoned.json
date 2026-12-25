@@ -1,0 +1,204 @@
+{
+  "widgets": [
+    {
+      "teasers": [
+        {
+          "availableTo": "2027-09-10T03:30:00Z",
+          "broadcastedOn": "2026-09-19T18:15:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2313,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:974cd1703815675d?w={width}&ch=aebe85c43b6a32c6"}
+          },
+          "mediumTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01)",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmc"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-09-10T03:30:00Z",
+          "broadcastedOn": "2026-09-19T18:55:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2474,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ab9cee3ddabe0686?w={width}&ch=3408512117168b64"}
+          },
+          "mediumTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02)",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmc"
+            }
+          }
+        }
+      ],
+      "compilationType": "itemsOfSeason",
+      "pagination": {"pageNumber": 0, "pageSize": 48, "totalElements": 12},
+      "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=5&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+          "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu"
+        }
+      },
+      "title": "Staffel 5",
+      "type": "gridlist"
+    },
+    {
+      "teasers": [
+        {
+          "availableTo": "2027-09-10T03:30:00Z",
+          "broadcastedOn": "2026-09-19T18:15:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2313,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:974cd1703815675d?w={width}&ch=aebe85c43b6a32c6"}
+          },
+          "mediumTitle": "Folge 1 · Staffel 5 | Babylon Berlin (S05/E01) (Audiodeskription)",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3NWI0M2E1LTUyNTgtNDczMi1hZmUxLTAzYTkzYzNhNDg2MF9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-09-10T03:30:00Z",
+          "broadcastedOn": "2026-09-19T18:55:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2474,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:ab9cee3ddabe0686?w={width}&ch=3408512117168b64"}
+          },
+          "mediumTitle": "Folge 2 · Staffel 5 | Babylon Berlin (S05/E02) (Audiodeskription)",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhZWVhZjY3LWZmNDQtNGFjMy04MjI3LTVkZTE0MjRhZWMyZV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+            }
+          }
+        }
+      ],
+      "compilationType": "itemsOfSeason",
+      "pagination": {"pageNumber": 0, "pageSize": 48, "totalElements": 10},
+      "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=5&withAudiodescription=true&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+          "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu"
+        }
+      },
+      "title": "Staffel 5 mit Audiodeskription",
+      "type": "gridlist"
+    },
+    {
+      "teasers": [
+        {
+          "availableTo": "2028-09-09T03:00:00Z",
+          "broadcastedOn": "2026-09-21T20:49:18Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2659,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6bd0a80e96c6008e?w={width}&ch=5c55ecaa31ae63ac"}
+          },
+          "mediumTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (mit Gebärdensprache)",
+          "publicationService": {"name": "SWR"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/swr/item/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvZ2ViYWVyZGVuc3ByYWNoZQ"
+            }
+          }
+        },
+        {
+          "availableTo": "2028-09-09T03:00:00Z",
+          "broadcastedOn": "2026-10-08T23:00:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2659,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6bd0a80e96c6008e?w={width}&ch=5c55ecaa31ae63ac"}
+          },
+          "mediumTitle": "Babylon Berlin - Die Doku - Wie die Demokratie unterging (S05/E09) (Audiodeskription)",
+          "publicationService": {"name": "SWR"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/swr/item/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3N3ci5kZS9hZXgvbzIzNDkyMDYvYXVkaW9kZXNrcmlwdGlvbg"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-09-10T21:59:00Z",
+          "broadcastedOn": "2026-09-10T03:30:07.133Z",
+          "coreAssetType": "EXTRA_TRAILER",
+          "duration": 108,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:7dd2fd77ea16dd86?w={width}&ch=27561f0cf74f6f6b"}
+          },
+          "mediumTitle": "Trailer: Babylon Berlin Staffel 5",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS92aWRlby0xNjc3Mg"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-09-10T03:30:00Z",
+          "broadcastedOn": "2026-09-25T22:25:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 2500,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:156ec205e8f6f29e?w={width}&ch=1c71a9e15e840fd9"}
+          },
+          "mediumTitle": "Folge 8 · Staffel 5 | Babylon Berlin (S05/E08)",
+          "publicationService": {"name": "ARD"},
+          "show": {"title": "Babylon Berlin"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/ard/item/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU2NTVlMzExLWVlYzUtNGExYy05OGZiLThmZDA3Mjc3ZTEwMF9nYW56ZVNlbmR1bmc"
+            }
+          }
+        }
+      ],
+      "compilationType": "itemsOfShow",
+      "pagination": {"pageNumber": 0, "pageSize": 48, "totalElements": 126},
+      "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/asset/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu?pageNumber=0&pageSize=48&embedded=true&seasoned=false&seasonNumber=&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+          "id": "Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhYnlsb24tYmVybGlu"
+        }
+      },
+      "title": "Babylon Berlin",
+      "type": "gridlist"
+    }
+  ],
+  "image": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cfe210e5f8515757?w={width}&ch=e5f1a0c621c933e8"},
+  "publicationService": {"name": "ARD"},
+  "synopsis": "Die fünfte und letzte Staffel der Erfolgsserie in der ARD Mediathek.\r\n\r\nDie Autoren und Regisseure der Serie, Henk Handloegten, Achim von Borries und Tom Tykwer, legen in der letzten Staffel den Febru..."
+}

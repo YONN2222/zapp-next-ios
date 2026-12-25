@@ -1,0 +1,32 @@
+{
+  "data": {
+    "attributes": {
+      "metadata": {
+        "title": "Konfliktzone – Globale Krisen kurz erklärt",
+        "subtitle": "Kuba: Eskalation in der Karibik?",
+        "description": "Kuba steckt in einer tiefen Krise: Stromausfälle, Versorgungsengpässe und wachsender Frust der Bevölkerung setzen das Regime unter Druck. Mehr als sechs Jahrzehnte nach der Revolution kämpft der Insel...",
+        "link": {"url": "https://www.arte.tv/de/videos/133185-001-A/konfliktzone-globale-krisen-kurz-erklaert/"},
+        "duration": {"seconds": 1740}
+      },
+      "rights": {"begin": "2026-12-22T04:00:00+00:00"},
+      "streams": [
+        {
+          "url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/448df0ba-ee27-4006-aa5e-d79464e5ee83/de/XQ+KS+CHEV1/133185-001-A.m3u8",
+          "versions": [
+            {"code": "VOA-STA", "label": "Deutsch", "audioLanguage": "de", "subtitleLanguage": "und", "audioDescription": false},
+            {
+              "code": "VOA-STMA",
+              "label": "Deutsch (Hörgeschädigte)",
+              "audioLanguage": "de",
+              "subtitleLanguage": "de",
+              "audioDescription": false
+            },
+            {"code": "VF-STF", "label": "Französisch", "audioLanguage": "fr", "subtitleLanguage": "und", "audioDescription": false}
+          ],
+          "slot": 1
+        }
+      ],
+      "restriction": {"geoblocking": {"restrictedArea": false}}
+    }
+  }
+}

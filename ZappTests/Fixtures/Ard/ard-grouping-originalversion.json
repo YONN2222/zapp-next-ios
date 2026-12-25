@@ -1,0 +1,151 @@
+{
+  "widgets": [
+    {
+      "teasers": [
+        {
+          "availableTo": "2027-01-02T19:15:00Z",
+          "broadcastedOn": "2026-12-08T19:15:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 5285,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:cb93ea28b78bcea1?w={width}&ch=263128769360621f"}
+          },
+          "mediumTitle": "Folge 1: Ein Fall von Pink (S01/E01)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzZlNTVkYzUtZGM0Mi00MTRmLTg1MDEtYWZkN2Q4YmQ0YWI4"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-01-02T20:40:00Z",
+          "broadcastedOn": "2026-12-08T20:40:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 5307,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:6c1f84dcf2c8f5a7?w={width}&ch=b8441a3cf7e15909"}
+          },
+          "mediumTitle": "Folge 2: Der blinde Banker (S01/E02)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWU1ZDYxNDgtMWZkMC00NzhiLTlhM2MtNDFlMWJlMDhiY2Jk"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-01-02T22:10:00Z",
+          "broadcastedOn": "2026-12-08T22:10:00Z",
+          "coreAssetType": "EPISODE",
+          "duration": 5361,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:de8fd86b532e2901?w={width}&ch=3bc7c14aee97f88a"}
+          },
+          "mediumTitle": "Folge 3: Das große Spiel (S01/E03)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmVhMzRkZjktYTBkOS00NjZiLThjMjgtY2U2MmZhNjUyMzc5?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmVhMzRkZjktYTBkOS00NjZiLThjMjgtY2U2MmZhNjUyMzc5"
+            }
+          }
+        }
+      ],
+      "compilationType": "itemsOfSeason",
+      "pagination": {"pageNumber": 0, "pageSize": 48, "totalElements": 3},
+      "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/one/asset/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=1&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=false&single=false",
+          "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s"
+        }
+      },
+      "title": "Staffel 1",
+      "type": "gridlist"
+    },
+    {
+      "teasers": [
+        {
+          "availableTo": "2027-01-02T19:15:00Z",
+          "broadcastedOn": "2026-12-08T19:15:00Z",
+          "coreAssetType": "EXTRA_BONUS_CONTENT",
+          "duration": 5285,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:85559c6da3aa5012?w={width}&ch=cb797cfa568a54cd"}
+          },
+          "mediumTitle": "Folge 1: Ein Fall von Pink (S01/E01) - (Originalversion)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzZlY2FlZDItNWZiYS00MjM0LWJkN2UtYTk4YTUyYTBjMGI0"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-01-02T20:40:00Z",
+          "broadcastedOn": "2026-12-08T20:40:00Z",
+          "coreAssetType": "EXTRA_BONUS_CONTENT",
+          "duration": 5307,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:c3baf668ce535c76?w={width}&ch=03e4d4f0995f66a4"}
+          },
+          "mediumTitle": "Folge 2: Der blinde Banker (S01/E02) - (Originalversion)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtN2EwYTQ2NWQtMGFhNi00MTUwLWFiNzctODQ2YzVhODc1NTI0"
+            }
+          }
+        },
+        {
+          "availableTo": "2027-01-02T22:10:00Z",
+          "broadcastedOn": "2026-12-08T22:10:00Z",
+          "coreAssetType": "EXTRA_BONUS_CONTENT",
+          "duration": 5361,
+          "images": {
+            "aspect16x9": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:3ce2a0b8bfe3676e?w={width}&ch=be6cc890b0a65052"}
+          },
+          "mediumTitle": "Folge 3: Das große Spiel (S01/E03) - (Originalversion)",
+          "publicationService": {"name": "ONE"},
+          "show": {"title": "Sherlock"},
+          "type": "ondemand",
+          "links": {
+            "target": {
+              "href": "https://api.ardmediathek.de/page-gateway/pages/one/item/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWIzZTc4YWMtODQ3OS00MWQyLWFmYWQtYWMwMjNlNGYwYTc5?devicetype=pc&embedded=true",
+              "id": "Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOWIzZTc4YWMtODQ3OS00MWQyLWFmYWQtYWMwMjNlNGYwYTc5"
+            }
+          }
+        }
+      ],
+      "compilationType": "itemsOfSeason",
+      "pagination": {"pageNumber": 0, "pageSize": 48, "totalElements": 3},
+      "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/one/asset/Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s?pageNumber=0&pageSize=48&embedded=true&seasoned=true&seasonNumber=1&withAudiodescription=false&withOriginalWithSubtitle=false&withOriginalversion=true&single=false",
+          "id": "Y3JpZDovL3dkci5kZS9vbmUvc2hlcmxvY2s"
+        }
+      },
+      "title": "Staffel 1 Originalversion",
+      "type": "gridlist"
+    }
+  ],
+  "image": {"src": "https://api.ardmediathek.de/image-service/images/urn:ard:image:8aa87fd68b33f299?w={width}&ch=74b29160938a446e"},
+  "publicationService": {"name": "ONE"},
+  "synopsis": "Alle Folgen der Crime-Serie über Sherlock Holmes im Stream: Benedict Cumberbatch brilliert als Meisterdetektiv – spektakuläre Fälle, die Freundschaft mit Dr. Watson und der erbitterte Kampf gegen Erzfeind Moriarty im heutigen London. Jetzt online verfügbar!"
+}

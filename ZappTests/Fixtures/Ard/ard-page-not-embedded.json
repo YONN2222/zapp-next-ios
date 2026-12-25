@@ -1,0 +1,46 @@
+{
+  "widgets": [
+    {
+      "teasers": [],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 15},
+      "id": "3JvraZLz6r8E9VJOSjxe0m:1065155412748070801",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A1065155412748070801?pageNumber=0&pageSize=100&embedded=false",
+          "id": "3JvraZLz6r8E9VJOSjxe0m:1065155412748070801"
+        }
+      },
+      "title": "Navigation",
+      "type": "top_navigation"
+    },
+    {
+      "teasers": [],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 35},
+      "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A3945748791191973508?pageNumber=0&pageSize=100&embedded=false",
+          "id": "3JvraZLz6r8E9VJOSjxe0m:3945748791191973508"
+        }
+      },
+      "title": "Spannende Dokus und Reportagen",
+      "type": "gridlist"
+    },
+    {
+      "teasers": [],
+      "compilationType": "editorial",
+      "pagination": {"pageNumber": 0, "pageSize": 100, "totalElements": 20},
+      "id": "3JvraZLz6r8E9VJOSjxe0m:-2281737103933746213",
+      "links": {
+        "self": {
+          "href": "https://api.ardmediathek.de/page-gateway/widgets/ard/editorials/3JvraZLz6r8E9VJOSjxe0m%3A-2281737103933746213?pageNumber=0&pageSize=100&embedded=false",
+          "id": "3JvraZLz6r8E9VJOSjxe0m:-2281737103933746213"
+        }
+      },
+      "title": "Unsere besten Dokuserien",
+      "type": "gridlist"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "title": "Libyens Herrscher",
+ "leadParagraph": "42 Jahre an der Macht.",
+ "editorialDate": "2024-06-25T13:48:00.000Z",
+ "http://zdf.de/rels/sharing-url": "https://www.phoenix.de/vod/id/4494027",
+ "http://zdf.de/rels/brand": {
+  "title": "Dokumentationen"
+ },
+ "mainVideoContent": {
+  "http://zdf.de/rels/target": {
+   "http://zdf.de/rels/streams/ptmd-template": "https://tmd.test/tmd/2/{playerId}/vod/ptmd/phoenix/clip"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{"type":"Video","id":80269062,"name":"Drei Pakistanerinnen auf Gletscherexpedition in Europa","teaser":"Drei Pakistanerinnen lernen, Gletscher zu erforschen.","categoryName":"Global Us","permaLink":"https://p.dw.com/p/5QneI","displayDate":"2026-12-21T20:37:12.436Z",
+ "mainContent":{"duration":1564,"sources":[
+  {"format":"mp4","url":"https://tvdownloaddw-a.akamaihd.net/gld_1280x720.mp4","quality":"avc_1280x720"},
+  {"format":"mp4","url":"https://tvdownloaddw-a.akamaihd.net/gld_1920x1080.mp4","quality":"avc_1920x1080"},
+  {"format":"mp4","url":"https://tvdownloaddw-a.akamaihd.net/gld_960x540.mp4","quality":"avc_960x540"},
+  {"format":"mp4","url":"https://tvdownloaddw-a.akamaihd.net/gld_480x270.mp4","quality":"avc_480x270"},
+  {"format":"HLS","url":"https://hlsvod.dw.com/i/gld/master.m3u8","quality":"HLS"}
+ ]}}
