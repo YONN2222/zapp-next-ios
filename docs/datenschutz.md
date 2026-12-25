@@ -1,0 +1,15 @@
+# Datenschutz
+
+- Kein Konto und keine Werbung. Verlauf, Statistik, Profile und Listen bleiben auf dem Gerät, Verlauf und Listen kommen auch nicht in die iCloud-Sicherung.
+- **Abgleich:** Nur wenn du ihn unter „Sicherung und Abgleich“ einrichtest, liegt eine Datei mit Profilen, Listen, Fortschritt und Verlauf in deiner eigenen Cloud. Sie ist nicht verschlüsselt. Das App-Passwort liegt nur im Schlüsselbund dieses Geräts.
+- Die App lädt Inhalte direkt von den Servern der Sender, von MediathekViewWeb und vom Zapp-Server von MediathekView (`api.zapp.mediathekview.de`). Diese sehen dabei deine IP-Adresse. Hat ein Video beim Sender keine Datei zum Herunterladen, sucht die App seinen Titel bei anderen Sendern und bei MediathekViewWeb.
+- Um das Land für gesperrte Inhalte zu kennen, fragt die App einmal am Tag ARTE (`api.arte.tv`), auch wenn ARTE als Sender ausgeschaltet ist. Dabei geht es nur um die Verbindung, nicht um das Programm. Nach einem Wechsel des Netzes oder einem Fehler fragt sie frühestens nach einer Stunde wieder. Die Antwort bleibt auf dem Gerät.
+- **Nutzungszahlen** gibt es nur, wenn die App mit `ZAPP_ANALYTICS_URL` (Adresse eines [Umami](https://umami.is)-Servers mit `https://`) und `ZAPP_ANALYTICS_ID` gebaut wurde. Dann fragt sie beim ersten Start, und ohne Erlaubnis wird nichts gesendet. Gesendet werden App-Start, Art der geöffneten Seite, benutzte Funktion (Download gestartet, Schlummerfunktion, eigene Reihe gespeichert), App- und Systemversion, Telefon oder Tablet und Sprache. Nie Titel, Sender, Suchtexte oder Kennungen. Keine Absturzberichte.
+
+## Privacy
+
+- No account and no ads. History, statistics, profiles and lists stay on the device. History and lists are not part of the iCloud backup either.
+- **Sync:** only if you set it up under "Backup and sync", a file with profiles, lists, progress and history lies in your own cloud. It is not encrypted. The app password is only in the keychain of this device.
+- The app loads its content directly from the servers of the broadcasters, from MediathekViewWeb and from the Zapp server of MediathekView (`api.zapp.mediathekview.de`). These see your IP address. If a broadcaster has no file of a video to download, the app looks for its title at other broadcasters and at MediathekViewWeb.
+- To know the country for blocked content, the app asks ARTE (`api.arte.tv`) once a day, also if ARTE is switched off as a broadcaster. This is only about the connection, not about the programme. After a change of the network or a failure it asks again after an hour at the earliest. The answer stays on the device.
+- **Usage numbers** only exist if the app was built with `ZAPP_ANALYTICS_URL` (address of an [Umami](https://umami.is) server with `https://`) and `ZAPP_ANALYTICS_ID`. Then it asks at the first start, and without permission nothing is sent. What is sent: start of the app, kind of the opened page, used function (download started, sleep timer, own row saved), version of app and system, phone or tablet, and language. Never titles, channels, search texts or identifiers. No crash reports.
