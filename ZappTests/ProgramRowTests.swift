@@ -6,7 +6,9 @@ import UIKit
 @MainActor
 struct ProgramRowTests {
     /// The sheet was empty when nothing else had drawn the row again since the tap.
-    @Test func theSheetShowsTheTappedShow() async throws {
+    /// A show that is over, the running one and a later one.
+    @Test(arguments: [(-7200, "watch_channel_live"), (-60, "watch_live"), (7200, "watch_channel_live")])
+    func theSheetShowsTheTappedShow(start: Int, button: String) async throws {
         try buildAccessibilityElements()
         let device = try #require(UserDefaults(suiteName: UUID().uuidString))
         let catalog = CatalogRepository(
@@ -14,7 +16,7 @@ struct ProgramRowTests {
             homeRowsStore: HomeRowsStore(directory: .temporaryDirectory.appending(path: UUID().uuidString))
         )
         let now = Date()
-        let show = Broadcast(title: "Tagesschau", start: now.addingTimeInterval(-60), end: now.addingTimeInterval(600), description: "Nachrichten")
+        let show = Broadcast(title: "Tagesschau", start: now.addingTimeInterval(Double(start)), end: now.addingTimeInterval(Double(start) + 600), description: "Nachrichten")
         let row = ProgramRow(channel: Channel(id: "das_erste", name: "Das Erste"), shows: [show], now: now)
             .environmentObject(ReminderStore(storage: device))
             .environmentObject(PlaybackStarter(catalog: catalog))
@@ -32,6 +34,7 @@ struct ProgramRowTests {
         let sheet = try #require(root.presentedViewController)
 
         try await wait(seconds: 10) { element(in: sheet.view) { $0 == "Nachrichten" } != nil }
+        #expect(element(in: sheet.view) { $0 == Bundle.main.localizedString(forKey: button, value: nil, table: nil) } != nil)
     }
 
     /// SwiftUI only builds them if somebody asks, like the tests of Xcode do.

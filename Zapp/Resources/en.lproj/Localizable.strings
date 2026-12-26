@@ -382,6 +382,7 @@
 "program_now %@" = "Now, since %@";
 "program_starts %@" = "%@";
 "watch_live" = "Watch live";
+"watch_channel_live" = "Watch channel live";
 "reminder_add" = "Remind me";
 "reminder_remove" = "Delete reminder";
 "reminder_set" = "Reminder is on";

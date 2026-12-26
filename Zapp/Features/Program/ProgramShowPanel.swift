@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// One show with its text. Running ones can be watched, later ones can be remembered.
+/// One show with its text. Its channel can always be watched, later shows can be remembered.
 struct ProgramShowPanel: View {
     @EnvironmentObject private var reminders: ReminderStore
     let show: Broadcast
@@ -21,8 +21,12 @@ struct ProgramShowPanel: View {
                     .mainButton()
                     .disabled(channel.streamUrl == nil)
                     .accessibilityIdentifier("program-watch")
-            } else if show.start > now {
-                reminderButton
+            } else {
+                if show.start > now { reminderButton }
+                Button("watch_channel_live", action: onWatch)
+                    .sideButton()
+                    .disabled(channel.streamUrl == nil)
+                    .accessibilityIdentifier("program-watch-channel")
             }
             if let description = show.description, !description.isEmpty { PanelText(description) }
         }

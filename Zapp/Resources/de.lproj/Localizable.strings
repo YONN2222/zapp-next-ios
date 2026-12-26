@@ -382,6 +382,7 @@
 "program_now %@" = "Jetzt, seit %@ Uhr";
 "program_starts %@" = "%@ Uhr";
 "watch_live" = "Live ansehen";
+"watch_channel_live" = "Sender live ansehen";
 "reminder_add" = "Erinnern";
 "reminder_remove" = "Erinnerung löschen";
 "reminder_set" = "Erinnerung ist an";
