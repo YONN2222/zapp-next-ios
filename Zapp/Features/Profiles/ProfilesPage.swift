@@ -48,7 +48,7 @@ struct ProfilesPage: View {
             }
         }
         .navigationTitle("profiles")
-        .sheet(isPresented: $isOpen) { ProfileForm(profile: edited) }
+        .sheet(isPresented: $isOpen) { [edited] in ProfileForm(profile: edited) }
         .titledSheet("pin_change", isPresented: $changesPin) {
             if pinFailed {
                 PanelText(String(localized: "pin_not_saved"))

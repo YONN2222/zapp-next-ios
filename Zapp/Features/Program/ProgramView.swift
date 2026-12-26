@@ -89,7 +89,7 @@ struct ProgramView: View {
 }
 
 /// Starts with what is on now, everything before is a swipe away.
-private struct ProgramRow: View {
+struct ProgramRow: View {
     @Environment(\.pageMargin) private var pageMargin
     @Environment(\.cardSize) private var cardSize
     @EnvironmentObject private var reminders: ReminderStore
@@ -112,13 +112,18 @@ private struct ProgramRow: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Layout.rowTitleSpacing) {
-            HStack(spacing: 12) {
-                ChannelLogoView(channel: channel).frame(width: 44, height: 24).accessibilityHidden(true)
-                Text(channel.name).font(.barlow(.title3)).foregroundStyle(.white)
+            Button { playback.play(channel) } label: {
+                HStack(spacing: 12) {
+                    ChannelLogoView(channel: channel).frame(width: 44, height: 24).accessibilityHidden(true)
+                    Text(channel.name).font(.barlow(.title3)).foregroundStyle(.white)
+                }
+                .contentShape(.rect)
             }
+            .buttonStyle(CardButtonStyle())
+            .disabled(channel.streamUrl == nil)
             .padding(.horizontal, pageMargin)
-            .accessibilityElement(children: .combine)
             .accessibilityAddTraits(.isHeader)
+            .accessibilityIdentifier("program-channel")
             ScrollView(.horizontal, showsIndicators: false) {
                 LazyHStack(alignment: .top, spacing: Layout.itemSpacing) {
                     ForEach(shows) { show in
@@ -140,7 +145,8 @@ private struct ProgramRow: View {
             .id(pageMargin)
         }
         .padding(.top, Layout.rowTopSpacing)
-        .titledSheet(LocalizedStringKey(channel.name), isPresented: $isPanelOpen, onDismiss: watch) {
+        .titledSheet(LocalizedStringKey(channel.name), isPresented: $isPanelOpen, onDismiss: watch) { [openShow] in
+            // Without the capture the sheet can still see the state from before the tap and stay empty
             if let openShow {
                 ProgramShowPanel(show: openShow, channel: channel, now: now) {
                     wantsToWatch = true

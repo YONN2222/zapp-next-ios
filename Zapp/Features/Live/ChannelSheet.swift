@@ -13,8 +13,9 @@ private struct ChannelSheetModifier: ViewModifier {
     @Binding var isPresented: Bool
 
     func body(content: Content) -> some View {
+        let channel = channelId.flatMap(channels.channel)
         content.sheet(isPresented: $isPresented) {
-            if let channel = channelId.flatMap(channels.channel) { ChannelSheet(channel: channel) { channelId = $0 } }
+            if let channel { ChannelSheet(channel: channel) { channelId = $0 } }
         }
     }
 }

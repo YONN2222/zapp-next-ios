@@ -46,7 +46,7 @@ struct BackupPage: View {
                 read(url)
             }
         }
-        .sheet(isPresented: $asksForImport) {
+        .sheet(isPresented: $asksForImport) { [file] in
             if let file { BackupImportSheet(file: file) }
         }
         .alert("backup", isPresented: $showsMessage) {} message: { Text(message) }

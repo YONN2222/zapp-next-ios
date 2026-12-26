@@ -16,7 +16,6 @@ struct ProgramShowPanel: View {
                 + (show.start..<show.end).formatted(date: .omitted, time: .shortened))
                 .font(.barlow(.subheadline))
                 .foregroundStyle(Color.zappSecondaryText)
-            if let description = show.description, !description.isEmpty { PanelText(description) }
             if show.isOn(at: now) {
                 Button("watch_live", action: onWatch)
                     .mainButton()
@@ -25,6 +24,7 @@ struct ProgramShowPanel: View {
             } else if show.start > now {
                 reminderButton
             }
+            if let description = show.description, !description.isEmpty { PanelText(description) }
         }
     }
 
