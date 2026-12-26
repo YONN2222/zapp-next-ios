@@ -22,6 +22,16 @@
       },
       "versions": [
         {
+          "version": "2.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-26T14:37:54Z",
+          "localizedDescription": "- Im Programm öffnet ein Tipp auf den Sendernamen den Sender, und jede Sendung hat einen Knopf dafür\n- Das Fenster einer Sendung bleibt nicht mehr leer\n- Die Knöpfe stehen über dem Text und sind sofort zu sehen\n\nEnglish: small fixes for the programme.\n\n- A tap on the name of a channel in the programme starts it, and every show has a button for that\n- The window of a show does not stay empty any more\n- The buttons are above the text and can be seen at once",
+          "downloadURL": "https://github.com/YONN2222/zapp-next-ios/releases/download/v2.0.1/Zapp-2.0.1.ipa",
+          "size": 8246504,
+          "sha256": "89c3f1bdef32ddee97e4310edda429a43346290b23b2ad2431cf081e08d13f75",
+          "minOSVersion": "18.6"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "1",
           "date": "2026-12-25T09:35:31Z",
