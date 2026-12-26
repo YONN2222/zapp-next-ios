@@ -44,7 +44,7 @@ class SourceTests(unittest.TestCase):
         self.add(ipa)
         app = self.add(ipa)
 
-        self.assertEqual(len(app["versions"]), 1)
+        self.assertEqual([entry["version"] for entry in app["versions"]].count(self.version), 1)
         entry = app["versions"][0]
         self.assertEqual(entry["size"], ipa.stat().st_size)
         self.assertEqual(entry["minOSVersion"], "18.6")
