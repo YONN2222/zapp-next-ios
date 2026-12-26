@@ -1,5 +1,17 @@
 # Änderungen
 
+## 2.0.1
+
+- Im Programm öffnet ein Tipp auf den Sendernamen den Sender, und jede Sendung hat einen Knopf dafür
+- Das Fenster einer Sendung bleibt nicht mehr leer
+- Die Knöpfe stehen über dem Text und sind sofort zu sehen
+
+English: small fixes for the programme.
+
+- A tap on the name of a channel in the programme starts it, and every show has a button for that
+- The window of a show does not stay empty any more
+- The buttons are above the text and can be seen at once
+
 ## 2.0.0
 
 Die erste Version von Zapp Next. Lesezeichen, Fortschritt, Downloads, Suchverlauf und Senderliste aus Version 1.0.0 bleiben erhalten.
